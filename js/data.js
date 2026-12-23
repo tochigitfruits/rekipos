@@ -2,7 +2,7 @@
 (function () {
   var DB = {
     eras: [], eraById: {}, accounts: {}, threads: {}, byEra: {}, tags: {}, quotedBy: {},
-    accountThreads: {}, images: {}, genImages: {}, ready: false
+    accountThreads: {}, digests: {}, images: {}, genImages: {}, ready: false
   };
 
   function getJSON(url) {
@@ -48,6 +48,7 @@
     }).then(function (files) {
       files.forEach(function (f, i) {
         var era = DB.eras[i];
+        DB.digests[era.id] = f.digest || [];
         (f.accounts || []).forEach(function (a) { if (!DB.accounts[a.id]) DB.accounts[a.id] = a; });
         (f.threads || []).forEach(function (t) {
           t.era = era.id;

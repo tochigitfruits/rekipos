@@ -8,5 +8,5 @@ window.APP_CONFIG = {
   STORAGE_PREFIX: 'rekipos:',
   // いいねしてから復習クイズを出すまでの日数
   REVIEW_DAYS: [1, 3, 7],
-  VERSION: '0.1.0'
+  VERSION: '0.2.0'
 };

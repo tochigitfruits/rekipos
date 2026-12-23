@@ -37,6 +37,7 @@
     S.markViewed(eraId);
     var list = DB.byEra[eraId] || [];
     var h = '<section class="era-intro"><div class="era-years">' + R.esc(e.years) + '</div><h2>' + R.esc(e.name) + '</h2><p>' + R.esc(e.summary || '') + '</p></section>';
+    if (DB.digests[eraId] && DB.digests[eraId].length) h += R.digest(e, DB.digests[eraId]);
     if (!list.length) return h + '<div class="empty"><strong>この時代の投稿は準備中です</strong>書き上がりしだい、順に流れるようになります。</div>';
     var lastSep = '';
     var pendingQuiz = [];
@@ -44,6 +45,7 @@
       var sep = t.sepLabel || t.yearLabel;
       if (sep && sep !== lastSep && (t.year !== (list[i - 1] || {}).year)) { h += '<div class="year-sep">' + R.esc(sep) + '</div>'; lastSep = sep; }
       h += R.mainPost(t);
+      if (t.style === 2) h += '<div class="inline-replies">' + R.replyList(t, 3) + '</div>';
       (t.quotes || []).forEach(function (q) { h += R.quotePost(t, q); });
       // 1つ前の出来事のクイズを、次の出来事のあとに流す
       if (pendingQuiz.length) h += R.quizCard(pendingQuiz.shift());
@@ -99,7 +101,7 @@
     var era = DB.eraById[t.era];
     var h = '<div class="thread-subhead">' + R.esc(era ? era.name : '') + '・' + R.esc(t.title) + '</div>';
     h += R.mainPost(t, { focus: true });
-    (t.replies || []).forEach(function (r, i) { h += R.replyPost(t, r, i); });
+    h += R.replyList(t, t.style === 2 ? 3 : 99);
     if (t.quotes && t.quotes.length) {
       h += '<div class="thread-subhead">この出来事が引用している投稿</div>';
       t.quotes.forEach(function (q) { h += R.quotePost(t, q); });
@@ -307,6 +309,12 @@
   document.getElementById('btn-about').addEventListener('click', function () { location.hash = '#/about'; });
 
   document.addEventListener('click', function (ev) {
+    var mb = ev.target.closest('[data-more]');
+    if (mb) {
+      var box = mb.previousElementSibling;
+      if (box && box.classList.contains('more-replies')) { box.hidden = false; mb.remove(); }
+      return;
+    }
     var el = ev.target.closest('[data-era],[data-like],[data-memo],[data-poll],[data-quiz],[data-reveal],[data-follow],[data-tab],#btn-reset');
     if (el) {
       if (el.dataset.era) { location.hash = (currentRoute.indexOf('#/trend') === 0 ? '#/trend/' : '#/home/') + el.dataset.era; if (currentRoute.indexOf('#/trend') === 0) { S.setEra(el.dataset.era); route(); } return; }

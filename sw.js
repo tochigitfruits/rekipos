@@ -1,5 +1,5 @@
 // オフラインでも開けるようにする。画面の部品は先に保存、データと画像は使ったものから保存して更新する。
-var CACHE = 'rekipos-v1';
+var CACHE = 'rekipos-v2';
 var CORE = ['./', 'index.html', 'css/app.css', 'js/config.js', 'js/store.js', 'js/data.js', 'js/render.js', 'js/app.js', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-180.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

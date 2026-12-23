@@ -220,3 +220,28 @@ main { padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 24px); outline: no
 .about p, .about li { font-size: .92rem; }
 .legend { display: grid; gap: 6px; margin: 6px 0; }
 .legend div { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
+
+/* 第2版：返信のたたみ、先生のまとめ、ハートの数、まとめ、みんなの補足、連投 */
+.inline-replies { border-bottom: 1px solid var(--line); }
+.inline-replies .post { padding-left: 28px; border-bottom: 0; }
+.inline-replies .post .avatar { width: 32px; height: 32px; font-size: .85rem; }
+.inline-replies .post { grid-template-columns: 32px 1fr; }
+.post.is-yowa { background: color-mix(in srgb, var(--matsu) 10%, var(--card)); border-left: 3px solid var(--matsu); }
+.pin-label { font-size: .7rem; color: var(--matsu); font-weight: 700; letter-spacing: .04em; margin-bottom: 1px; }
+.more-btn { display: block; width: 100%; text-align: left; padding: 6px 16px 10px 72px; color: var(--accent); font-size: .85rem; background: var(--card); }
+.thread-view .more-btn { padding-left: 68px; }
+.heart-n { font-size: .78rem; margin-left: 2px; }
+.bot-label { font-size: .64rem; border: 1px solid var(--faint); color: var(--sub); border-radius: 3px; padding: 0 3px; line-height: 1.3; }
+.hosoku { margin: 4px 0 6px; border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--paper); }
+.hosoku-label { font-size: .7rem; color: var(--sub); font-weight: 700; margin-bottom: 2px; }
+.hosoku p { margin: 0; font-size: .84rem; line-height: 1.55; }
+.hosoku p + p { margin-top: 3px; }
+.post.is-cont { border-top: 0; padding-top: 2px; }
+.cont-label { font-size: .7rem; color: var(--faint); }
+.digest { background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 14px 6px; }
+.digest-label { font-size: .78rem; color: var(--shu); font-weight: 700; margin-bottom: 6px; }
+.digest-item { display: grid; grid-template-columns: 18px 32px 1fr; gap: 8px; align-items: start; padding: 6px 0; border-top: 1px dashed var(--line); }
+.digest-item:first-of-type { border-top: 0; }
+.digest-item .avatar { width: 32px; height: 32px; font-size: .85rem; }
+.digest-n { color: var(--faint); font-size: .8rem; padding-top: 6px; text-align: right; }
+.digest-item .post-text { margin: 0; font-size: .92rem; }

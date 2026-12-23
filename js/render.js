@@ -35,6 +35,7 @@
   function head(acc, timeLabel) {
     return '<div class="post-head"><a class="post-name" href="#/p/' + encodeURIComponent(acc.id) + '" data-stop style="color:inherit;text-decoration:none">' +
       esc(acc.name) + '</a>' + mark(acc.type) +
+      (acc.bot ? '<span class="bot-label">bot</span>' : '') +
       '<span class="post-handle">@' + esc(acc.handle) + '</span>' +
       (timeLabel ? '<span class="post-time">' + esc(timeLabel) + '</span>' : '') + '</div>';
   }
@@ -53,6 +54,16 @@
     if (t.disputed) s += '<span class="status-pill disputed">諸説あり</span>';
     return s;
   }
+  // 架空のハートの数（重要度が高いほど多い。日によって変わらない）
+  function hearts(t) {
+    var h = 2166136261, id = t.id;
+    for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); }
+    var r = (h >>> 0) / 4294967295;
+    var imp = t.importance || 1;
+    var n = imp >= 3 ? 3000 + Math.floor(r * 6800) : imp === 2 ? 600 + Math.floor(r * 2300) : 40 + Math.floor(r * 540);
+    return n + (window.Store.isLiked(t.id) ? 1 : 0);
+  }
+  function fmt(n) { return n >= 10000 ? (n / 10000).toFixed(1) + '万' : n.toLocaleString('ja-JP'); }
   function actions(t, opts) {
     opts = opts || {};
     var liked = window.Store.isLiked(t.id);
@@ -61,7 +72,7 @@
     return '<div class="post-actions">' +
       '<a class="act" href="#/t/' + t.id + '" data-stop aria-label="返信">' + ICON.reply + nRep + '</a>' +
       '<span class="act" aria-label="引用">' + ICON.quote + nQ + '</span>' +
-      '<button class="act heart' + (liked ? ' is-on' : '') + '" data-like="' + t.id + '" data-stop aria-pressed="' + liked + '" aria-label="いいね">' + ICON.heart + '</button>' +
+      '<button class="act heart' + (liked ? ' is-on' : '') + '" data-like="' + t.id + '" data-stop aria-pressed="' + liked + '" aria-label="いいね">' + ICON.heart + '<span class="heart-n">' + fmt(hearts(t)) + '</span></button>' +
       statusPills(t) +
       '<button class="act memo" data-memo="' + t.id + '" data-stop>史実メモ</button>' +
       '</div>';
@@ -96,18 +107,64 @@
       '<div class="post-text">' + richText(t.post.text) + '</div>' +
       media(t.post.image);
     if (t.post.poll) h += pollHtml(t.id + ':poll', t.post.poll);
+    if (t.hosoku && t.hosoku.length) {
+      h += '<aside class="hosoku"><div class="hosoku-label">みんなの補足</div>';
+      t.hosoku.forEach(function (x) { h += '<p>' + esc(x) + '</p>'; });
+      h += '</aside>';
+    }
     h += actions(t) + '</div></article>';
+    if (t.post.cont) h += contPost(acc, t.post.cont, opts.focus ? '' : '#/t/' + t.id);
+    return h;
+  }
+
+  // 100字をこえる投稿の「続き」（同じアカウントの連投）
+  function contPost(acc, text, open) {
+    return '<article class="post is-cont' + (open ? ' is-tappable" data-open="' + open : '') + '">' + avatar(acc) + '<div class="post-body">' +
+      head(acc, '') + '<div class="cont-label">続き</div><div class="post-text">' + richText(text) + '</div></div></article>';
+  }
+
+  // 返信の並び：先生の「要は」を先頭に固定
+  function orderedReplies(t) {
+    var rs = (t.replies || []).map(function (r, i) { return { r: r, i: i }; });
+    rs.sort(function (a, b) { return ((b.r.tone === '要は') - (a.r.tone === '要は')) || (a.i - b.i); });
+    return rs;
+  }
+
+  // 返信の一覧（最初の3件だけ見せ、残りはたたむ）
+  function replyList(t, limit) {
+    var rs = orderedReplies(t), h = '';
+    rs.forEach(function (x, k) {
+      if (k === limit) h += '<div class="more-replies" hidden>';
+      h += replyPost(t, x.r, x.i);
+    });
+    if (rs.length > limit) {
+      h += '</div><button class="more-btn" data-more data-stop>返信をもっと見る（' + (rs.length - limit) + '件）</button>';
+    }
     return h;
   }
 
   function replyPost(t, r, i) {
     var acc = window.DB.acc(r.by);
     var parent = window.DB.acc(t.post.by);
-    return '<article class="post is-reply">' + avatar(acc) + '<div class="post-body">' +
+    var yowa = r.tone === '要は';
+    return '<article class="post is-reply' + (yowa ? ' is-yowa' : '') + '">' + avatar(acc) + '<div class="post-body">' +
+      (yowa ? '<div class="pin-label">先生のまとめ（固定）</div>' : '') +
       head(acc, '') + '<div class="post-replyto">返信先：@' + esc(parent.handle) + '</div>' +
       '<div class="post-text">' + richText(r.text) + '</div>' +
       (r.poll ? pollHtml(t.id + ':r' + i, r.poll) : '') +
-      '</div></article>';
+      '</div></article>' + (r.cont ? contPost(acc, r.cont, '') : '');
+  }
+
+  // 時代の先頭に固定する「まとめ」
+  function digest(era, items) {
+    var h = '<section class="digest"><div class="digest-label">まとめ（固定）　' + esc(era.name) + 'の流れを5投稿で</div>';
+    items.forEach(function (d, i) {
+      var acc = window.DB.acc(d.by);
+      h += '<div class="digest-item' + (d.ref ? ' is-tappable" data-open="#/t/' + esc(d.ref) : '') + '">' +
+        '<span class="digest-n">' + (i + 1) + '</span>' + avatar(acc) +
+        '<div class="digest-body">' + head(acc, '') + '<div class="post-text">' + richText(d.text) + '</div></div></div>';
+    });
+    return h + '</section>';
   }
 
   function quoteBox(refId) {
@@ -126,7 +183,7 @@
     var acc = window.DB.acc(q.by);
     return '<article class="post is-tappable" data-open="#/t/' + t.id + '">' + avatar(acc) + '<div class="post-body">' +
       head(acc, t.yearLabel) +
-      '<div class="post-text">' + richText(q.text) + '</div>' + quoteBox(q.ref) +
+      quoteBox(q.ref) + '<div class="post-text">' + richText(q.text) + '</div>' +
       '</div></article>';
   }
 
@@ -200,6 +257,7 @@
   window.R = {
     esc: esc, richText: richText, mark: mark, MARK: MARK, avatar: avatar, head: head,
     mainPost: mainPost, replyPost: replyPost, quotePost: quotePost, quoteBox: quoteBox,
-    quizCard: quizCard, quizDetail: quizDetail, memoSheet: memoSheet, pollHtml: pollHtml
+    quizCard: quizCard, quizDetail: quizDetail, memoSheet: memoSheet, pollHtml: pollHtml,
+    replyList: replyList, digest: digest, hearts: hearts
   };
 })();

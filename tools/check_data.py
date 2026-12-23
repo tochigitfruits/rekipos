@@ -9,6 +9,9 @@ import json, re, sys, os, glob, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIELDS = {'政治', '外交', '経済', '社会', '文化', '宗教'}
 TONES = {'感想', '茶化し', '補足', '当事者', '後世'}
+TONES2 = {'要は', '当事者', '野次馬', '受験生', 'テスト', '感想', '茶化し'}
+BUNGO = re.compile('(である|と聞く|された|とされる|を行った|であった)')
+HASHTAG = re.compile(r'#[^\s#、。，．！？!?「」『』（）()【】・…]+')
 TYPES = {'person', 'official', 'commoner', 'commentator', 'quiz'}
 EMOJI = re.compile('[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2B55\u2705\u274C\u2728\U0001F000-\U0001F2FF]')
 DECOR = re.compile('[◆◇★☆♪♡❤]')
@@ -18,6 +21,10 @@ TYPE_JA = {'person': '人物', 'official': '公式', 'commoner': '一般人', 'c
 def load(path):
     with open(path, encoding='utf-8') as f:
         return json.load(f)
+
+
+def DB_type(accounts, aid):
+    return (accounts.get(aid) or {}).get('type')
 
 
 def outline_ids():
@@ -79,6 +86,11 @@ def main():
                 died = a.get('died')
                 if died is None and (a.get('born') or 0) > 1900:
                     errors.append(f'{eid}: {a["id"]} は存命の可能性がある人物のアカウント')
+        for dg in f.get('digest', []) or []:
+            if dg.get('by') not in accounts:
+                errors.append(f'{eid}: まとめの投稿者 {dg.get("by")} が未定義')
+            if dg.get('ref') and dg['ref'] not in known_refs:
+                errors.append(f'{eid}: まとめの ref {dg["ref"]} が見つからない')
         prev_year = -10**9
         for t in f.get('threads', []):
             tid = t.get('id', '?')
@@ -111,8 +123,32 @@ def main():
             if by not in accounts:
                 E(f'投稿者 {by} が未定義')
             posters = [by]
+            style2 = t.get('style') == 2
             n_rep = len(t.get('replies', []))
-            if not 4 <= n_rep <= 8:
+            if style2:
+                if not 5 <= n_rep <= 7:
+                    E(f'返信が{n_rep}個（第2版は5〜7個）')
+                yowa = [r for r in t.get('replies', []) if r.get('tone') == '要は']
+                if len(yowa) != 1 or yowa[0].get('by') != 'sensei' or not yowa[0].get('text', '').startswith('要は：'):
+                    E('先生の「要は：」の返信がちょうど1件ない')
+                if len(HASHTAG.findall(post.get('text', ''))) > 2:
+                    E('本投稿のハッシュタグが3つ以上')
+                if not isinstance(t.get('hosoku', []), list):
+                    E('hosoku が配列でない')
+                allposts = [post] + list(t.get('replies', [])) + list(t.get('quotes') or [])
+                for x in allposts:
+                    full = (x.get('text') or '') + (x.get('cont') or '')
+                    if len(x.get('text') or '') > 100:
+                        E(f'100字を超える投稿（cont で分ける）: {x.get("text","")[:15]}')
+                    if x is not post and HASHTAG.search(x.get('text') or ''):
+                        W(f'返信・引用にハッシュタグ: {x.get("text","")[:15]}')
+                    if len(EMOJI.findall(full)) > 2:
+                        E(f'絵文字が3つ以上: {full[:15]}')
+                    if t.get('sensitive') and (EMOJI.search(full) or '草' in full):
+                        E(f'sensitive なのに絵文字か「草」: {full[:15]}')
+                    if BUNGO.search(x.get('text') or '') and x.get('tone') != '要は' and DB_type(accounts, x.get('by')) != 'official':
+                        W(f'書き言葉の言い回し: {x.get("text","")[:20]}')
+            elif not 4 <= n_rep <= 8:
                 E(f'返信が{n_rep}個（4〜8個）')
             tones = set()
             has_sensei = False
@@ -121,18 +157,18 @@ def main():
                 posters.append(r.get('by'))
                 if r.get('by') not in accounts:
                     E(f'返信の {r.get("by")} が未定義')
-                if r.get('tone') not in TONES:
+                if r.get('tone') not in (TONES2 if style2 else TONES):
                     E(f'tone が不正: {r.get("tone")}')
                 tones.add(r.get('tone'))
                 if r.get('by') in ('sensei', 'sensei2'):
                     has_sensei = True
-                if t.get('sensitive') and r.get('tone') == '茶化し':
+                if t.get('sensitive') and r.get('tone') in ('茶化し', '野次馬'):
                     E('sensitive なのに茶化しの返信がある')
                 if r.get('poll'):
                     st['polls'] += 1
             if len(tones) < 3:
                 W('返信の種類が3種類未満')
-            if not has_sensei:
+            if not has_sensei and not style2:
                 E('解説者の返信がない')
             if post.get('poll'):
                 st['polls'] += 1
@@ -164,11 +200,11 @@ def main():
             if t.get('status') == '確認済' and len(memo.get('sources', [])) < 2:
                 E('確認済なのに出典が2つ未満')
             for tx in texts:
-                if EMOJI.search(tx or ''):
+                if not style2 and EMOJI.search(tx or ''):
                     E(f'絵文字がある: {tx[:20]}')
                 if DECOR.search(tx or ''):
                     W(f'飾り記号がある: {tx[:20]}')
-            if not 30 <= len(post.get('text', '')) <= 200:
+            if not style2 and not 30 <= len(post.get('text', '')) <= 200:
                 W(f'出来事の投稿の長さ {len(post.get("text", ""))} 字')
             year = t.get('year', 0)
             for pid in set(posters):
