@@ -1462,15 +1462,871 @@
   "result": "none",
   "tried": []
  },
+ "kofun-02": {
+  "at": "2026-12-23",
+  "query": "Sankakubuchi shinjukyo bronze mirror",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-03": {
+  "at": "2026-12-23",
+  "query": "Seven-Branched Sword Isonokami",
+  "result": "saved",
+  "title": "File:Seven-Branched Sword.jpg"
+ },
+ "kofun-04": {
+  "at": "2026-12-23",
+  "query": "Gwanggaeto Stele",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-06": {
+  "at": "2026-12-23",
+  "query": "Sue ware Kofun period",
+  "result": "saved",
+  "title": "File:Footed long-necked jar, Sue ware, excavated from Kaniana Tumulus, Toba-shi, Mie, Kofun (Asuka) period, 600s AD, ceramic - Tokyo National Museum - Tokyo, Japan - DSC09311.jpg"
+ },
+ "kofun-08": {
+  "at": "2026-12-23",
+  "query": "Daisen Kofun",
+  "result": "saved",
+  "title": "File:Haisho of Daisen Kofun, Mozu Kofun Group, Sakai, Osaka.jpg"
+ },
+ "kofun-10": {
+  "at": "2026-12-23",
+  "query": "Mitsudera I site",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-11": {
+  "at": "2026-12-23",
+  "query": "Inariyama Kofun iron sword inscription",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-12": {
+  "at": "2026-12-23",
+  "query": "Eta Funayama Kofun",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-14": {
+  "at": "2026-12-23",
+  "query": "Haniwa warrior Kofun",
+  "result": "saved",
+  "title": "File:Kofun Era Haniwa Terracotta Figurine (29435171684).jpg"
+ },
+ "kofun-15": {
+  "at": "2026-12-23",
+  "query": "Okinoshima Munakata",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-18": {
+  "at": "2026-12-23",
+  "query": "Gaya Confederacy iron armor",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-20": {
+  "at": "2026-12-23",
+  "query": "Iwatoyama Kofun sekijin",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-22": {
+  "at": "2026-12-23",
+  "query": "Baekje gilt-bronze Buddha",
+  "result": "saved",
+  "title": "File:Gilt Bronze Buddha, Three Kingdoms Baekje (17132864784).jpg"
+ },
+ "kofun-23": {
+  "at": "2026-12-23",
+  "query": "Niizawa Senzuka Kofun",
+  "result": "saved",
+  "title": "File:Niizawa Senzuka Kofun Group, gaikan-minami-1.jpg"
+ },
+ "kofun-24": {
+  "at": "2026-12-23",
+  "query": "Ozuka Kofun decorated tomb",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-25": {
+  "at": "2026-12-23",
+  "query": "Shotoku Taishi eden",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-01": {
+  "at": "2026-12-23",
+  "query": "Charter Oath 1868 painting",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Go seimon u.png"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Evangelist 1868-05-07- Vol 39 Iss 19 (IA sim evangelist-and-religious-review 1868-05-07 39 19).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Annual report of the Territorial Superintendent of common schools for the year 1868 (IA annualreportofte00utah).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Portraits of Yorkshire worthies - selected from the National Exhibition of Works of Art, at Leeds, 1868 (IA portraitsofyorks02hail).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Gentleman's magazine library - being a classified collection of the chief contents of the Gentleman's magazine from 1731 to 1868 (IA b24873573 0005).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Gentleman's magazine library - being a classified collection of the chief contents of the Gentleman's magazine from 1731 to 1868. Edited by George Laurence Gomme (IA gentlemansmagazi18gommuoft).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Gentleman's magazine library - being a classified collection of the chief contents of the Gentleman's magazine from 1731 to 1868. Edited by George Laurence Gomme (IA gentlemansmagaz29gomm).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Gentleman's magazine library - being a classified collection of the chief contents of the Gentleman's magazine from 1731 to 1868. Edited by George Laurence Gomme (IA gentlemansmagazi29gommuoft).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Andros tracts- being a collection of pamphlets and official papers issued during the period between the overthrow of the Andros government and the establishment of the second (IA androstractsbein03whitiala).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Leaders of the people - studies in democratic history (IA leadersofpeoples00clayiala).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Hudibras - in three parts, written in the time of the late wars (IA hudibrasinthreep01butl 0).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:National Anti-Slavery Standard (IA 7c51ef10-31ae-4e78-8bfd-dd74e2db7eb1).pdf"
+   }
+  ]
+ },
+ "meiji-02": {
+  "at": "2026-12-23",
+  "query": "Haibutsu kishaku headless jizo statues",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-04": {
+  "at": "2026-12-23",
+  "query": "Kaitakushi Sapporo main office building",
+  "result": "saved",
+  "title": "File:KaitakushiSapporoHonchosha1873-restoration.jpg"
+ },
+ "meiji-05": {
+  "at": "2026-12-23",
+  "query": "Haihan-chiken painting Kobori Tomoto",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-07": {
+  "at": "2026-12-23",
+  "query": "Iwakura Mission 1872 photograph",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-08": {
+  "at": "2026-12-23",
+  "query": "Kaichi School Matsumoto",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-09": {
+  "at": "2026-12-23",
+  "query": "Tomioka silk mill ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-11": {
+  "at": "2026-12-23",
+  "query": "Kirishitan prohibition kosatsu notice board",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-12": {
+  "at": "2026-12-23",
+  "query": "Chiken land certificate Meiji",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-13": {
+  "at": "2026-12-23",
+  "query": "Seikanron debate ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-15": {
+  "at": "2026-12-23",
+  "query": "Ganghwa Treaty 1876 photograph",
+  "result": "saved",
+  "title": "File:GanghwaTreaty.jpg"
+ },
+ "meiji-16": {
+  "at": "2026-12-23",
+  "query": "Satsuma Rebellion ukiyo-e",
+  "result": "saved",
+  "title": "File:Seinansensou 1.jpg"
+ },
+ "meiji-17": {
+  "at": "2026-12-23",
+  "query": "Shuri Castle old photograph Meiji",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-19": {
+  "at": "2026-12-23",
+  "query": "Bank of Japan silver convertible note 1885",
+  "result": "saved",
+  "title": "File:Old 1 Yen Bank of Japan Silver convertible note - Watermark.jpg"
+ },
+ "meiji-20": {
+  "at": "2026-12-23",
+  "query": "Ukigumo Futabatei Shimei 1887",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-21": {
+  "at": "2026-12-23",
+  "query": "Promulgation of the Meiji Constitution ukiyo-e",
+  "result": "saved",
+  "title": "File:Celebrating the Promulgation of the Meiji Constitution by Kobayashi Ikuhide.jpg"
+ },
+ "meiji-22": {
+  "at": "2026-12-23",
+  "query": "Imperial Rescript on Education 1890",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-23": {
+  "at": "2026-12-23",
+  "query": "Ashio copper mine Meiji photograph",
+  "result": "saved",
+  "title": "File:Ashio Copper Mine circa 1895.JPG"
+ },
+ "meiji-24": {
+  "at": "2026-12-23",
+  "query": "Rokumeikan ukiyo-e",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Chikamatsu Kiken buto no ryakuke.jpg"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:WUL-chi05 03887 鹿鳴館貴夫人慈善会図.pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:WUL-chi05 03886 於鹿鳴館貴婦人慈善会之図.pdf"
+   }
+  ]
+ },
+ "meiji-25": {
+  "at": "2026-12-23",
+  "query": "First Sino-Japanese War ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-26": {
+  "at": "2026-12-23",
+  "query": "Treaty of Shimonoseki 1895 peace conference",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Treaty of Ancon in the light of international law (IA treatyofanconinl00bela).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Engineering and Mining Journal 1895-04-20- Vol 59 Iss 16 (IA sim engineering-and-mining-journal 1895-04-20 59 16).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The New York Times 1895-05-07- Vol 44 Iss 13637 (IA per new-york-times-magazine the-new-york-times 1895-05-07 44 13637).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan and world peace (IA japanworldpeace00kawa).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan and world peace (IA japanworldpeace01kawa).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan and world peace (IA cu31924023233517).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japanese aggression in Asia (1895-1930) Japan's dream of Hakko Ichuo (eight corners of the world under Japanese rule). (IA japaneseaggressi00rhee).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Korea, treaties and agreements (IA koreatreatiesagr00carnrich).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Manchuria, treaties and agreements (IA cu31924017505979).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Manchuria, treaties and agreements (IA cu31924007405446).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Korea, treaties and agreements (IA cu31924017506613).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Treaties and agreements with and concerning China, 1894-1919 (IA cu31924017545231).pdf"
+   }
+  ]
+ },
+ "meiji-28": {
+  "at": "2026-12-23",
+  "query": "Yawata Steel Works Meiji photograph",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-29": {
+  "at": "2026-12-23",
+  "query": "Anglo-Japanese Alliance 1902",
+  "result": "saved",
+  "title": "File:Anglo-Japanese Alliance. Yamatohime and Britannia.jpg"
+ },
+ "meiji-30": {
+  "at": "2026-12-23",
+  "query": "Russo-Japanese War ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-31": {
+  "at": "2026-12-23",
+  "query": "Treaty of Portsmouth 1905 conference",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-33": {
+  "at": "2026-12-23",
+  "query": "Japan-Korea Annexation Treaty 1910",
+  "result": "none",
+  "tried": []
+ },
+ "meiji-34": {
+  "at": "2026-12-23",
+  "query": "Yokohama port Meiji era photograph",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Life in Japan, as seen through a missionary's spectacles in the twilight of the 19th century (IA lifeinjapanassee00gard).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan - described and illustrated by the Japanese (IA gri 33125008616175).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Românul 1863-03-09.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Victoria Daily Times (1905-11-13) (IA victoriadailytimes19051113).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Brinkley - Japan - Volume 1.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan by the Japanese (1904).djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Lafcadio Hearn - Out of the East (1895).djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Hayashi Isamu Stamp Co., 1930 (Importers, Exporters, & Dealers in Postage Stamps & Accessories for Collection, Osaka, Japan) (ANS Chapman brothers business correspondence) (IA hayashiisamustam00haya).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Out Of The East.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan and Korea.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The secret memoirs of Count Tadasu Hayashi, G. C. V. O. (IA secretmemoirsofc01haya).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:In lotus-land Japan (IA inlotuslandjapan00pont).pdf"
+   }
+  ]
+ },
+ "meiji-35": {
+  "at": "2026-12-23",
+  "query": "Seito magazine 1911 cover",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-01": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Daigo portrait Shojoko-ji",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-02": {
+  "at": "2026-12-23",
+  "query": "Battle of Minatogawa",
+  "result": "saved",
+  "title": "File:Great-Battle-of-Minatogawa-by-Takeuchi-Tacho.png"
+ },
+ "muromachi-03": {
+  "at": "2026-12-23",
+  "query": "Yoshimizu Shrine Yoshino",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-04": {
+  "at": "2026-12-23",
+  "query": "Jinno Shotoki manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-05": {
+  "at": "2026-12-23",
+  "query": "Tenryu-ji garden Sogenchi",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-06": {
+  "at": "2026-12-23",
+  "query": "Taiheiki emaki",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-08": {
+  "at": "2026-12-23",
+  "query": "Renga Tsukubashu",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-09": {
+  "at": "2026-12-23",
+  "query": "Wokou scroll",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-10": {
+  "at": "2026-12-23",
+  "query": "Nanzen-ji Sanmon",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-12": {
+  "at": "2026-12-23",
+  "query": "Daikaku-ji Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-14": {
+  "at": "2026-12-23",
+  "query": "Kinkaku-ji",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-16": {
+  "at": "2026-12-23",
+  "query": "Noh mask Muromachi",
+  "result": "saved",
+  "title": "File:Myoga'akujo type noh mask, Muromachi period, 1400s-1500s AD, wood, polychromy - Tokyo National Museum - Ueno Park, Tokyo, Japan - DSC09007.jpg"
+ },
+ "muromachi-17": {
+  "at": "2026-12-23",
+  "query": "Eiraku Tsuho coin",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Eiraku-Tsuho.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:YONG LE TONG BAO Eiraku Tsūhō Gin SILVER COIN BACK.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:YONG LE TONG BAO Eiraku Tsūhō Gin SILVER COIN FRONT.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 03.png"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 05.png"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 04.png"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 06.png"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 01.png"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:Eiraku Tsūhō (永樂通寶) - Dr. Luke Roberts 02.png"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Sekō Tsūhō - Dr. Luke Roberts 02.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Sekō Tsūhō - Dr. Luke Roberts 01.jpg"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Japanese crest Eirakusenn.svg"
+   }
+  ]
+ },
+ "muromachi-18": {
+  "at": "2026-12-23",
+  "query": "Sugaura Nagahama",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-19": {
+  "at": "2026-12-23",
+  "query": "Aso Bay Tsushima",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-20": {
+  "at": "2026-12-23",
+  "query": "Tsukinami fuzoku zu byobu",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-21": {
+  "at": "2026-12-23",
+  "query": "Ishiyamadera engi emaki",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-22": {
+  "at": "2026-12-23",
+  "query": "Yagyu tokusei hibun",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-23": {
+  "at": "2026-12-23",
+  "query": "Bankoku shinryo bell",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Bankoku Shinryo - Inscription.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:North Hall and Tomoya House for Bankoku-Shinryo Bell in Shuri Castle.JPG"
+   }
+  ]
+ },
+ "muromachi-24": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Gakko",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-25": {
+  "at": "2026-12-23",
+  "query": "Honpo-ji Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "muromachi-29": {
+  "at": "2026-12-23",
+  "query": "Koga Kubo",
+  "result": "saved",
+  "title": "File:Ashikaga Shigeuji Koga Kubo.png"
+ },
+ "muromachi-30": {
+  "at": "2026-12-23",
+  "query": "Shinori Date Hakodate",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.1 jp",
+    "title": "File:Shinorikosen.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.1 jp",
+    "title": "File:Shinoritateato hyoutyuu.jpg"
+   }
+  ]
+ },
+ "nara-01": {
+  "at": "2026-12-23",
+  "query": "Heijo Palace Daigokuden",
+  "result": "none",
+  "tried": []
+ },
+ "nara-02": {
+  "at": "2026-12-23",
+  "query": "Wado kaichin coin",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Wado Copper Mine Archaeological Site - Descriptive Sign.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of a collection of coins, etc., comprising a number of Mexican curios, also several very fine and rare coins. (08-16-1887) (IA catalogueofcolle00wood 15).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of a collection of coins, etc., comprising a number of Mexican curios, also several very fine and rare coins. (08-16-1887) (IA catalogueofcolle00wood 31).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japanese sword-mounts - a descriptive catalogue of the collection of J.C. Hawkshaw, Esq., M.A., of Hollycombe, Liphook (IA japaneseswordmou00joly).pdf"
+   }
+  ]
+ },
+ "nara-03": {
+  "at": "2026-12-23",
+  "query": "Kojiki manuscript",
+  "result": "saved",
+  "title": "File:Kojiki Shinpukuji.jpg"
+ },
+ "nara-04": {
+  "at": "2026-12-23",
+  "query": "Izumo Fudoki manuscript",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:A History of the Japanese People by Francis Brinkley, c1915.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The development of Japan (IA cu31924023233046).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The development of Japan (IA developmentofjap00latoiala).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:A history of the Japanese people from the earliest times to the end of the Meiji era (IA historyofjapanes01brin 0).pdf"
+   }
+  ]
+ },
+ "nara-05": {
+  "at": "2026-12-23",
+  "query": "Kibi Daijin Nitto Emaki",
+  "result": "none",
+  "tried": []
+ },
+ "nara-06": {
+  "at": "2026-12-23",
+  "query": "Ryo no gige",
+  "result": "none",
+  "tried": []
+ },
+ "nara-07": {
+  "at": "2026-12-23",
+  "query": "Nihon Shoki manuscript",
+  "result": "saved",
+  "title": "File:Nihongi by Aston.djvu"
+ },
+ "nara-10": {
+  "at": "2026-12-23",
+  "query": "Nagaya mokkan",
+  "result": "none",
+  "tried": []
+ },
+ "nara-11": {
+  "at": "2026-12-23",
+  "query": "Hokkeji Nara",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan04s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan17s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan06s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan10s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan24o.JPG"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan13s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan03s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan05s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan07s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan20s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan12s3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.5",
+    "title": "File:140531 Hokkeji Nara Japan21s3.jpg"
+   }
+  ]
+ },
+ "nara-14": {
+  "at": "2026-12-23",
+  "query": "Dazaifu government office ruins",
+  "result": "none",
+  "tried": []
+ },
+ "nara-15": {
+  "at": "2026-12-23",
+  "query": "Kuni-kyo ruins",
+  "result": "none",
+  "tried": []
+ },
+ "nara-16": {
+  "at": "2026-12-23",
+  "query": "Kokubunji ruins",
+  "result": "none",
+  "tried": []
+ },
+ "nara-17": {
+  "at": "2026-12-23",
+  "query": "Todaiji kaiden zu",
+  "result": "none",
+  "tried": []
+ },
+ "nara-18": {
+  "at": "2026-12-23",
+  "query": "Shigaraki palace ruins",
+  "result": "none",
+  "tried": []
+ },
+ "nara-19": {
+  "at": "2026-12-23",
+  "query": "Todaiji Daibutsu",
+  "result": "none",
+  "tried": []
+ },
+ "nara-20": {
+  "at": "2026-12-23",
+  "query": "Toshodaiji",
+  "result": "none",
+  "tried": []
+ },
+ "nara-21": {
+  "at": "2026-12-23",
+  "query": "Shosoin",
+  "result": "none",
+  "tried": []
+ },
+ "nara-23": {
+  "at": "2026-12-23",
+  "query": "Manyoshu manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "nara-25": {
+  "at": "2026-12-23",
+  "query": "Usa Jingu",
+  "result": "none",
+  "tried": []
+ },
+ "nara-26": {
+  "at": "2026-12-23",
+  "query": "Tagajo ruins",
+  "result": "none",
+  "tried": []
+ },
+ "nara-27": {
+  "at": "2026-12-23",
+  "query": "Nagaoka-kyo",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_abe_masahiro": {
   "at": "2026-12-23",
   "query": "Abe Masahiro portrait",
   "result": "saved",
   "title": "File:Abe Masahiro Portrait.png"
  },
+ "portrait-p_abe_no_nakamaro": {
+  "at": "2026-12-23",
+  "query": "Abe no Nakamaro",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_ashikaga_takauji": {
   "at": "2026-12-23",
   "query": "Ashikaga Takauji portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ashikaga_yoshimitsu": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Yoshimitsu portrait",
+  "result": "saved",
+  "title": "File:Yoshimitsu Ashikaga enlarged.jpg"
+ },
+ "portrait-p_ashikaga_yoshinori": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Yoshinori portrait",
   "result": "none",
   "tried": []
  },
@@ -1515,6 +2371,12 @@
   "query": "Ennin Jikaku Daishi",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_fujiwara_fuhito": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Fuhito",
+  "result": "saved",
+  "title": "File:Fujiwara-Fuhito.jpg"
  },
  "portrait-p_fujiwara_no_fuyutsugu": {
   "at": "2026-12-23",
@@ -1570,6 +2432,18 @@
   "result": "saved",
   "title": "File:Fukuzawa Yukichi by Kawamura Kiyoo.jpg"
  },
+ "portrait-p_futabatei_shimei": {
+  "at": "2026-12-23",
+  "query": "Futabatei Shimei",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ganjin": {
+  "at": "2026-12-23",
+  "query": "Ganjin Toshodaiji",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_genshin": {
   "at": "2026-12-23",
   "query": "Genshin Eshin Sozu",
@@ -1581,6 +2455,18 @@
   "query": "Emperor Go-Daigo portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_gokameyama": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Kameyama",
+  "result": "saved",
+  "title": "File:Emperor Go-Kameyama.jpg"
+ },
+ "portrait-p_gokomatsu": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Komatsu",
+  "result": "saved",
+  "title": "File:Emperor Go-Komatsu.jpg"
  },
  "portrait-p_gomizunoo_tenno": {
   "at": "2026-12-23",
@@ -1606,6 +2492,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_gyoki": {
+  "at": "2026-12-23",
+  "query": "Gyoki statue",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_harris": {
   "at": "2026-12-23",
   "query": "Townsend Harris portrait",
@@ -1627,6 +2519,12 @@
  "portrait-p_heizei_tenno": {
   "at": "2026-12-23",
   "query": "Emperor Heizei",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_hiratsuka_raicho": {
+  "at": "2026-12-23",
+  "query": "Hiratsuka Raicho",
   "result": "none",
   "tried": []
  },
@@ -1660,11 +2558,41 @@
   "result": "saved",
   "title": "File:Ii Naosuke Portrait by Ii Naoyasu.jpg"
  },
+ "portrait-p_inoue_kaoru": {
+  "at": "2026-12-23",
+  "query": "Inoue Kaoru",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_inoue_kowashi": {
+  "at": "2026-12-23",
+  "query": "Inoue Kowashi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_ippen": {
   "at": "2026-12-23",
   "query": "Ippen portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_ishikawa_takuboku": {
+  "at": "2026-12-23",
+  "query": "Ishikawa Takuboku",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_itagaki_taisuke": {
+  "at": "2026-12-23",
+  "query": "Itagaki Taisuke",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ito_hirobumi": {
+  "at": "2026-12-23",
+  "query": "Ito Hirobumi",
+  "result": "saved",
+  "title": "File:Ito Hirobumi as President of Rikken Seiyu Kai in 1903.jpg"
  },
  "portrait-p_iwakura_tomomi": {
   "at": "2026-12-23",
@@ -1689,6 +2617,12 @@
   "query": "Emperor Kanmu portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_katayama_sen": {
+  "at": "2026-12-23",
+  "query": "Katayama Sen",
+  "result": "saved",
+  "title": "File:Sen Katayama.jpg"
  },
  "portrait-p_katsu_kaishu": {
   "at": "2026-12-23",
@@ -1720,11 +2654,23 @@
   "result": "saved",
   "title": "File:Sanjūrokkasen-gaku - 2 - Kanō Tan’yū - Ki no Tsurayuki.jpg"
  },
+ "portrait-p_kibi_no_makibi": {
+  "at": "2026-12-23",
+  "query": "Kibi no Makibi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_kido_takayoshi": {
   "at": "2026-12-23",
   "query": "Kido Takayoshi photograph",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_kitabatake_chikafusa": {
+  "at": "2026-12-23",
+  "query": "Kitabatake Chikafusa",
+  "result": "saved",
+  "title": "File:Kitabatake Chikafusa.jpg"
  },
  "portrait-p_kobayashi_issa": {
   "at": "2026-12-23",
@@ -1738,9 +2684,39 @@
   "result": "saved",
   "title": "File:Emperor Komei Portrait by Koyama Shotaro 1902.png"
  },
+ "portrait-p_komura_jutaro": {
+  "at": "2026-12-23",
+  "query": "Komura Jutaro",
+  "result": "saved",
+  "title": "File:JutaroKomura.jpeg"
+ },
+ "portrait-p_kotoku_shusui": {
+  "at": "2026-12-23",
+  "query": "Kotoku Shusui",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_kukai": {
   "at": "2026-12-23",
   "query": "Kukai portrait Kobo Daishi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_kuroda_kiyotaka": {
+  "at": "2026-12-23",
+  "query": "Kuroda Kiyotaka",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_kusunoki_masashige": {
+  "at": "2026-12-23",
+  "query": "Kusunoki Masashige",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_li_hongzhang": {
+  "at": "2026-12-23",
+  "query": "Li Hongzhang",
   "result": "none",
   "tried": []
  },
@@ -1762,9 +2738,21 @@
   "result": "saved",
   "title": "File:Matsudaira Yoshinaga.jpg"
  },
+ "portrait-p_matsukata_masayoshi": {
+  "at": "2026-12-23",
+  "query": "Matsukata Masayoshi",
+  "result": "saved",
+  "title": "File:Matsukata Masayoshi 1917.jpg"
+ },
  "portrait-p_matsuo_basho": {
   "at": "2026-12-23",
   "query": "Matsuo Basho portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_matsuura_takeshiro": {
+  "at": "2026-12-23",
+  "query": "Matsuura Takeshiro",
   "result": "none",
   "tried": []
  },
@@ -1822,6 +2810,18 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_muso_soseki": {
+  "at": "2026-12-23",
+  "query": "Muso Soseki portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_mutsu_munemitsu": {
+  "at": "2026-12-23",
+  "query": "Mutsu Munemitsu",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_nakanooe": {
   "at": "2026-12-23",
   "query": "Emperor Tenji Hyakunin Isshu",
@@ -1846,9 +2846,21 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_okakura_tenshin": {
+  "at": "2026-12-23",
+  "query": "Okakura Kakuzo",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_okubo_toshimichi": {
   "at": "2026-12-23",
   "query": "Okubo Toshimichi photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_okuma_shigenobu": {
+  "at": "2026-12-23",
+  "query": "Okuma Shigenobu",
   "result": "none",
   "tried": []
  },
@@ -1861,6 +2873,12 @@
  "portrait-p_oshio_heihachiro": {
   "at": "2026-12-23",
   "query": "Oshio Heihachiro portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_otomo_no_yakamochi": {
+  "at": "2026-12-23",
+  "query": "Otomo no Yakamochi",
   "result": "none",
   "tried": []
  },
@@ -1935,6 +2953,12 @@
   "result": "saved",
   "title": "File:Sei Shonagon2.jpg"
  },
+ "portrait-p_shibusawa_eiichi": {
+  "at": "2026-12-23",
+  "query": "Shibusawa Eiichi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_shimazu_hisamitsu": {
   "at": "2026-12-23",
   "query": "Shimazu Hisamitsu photograph",
@@ -1950,6 +2974,12 @@
  "portrait-p_shirakawa": {
   "at": "2026-12-23",
   "query": "Emperor Shirakawa",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_shomu_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Shomu",
   "result": "none",
   "tried": []
  },
@@ -1995,9 +3025,21 @@
   "result": "saved",
   "title": "File:Taira no Masakado 01.jpg"
  },
+ "portrait-p_takano_fusataro": {
+  "at": "2026-12-23",
+  "query": "Takano Fusataro",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_takasugi_shinsaku": {
   "at": "2026-12-23",
   "query": "Takasugi Shinsaku photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tanaka_shozo": {
+  "at": "2026-12-23",
+  "query": "Tanaka Shozo",
   "result": "none",
   "tried": []
  },
@@ -2061,6 +3103,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_tokutomi_roka": {
+  "at": "2026-12-23",
+  "query": "Tokutomi Roka",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_tomo_no_yoshio": {
   "at": "2026-12-23",
   "query": "Tomo no Yoshio Ban Dainagon",
@@ -2073,11 +3121,35 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_tsubouchi_shoyo": {
+  "at": "2026-12-23",
+  "query": "Tsubouchi Shoyo",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tsuda_umeko": {
+  "at": "2026-12-23",
+  "query": "Tsuda Umeko",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_uchimura_kanzo": {
+  "at": "2026-12-23",
+  "query": "Uchimura Kanzo",
+  "result": "saved",
+  "title": "File:Uchimura Kanzo.jpg"
+ },
  "portrait-p_uda_tenno": {
   "at": "2026-12-23",
   "query": "Emperor Uda",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_uesugi_norizane": {
+  "at": "2026-12-23",
+  "query": "Uesugi Norizane",
+  "result": "saved",
+  "title": "File:UesugiNorizaneTomb.jpg"
  },
  "portrait-p_umayado_no_o": {
   "at": "2026-12-23",
@@ -2085,11 +3157,23 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_wake_no_kiyomaro": {
+  "at": "2026-12-23",
+  "query": "Wake no Kiyomaro",
+  "result": "saved",
+  "title": "File:Wake no Kiyomaro.png"
+ },
  "portrait-p_watanabe_kazan": {
   "at": "2026-12-23",
   "query": "Watanabe Kazan portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_yamagata_aritomo": {
+  "at": "2026-12-23",
+  "query": "Yamagata Aritomo",
+  "result": "saved",
+  "title": "File:Yamagata Aritomo.jpg"
  },
  "portrait-p_yamauchi_toyoshige": {
   "at": "2026-12-23",
@@ -2097,9 +3181,312 @@
   "result": "saved",
   "title": "File:Yamauchi Toyoshige.png"
  },
+ "portrait-p_yosano_akiko": {
+  "at": "2026-12-23",
+  "query": "Yosano Akiko",
+  "result": "saved",
+  "title": "File:Akiko Yosano.jpg"
+ },
  "portrait-p_yoshida_shoin": {
   "at": "2026-12-23",
   "query": "Yoshida Shoin portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_yuri_kimimasa": {
+  "at": "2026-12-23",
+  "query": "Yuri Kimimasa",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-01": {
+  "at": "2026-12-23",
+  "query": "Surrender of Japan USS Missouri 1945",
+  "result": "saved",
+  "title": "File:Surrender of Japan - USS Missouri (restored).jpg"
+ },
+ "postwar-02": {
+  "at": "2026-12-23",
+  "query": "Dai-ichi Seimei building GHQ",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-03": {
+  "at": "2026-12-23",
+  "query": "Zaibatsu dissolution holding company 1946",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-04": {
+  "at": "2026-12-23",
+  "query": "Shinto shrine Japan 1940s photograph",
+  "result": "saved",
+  "title": "File:A children in Japanese traditional religion costume for a ceremony at a Shinto shrine in Taihoku 1942 01.jpg"
+ },
+ "postwar-05": {
+  "at": "2026-12-23",
+  "query": "1946 Japanese general election women voting",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-06": {
+  "at": "2026-12-23",
+  "query": "May Day 1946 Tokyo Imperial Plaza",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Militant Volume 10 No. 6.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Fleet Hospital 115 Guam (IA FleetHospital115GuamCruiseBook).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The National geographic magazine (IA nationalgeograp191908nati).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Economic factors of Japan's national security policy. (IA economicfactorso00sako).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Chaplain (IA chaplain264gene).pdf"
+   }
+  ]
+ },
+ "postwar-07": {
+  "at": "2026-12-23",
+  "query": "Land reform Japan 1947 farmers",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "画像ではない",
+    "title": "File:World land reform - a selective bibliography (IA worldlandreforms55gooc).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Meaning of the 9-Party Communist Conference (1947).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Trade and technology - maintaining the U.S.-Japan security relationship in the post-cold war era. (IA tradetechnologym00hald).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Land ownership - a bibliography of selected references (IA landownershipbib22hann).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Chinese agricultural publications from the Republic of China since 1947 (IA chineseagricultu81loga).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Militant Volume 11 No. 3.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Militant Volume 11 No. 43.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Militant Volume 11 No. 7.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Militant Volume 11 No. 26.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:A bibliography of dissertations and theses on cooperatives (IA bibliographyofdi13furb).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Extension service review (IA CAT10252415195).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Japanese agricultural economy (IA japaneseagricult07brow).pdf"
+   }
+  ]
+ },
+ "postwar-08": {
+  "at": "2026-12-23",
+  "query": "Promulgation of the Constitution of Japan 1946",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-09": {
+  "at": "2026-12-23",
+  "query": "Japanese school classroom 1947",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "画像ではない",
+    "title": "File:NDL11904787 Classroom Procedures in Elementary School.pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:A practical headquarters budget exercise for financial management students at the Naval Postgraduate School. (IA practicalheadqua00eids).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Courses of study, grades IX, X, XI and XII Social studies - geography, 1947 (IA coursesofstudygr00onta 6).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Economic factors of Japan's national security policy. (IA economicfactorso00sako).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Catalogue of books for public school libraries in the city of New York. (IA catalogueofbooks00newy 0).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Programme for Empire Day in the Schools of Ontario, 1944 (IA programmeforempi00onta 0).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:School Life- U.S. Office of Education, Federal Security Agency 1945-46 (IA schoollifeusoffi28unse 0).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:School Life- U.S. Office of Education, Federal Security Agency 1946-47 (IA schoollifeusoffi29unse 0).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:School Life- U.S. Office of Education, Federal Security Agency 1948-49 (IA schoollifeusoffi31unse 0).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:School Life- Office of Education, U.S. Department of Health, Education, and Welfare 1952-53 (IA schoollifeoffice35unse).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Province Of Alberta (Alberta Canada) (IA provinceofalbert00albe).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Technology transfer - a look at the Federal sector. (IA technologytransf00timm).pdf"
+   }
+  ]
+ },
+ "postwar-10": {
+  "at": "2026-12-23",
+  "query": "Joseph Dodge 1949 Japan",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-11": {
+  "at": "2026-12-23",
+  "query": "Japan factory 1950s industry",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-12": {
+  "at": "2026-12-23",
+  "query": "Treaty of San Francisco signing 1951",
+  "result": "saved",
+  "title": "File:Treaty of peace with japan.jpg"
+ },
+ "postwar-13": {
+  "at": "2026-12-23",
+  "query": "Daigo Fukuryu Maru",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-14": {
+  "at": "2026-12-23",
+  "query": "National Diet Building Tokyo 1950s",
+  "result": "saved",
+  "title": "File:Aeral view of National Diet Building in 1952.jpg"
+ },
+ "postwar-15": {
+  "at": "2026-12-23",
+  "query": "Danchi 1950s Japan housing",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:赤羽台團地模型.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Link (IA link266unse).pdf"
+   }
+  ]
+ },
+ "postwar-16": {
+  "at": "2026-12-23",
+  "query": "Soviet Japanese Joint Declaration 1956",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "画像ではない",
+    "title": "File:NDL11920810 Def. Doc. No. 184- Joint Declaration by the United States of America, United Kingdom of Great Britain and Northern Ireland, Union of Soviet Socialist Republics, China, Australia, Belgium, Canada, Costa Rica, Cuba, Czechos...pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:The northern territories- case study in Japanese-Soviet relations (IA northernterritor00thom).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:The Chinese perception of the spectrum of the Sino-Soviet territorial conflict. (IA chineseperceptio00good).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Federal Register 1956-09-14- Vol 21 Iss 179 (IA sim federal-register-find 1956-09-14 21 179).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:The Iranian revolution and its impact on the future of Soviet-Iranian relations - an assessment. (IA iranianrevolutio00masc).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Taiwan and the Sino-Soviet dispute. (IA taiwansinosoviet00stoc).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Glasnost and secrecy in the Soviet military (IA glasnostsecrecyi00tsyp).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:American perspectives on the vagaries of Soviet negotiating behavior. (IA americanperspect00rats).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:The Soviet Nordic Nuclear Weapon Free Zone proposal (IA thesovietnordicn1094530655).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Nuclear winter and nuclear policy- implications for U.S. and Soviet deterrence strategies (IA nuclearwinternuc00grif).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:International law situation and documents - 1956 Situation, documents and commentary on recent developments in the international law of the sea (IA internationallaw1957nava).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Russians debate the Kuril Islands territorial dispute- an aspect of Russo-Japanese relations in the post-Cold War world. (IA russiansdebateku00graf).pdf"
+   }
+  ]
+ },
+ "postwar-17": {
+  "at": "2026-12-23",
+  "query": "Anpo protests 1960 Diet",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-18": {
+  "at": "2026-12-23",
+  "query": "Tokyo 1960s street Ginza",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-19": {
+  "at": "2026-12-23",
+  "query": "Shinkansen 0 series 1964",
   "result": "none",
   "tried": []
  }
