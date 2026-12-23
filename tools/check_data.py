@@ -144,7 +144,7 @@ def main():
                         W(f'返信・引用にハッシュタグ: {x.get("text","")[:15]}')
                     if len(EMOJI.findall(full)) > 2:
                         E(f'絵文字が3つ以上: {full[:15]}')
-                    if t.get('sensitive') and (EMOJI.search(full) or '草' in full):
+                    if t.get('sensitive') and (EMOJI.search(full) or re.search('(?<![一-龥])草', full)):
                         E(f'sensitive なのに絵文字か「草」: {full[:15]}')
                     if BUNGO.search(x.get('text') or '') and x.get('tone') != '要は' and DB_type(accounts, x.get('by')) != 'official':
                         W(f'書き言葉の言い回し: {x.get("text","")[:20]}')

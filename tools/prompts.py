@@ -50,12 +50,37 @@ def main():
                 continue  # まだ実物の画像を探している途中
             waiting.append((key, e['name'], t.get('title', ''), im.get('caption', ''), im.get('prompt', '')))
 
+    if '--refresh' in sys.argv:
+        # 渡したまとまりの中身を、今のデータ（説明とプロンプト）に合わせて書き直す
+        cur = {}
+        for e in eras:
+            pth = os.path.join(ROOT, 'data', 'eras', e['id'] + '.json')
+            if os.path.exists(pth):
+                for t in json.load(open(pth, encoding='utf-8')).get('threads', []):
+                    im = (t.get('post') or {}).get('image') or {}
+                    cur[im.get('key') or t['id']] = (e['name'], t.get('title', ''), im.get('caption', ''), im.get('prompt', ''))
+        for name in sorted(set(issued.values())):
+            keys = sorted([k for k, v in issued.items() if v == name and k in cur])
+            write_batch(name, [(k,) + cur[k] for k in keys])
+        print('まとまりを書き直しました', len(set(issued.values())))
+        return
     n_batch = len(set(issued.values()))
     made = []
     while len(waiting) >= BATCH or (flush and waiting):
         chunk, waiting = waiting[:BATCH], waiting[BATCH:]
         n_batch += 1
         name = f'batch-{n_batch:02d}.txt'
+        for x in chunk:
+            issued[x[0]] = name
+        write_batch(name, chunk)
+        made.append(name)
+    with open(issued_p, 'w', encoding='utf-8') as f:
+        json.dump(issued, f, ensure_ascii=False, indent=1, sort_keys=True)
+    print('登録した絵', len(gen), '件 / 新しいまとまり', made, '/ 待ち', len(waiting))
+
+
+def write_batch(name, chunk):
+    if True:
         lines = [f'レキポス 画像プロンプト {name}（{len(chunk)}枚）', '',
                  '・できた絵は、各項目の「ファイル名」で img/gen/ に置いてください（拡張子は png / jpg / webp のどれでも可）。',
                  '・絵はアプリ内で「イメージ」と表示します。実在の人物の顔は描かないでください。文字も入れないでください。',
@@ -63,13 +88,8 @@ def main():
         for i, (key, era, title, cap, prompt) in enumerate(chunk, 1):
             lines += [f'【{i}】{era}｜{title}', f'ファイル名：{key}', f'内容：{cap}',
                       f'プロンプト：{prompt}　実在の人物の顔は描かない。文字を入れない。落ち着いた色調の絵。', '']
-            issued[key] = name
         with open(os.path.join(ROOT, 'prompts', name), 'w', encoding='utf-8') as f:
             f.write('\n'.join(lines))
-        made.append(name)
-    with open(issued_p, 'w', encoding='utf-8') as f:
-        json.dump(issued, f, ensure_ascii=False, indent=1, sort_keys=True)
-    print('登録した絵', len(gen), '件 / 新しいまとまり', made, '/ 待ち', len(waiting))
 
 
 if __name__ == '__main__':
