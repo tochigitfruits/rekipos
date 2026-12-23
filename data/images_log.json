@@ -2312,9 +2312,27 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_arai_hakuseki": {
+  "at": "2026-12-23",
+  "query": "Arai Hakuseki portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_ashikaga_takauji": {
   "at": "2026-12-23",
   "query": "Ashikaga Takauji portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ashikaga_yoshiaki": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Yoshiaki portrait",
+  "result": "saved",
+  "title": "File:Ashikaga Yoshiaki.jpg"
+ },
+ "portrait-p_ashikaga_yoshimasa": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Yoshimasa portrait",
   "result": "none",
   "tried": []
  },
@@ -2354,6 +2372,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_deguchi_onisaburo": {
+  "at": "2026-12-23",
+  "query": "Deguchi Onisaburo",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_dogen": {
   "at": "2026-12-23",
   "query": "Dogen portrait",
@@ -2369,6 +2393,12 @@
  "portrait-p_ennin": {
   "at": "2026-12-23",
   "query": "Ennin Jikaku Daishi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_francisco_xavier": {
+  "at": "2026-12-23",
+  "query": "Francis Xavier Kobe City Museum",
   "result": "none",
   "tried": []
  },
@@ -2498,6 +2528,18 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_hamaguchi_osachi": {
+  "at": "2026-12-23",
+  "query": "Hamaguchi Osachi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_hara_takashi": {
+  "at": "2026-12-23",
+  "query": "Hara Takashi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_harris": {
   "at": "2026-12-23",
   "query": "Townsend Harris portrait",
@@ -2528,6 +2570,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_hojo_soun": {
+  "at": "2026-12-23",
+  "query": "Hojo Soun portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_hojo_tokimune": {
   "at": "2026-12-23",
   "query": "Hojo Tokimune portrait",
@@ -2552,11 +2600,23 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_ichikawa_fusae": {
+  "at": "2026-12-23",
+  "query": "Ichikawa Fusae",
+  "result": "saved",
+  "title": "File:Ichikawa Fusae (cropped).jpg"
+ },
  "portrait-p_ii_naosuke": {
   "at": "2026-12-23",
   "query": "Ii Naosuke portrait",
   "result": "saved",
   "title": "File:Ii Naosuke Portrait by Ii Naoyasu.jpg"
+ },
+ "portrait-p_inoue_junnosuke": {
+  "at": "2026-12-23",
+  "query": "Inoue Junnosuke",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_inoue_kaoru": {
   "at": "2026-12-23",
@@ -2570,9 +2630,21 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_inukai_tsuyoshi": {
+  "at": "2026-12-23",
+  "query": "Inukai Tsuyoshi",
+  "result": "saved",
+  "title": "File:Inukai Tsuyoshi.jpg"
+ },
  "portrait-p_ippen": {
   "at": "2026-12-23",
   "query": "Ippen portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ishida_mitsunari": {
+  "at": "2026-12-23",
+  "query": "Ishida Mitsunari portrait",
   "result": "none",
   "tried": []
  },
@@ -2593,6 +2665,12 @@
   "query": "Ito Hirobumi",
   "result": "saved",
   "title": "File:Ito Hirobumi as President of Rikken Seiyu Kai in 1903.jpg"
+ },
+ "portrait-p_ito_mansho": {
+  "at": "2026-12-23",
+  "query": "Ito Mancio Tintoretto",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_iwakura_tomomi": {
   "at": "2026-12-23",
@@ -2624,11 +2702,29 @@
   "result": "saved",
   "title": "File:Sen Katayama.jpg"
  },
+ "portrait-p_kato_takaaki": {
+  "at": "2026-12-23",
+  "query": "Kato Takaaki",
+  "result": "saved",
+  "title": "File:Kato Takaaki circa 1915.jpg"
+ },
+ "portrait-p_kato_tomosaburo": {
+  "at": "2026-12-23",
+  "query": "Kato Tomosaburo",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_katsu_kaishu": {
   "at": "2026-12-23",
   "query": "Katsu Kaishu photograph",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_katsura_taro": {
+  "at": "2026-12-23",
+  "query": "Katsura Taro",
+  "result": "saved",
+  "title": "File:Prince Katsura Tarō.jpg"
  },
  "portrait-p_katsushika_hokusai": {
   "at": "2026-12-23",
@@ -2647,6 +2743,12 @@
   "query": "Kazunomiya Chikako",
   "result": "saved",
   "title": "File:和宮親子内親王.jpg"
+ },
+ "portrait-p_kennyo": {
+  "at": "2026-12-23",
+  "query": "Kennyo portrait",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_ki_no_tsurayuki": {
   "at": "2026-12-23",
@@ -2677,6 +2779,25 @@
   "query": "Kobayashi Issa portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_kobutei": {
+  "at": "2026-12-23",
+  "query": "Emperor Guangwu of Han Yan Liben",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Emperor Wen Of Han.jpeg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:HanZhaoDiLiuFuling.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:HanZhaoDiLiuFuling (cropped).jpg"
+   }
+  ]
  },
  "portrait-p_komei_tenno": {
   "at": "2026-12-23",
@@ -2719,6 +2840,12 @@
   "query": "Li Hongzhang",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_makino_nobuaki": {
+  "at": "2026-12-23",
+  "query": "Makino Nobuaki",
+  "result": "saved",
+  "title": "File:Makino Nobuaki 1900.jpg"
  },
  "portrait-p_matsudaira_katamori": {
   "at": "2026-12-23",
@@ -2786,6 +2913,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_minobe_tatsukichi": {
+  "at": "2026-12-23",
+  "query": "Minobe Tatsukichi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_miyoshi_kiyoyuki": {
   "at": "2026-12-23",
   "query": "Miyoshi Kiyoyuki",
@@ -2801,6 +2934,12 @@
  "portrait-p_morse": {
   "at": "2026-12-23",
   "query": "Edward Sylvester Morse",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_motoori_norinaga": {
+  "at": "2026-12-23",
+  "query": "Motoori Norinaga portrait",
   "result": "none",
   "tried": []
  },
@@ -2846,6 +2985,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_oda_nobunaga": {
+  "at": "2026-12-23",
+  "query": "Oda Nobunaga portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_okakura_tenshin": {
   "at": "2026-12-23",
   "query": "Okakura Kakuzo",
@@ -2882,6 +3027,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_ozaki_yukio": {
+  "at": "2026-12-23",
+  "query": "Ozaki Yukio",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_perry": {
   "at": "2026-12-23",
   "query": "Matthew Calbraith Perry portrait",
@@ -2899,6 +3050,21 @@
   "query": "Yevfimy Putyatin portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_rennyo": {
+  "at": "2026-12-23",
+  "query": "Rennyo portrait",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Praises of Amida, 1907.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Masterpieces selected from the Kôrin school- with biographical sketches of the artists of the school, and some critical descriptions (IA gri 33125001228499).pdf"
+   }
+  ]
  },
  "portrait-p_rezanov": {
   "at": "2026-12-23",
@@ -2929,6 +3095,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_saionji_kinmochi": {
+  "at": "2026-12-23",
+  "query": "Saionji Kinmochi",
+  "result": "saved",
+  "title": "File:Kinmochi Saionji.jpg"
+ },
  "portrait-p_sakamoto_ryoma": {
   "at": "2026-12-23",
   "query": "Sakamoto Ryoma photograph",
@@ -2953,11 +3125,29 @@
   "result": "saved",
   "title": "File:Sei Shonagon2.jpg"
  },
+ "portrait-p_sen_no_rikyu": {
+  "at": "2026-12-23",
+  "query": "Sen no Rikyu portrait Hasegawa Tohaku",
+  "result": "saved",
+  "title": "File:Sen no Rikyu JPN (cropped).jpg"
+ },
+ "portrait-p_sesshu": {
+  "at": "2026-12-23",
+  "query": "Sesshu self portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_shibusawa_eiichi": {
   "at": "2026-12-23",
   "query": "Shibusawa Eiichi",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_shidehara_kijuro": {
+  "at": "2026-12-23",
+  "query": "Shidehara Kijuro",
+  "result": "saved",
+  "title": "File:Kijuro shidehara.jpg"
  },
  "portrait-p_shimazu_hisamitsu": {
   "at": "2026-12-23",
@@ -3007,6 +3197,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_suzuki_bunji": {
+  "at": "2026-12-23",
+  "query": "Suzuki Bunji",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_tachibana_no_hayanari": {
   "at": "2026-12-23",
   "query": "Tachibana no Hayanari",
@@ -3025,6 +3221,12 @@
   "result": "saved",
   "title": "File:Taira no Masakado 01.jpg"
  },
+ "portrait-p_takahashi_korekiyo": {
+  "at": "2026-12-23",
+  "query": "Takahashi Korekiyo",
+  "result": "saved",
+  "title": "File:The old house of TAKAHASHI Korekiyo at Edo-Tokyo Open Air Architectural Museum, Koganei City.jpg"
+ },
  "portrait-p_takano_fusataro": {
   "at": "2026-12-23",
   "query": "Takano Fusataro",
@@ -3037,6 +3239,24 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_takeda_katsuyori": {
+  "at": "2026-12-23",
+  "query": "Takeda Katsuyori portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_takeda_shingen": {
+  "at": "2026-12-23",
+  "query": "Takeda Shingen portrait",
+  "result": "saved",
+  "title": "File:Takeda Shingen portrait scroll.jpg"
+ },
+ "portrait-p_tanaka_giichi": {
+  "at": "2026-12-23",
+  "query": "Tanaka Giichi",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_tanaka_shozo": {
   "at": "2026-12-23",
   "query": "Tanaka Shozo",
@@ -3046,6 +3266,12 @@
  "portrait-p_tanuma_okitsugu": {
   "at": "2026-12-23",
   "query": "Tanuma Okitsugu portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_terauchi_masatake": {
+  "at": "2026-12-23",
+  "query": "Terauchi Masatake",
   "result": "none",
   "tried": []
  },
@@ -3121,6 +3347,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_toyotomi_hideyoshi": {
+  "at": "2026-12-23",
+  "query": "Toyotomi Hideyoshi portrait",
+  "result": "saved",
+  "title": "File:Portrait of Toyotomi Hideyoshi.jpg"
+ },
  "portrait-p_tsubouchi_shoyo": {
   "at": "2026-12-23",
   "query": "Tsubouchi Shoyo",
@@ -3157,6 +3389,12 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_wakatsuki_reijiro": {
+  "at": "2026-12-23",
+  "query": "Wakatsuki Reijiro",
+  "result": "saved",
+  "title": "File:Reijiro Wakatsuki posing cropped.jpg"
+ },
  "portrait-p_wake_no_kiyomaro": {
   "at": "2026-12-23",
   "query": "Wake no Kiyomaro",
@@ -3190,6 +3428,12 @@
  "portrait-p_yoshida_shoin": {
   "at": "2026-12-23",
   "query": "Yoshida Shoin portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_yoshino_sakuzo": {
+  "at": "2026-12-23",
+  "query": "Yoshino Sakuzo",
   "result": "none",
   "tried": []
  },
@@ -3487,6 +3731,817 @@
  "postwar-19": {
   "at": "2026-12-23",
   "query": "Shinkansen 0 series 1964",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-20": {
+  "at": "2026-12-23",
+  "query": "Treaty on Basic Relations between Japan and the Republic of Korea",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-21": {
+  "at": "2026-12-23",
+  "query": "Yokkaichi petrochemical complex 1960s",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-22": {
+  "at": "2026-12-23",
+  "query": "Okinawa reversion 1972",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-23": {
+  "at": "2026-12-23",
+  "query": "Japan China Joint Communique 1972",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Joint Communique of Japan and China.jpg"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Commanders Digest 1972-06-15- Vol 12 Iss 6 (IA sim commanders-digest 1972-06-15 12 6).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Commanders Digest 1972-10-12- Vol 12 Iss 23 (IA sim commanders-digest 1972-10-12 12 23).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Commanders Digest November 04, 1971-May 04, 1972- Vol 11 Index (IA sim commanders-digest november-04-1971-may-04-1972 11 index).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Bridging the Strait implications for Japan and the United States following a peaceful reunification of China and Taiwan (IA bridgingstraitim109453053).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Trump on China - Putting America First (November 2, 2020).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The US-Japan alliance 1951-1976. (IA usjapanalliance100free).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The U.S. security interest in China. (IA ussecurityintere00lars).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan and North Korea - the growing accommodation between Japan and North Korea and its effect on the national security of the United States. (IA japannorthkoreag00huls).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:United States interests in China - a post-normalization analysis. (IA unitedstatesinte00brow).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Sino-Japanese relations- cooperation, competition, or status quo? (IA sinojapaneserela109454162).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Nixon, Joint Congressional Leadership - July 10, 1974(Gerald Ford Library)(1552734).pdf"
+   }
+  ]
+ },
+ "postwar-24": {
+  "at": "2026-12-23",
+  "query": "1973 oil crisis Japan toilet paper",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-25": {
+  "at": "2026-12-23",
+  "query": "Plaza Hotel New York",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-26": {
+  "at": "2026-12-23",
+  "query": "Berlin Wall 1989 fall",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Juggling on the Berlin Wall 1a.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:West and East Germans at the Brandenburg Gate in 1989.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:BerlinWall-BrandenburgGate.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Fall of the Berlin Wall 1989, people walking.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 10.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 22.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 23.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 02.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 03.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 01.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 08.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 2.0",
+    "title": "File:Berlin 1989, Fall der Mauer, Chute du mur 18.jpg"
+   }
+  ]
+ },
+ "postwar-27": {
+  "at": "2026-12-23",
+  "query": "UNTAC Cambodia 1992",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "画像ではない",
+    "title": "File:Emblem of Cambodia (1992–1993).svg"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Flag of Cambodia (1992–1993).svg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 7.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 5.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 4.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 8.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 2.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 6.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 1.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:UNTAC-Kambodscha 3.jpg"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:Peacemaking in Cambodia- blueprint for a new world order? (IA peacemakingincam00fuji).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:CAMBODIA- POST ELECTIONS AND U.S. POLICY OPTIONS (IA gov.gpo.fdsys.CHRG-105shrg52952).pdf"
+   }
+  ]
+ },
+ "postwar-28": {
+  "at": "2026-12-23",
+  "query": "National Diet Building",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-29": {
+  "at": "2026-12-23",
+  "query": "Great Hanshin earthquake 1995 Kobe",
+  "result": "none",
+  "tried": []
+ },
+ "postwar-30": {
+  "at": "2026-12-23",
+  "query": "2011 Tohoku earthquake tsunami damage",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-01": {
+  "at": "2026-12-23",
+  "query": "Shinnyodo engi ashigaru",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-02": {
+  "at": "2026-12-23",
+  "query": "Yoshizaki gobo Rennyo",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-03": {
+  "at": "2026-12-23",
+  "query": "Byodoin Uji",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-04": {
+  "at": "2026-12-23",
+  "query": "Kaga Ikko ikki",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-05": {
+  "at": "2026-12-23",
+  "query": "Ginkakuji Kannonden",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Kannonden of Jishoji (Ginkakuji) Temple 2.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Kannonden of Jishoji (Ginkakuji) Temple 3.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Kannonden of Jishoji (Ginkakuji) Temple 1.JPG"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:View of Kogetsudai and Kannonden of Jishoji (Ginkakuji) Temple.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:View of Ginshadan, Kogetsudai and Kannonden of Jishoji (Ginkakuji) Temple.jpg"
+   }
+  ]
+ },
+ "sengoku-06": {
+  "at": "2026-12-23",
+  "query": "Hojo Soun portrait",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-07": {
+  "at": "2026-12-23",
+  "query": "Iwami Ginzan mabu",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-08": {
+  "at": "2026-12-23",
+  "query": "Rakuchu rakugai zu",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-09": {
+  "at": "2026-12-23",
+  "query": "Koshu Hatto no Shidai",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-10": {
+  "at": "2026-12-23",
+  "query": "Tanegashima matchlock",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-11": {
+  "at": "2026-12-23",
+  "query": "Francis Xavier Kobe City Museum",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-12": {
+  "at": "2026-12-23",
+  "query": "Wokou scroll",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-13": {
+  "at": "2026-12-23",
+  "query": "Nanban byobu",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-14": {
+  "at": "2026-12-23",
+  "query": "Sakai old map moat",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-15": {
+  "at": "2026-12-23",
+  "query": "Ishiyama Honganji",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-16": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Yoshiaki portrait",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-17": {
+  "at": "2026-12-23",
+  "query": "Nagashino byobu",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-18": {
+  "at": "2026-12-23",
+  "query": "Karajishi Kano Eitoku",
+  "result": "saved",
+  "title": "File:Kano Eitoku 002.jpg"
+ },
+ "sengoku-19": {
+  "at": "2026-12-23",
+  "query": "Azuchi rakuichi",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-20": {
+  "at": "2026-12-23",
+  "query": "Tensho embassy 1586",
+  "result": "saved",
+  "title": "File:First Japanese Embassy to Europe 1586.png"
+ },
+ "sengoku-21": {
+  "at": "2026-12-23",
+  "query": "Honnoji ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-22": {
+  "at": "2026-12-23",
+  "query": "Kenchi cho Taiko",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-23": {
+  "at": "2026-12-23",
+  "query": "Bateren tsuiho rei",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-24": {
+  "at": "2026-12-23",
+  "query": "Sen no Rikyu portrait Hasegawa Tohaku",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-25": {
+  "at": "2026-12-23",
+  "query": "Katanagari rei document",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-26": {
+  "at": "2026-12-23",
+  "query": "Toyotomi Hideyoshi shuinjo",
+  "result": "none",
+  "tried": []
+ },
+ "sengoku-27": {
+  "at": "2026-12-23",
+  "query": "Hizen Nagoya castle byobu",
+  "result": "saved",
+  "title": "File:Hizen Nagoya Castle byobu by Kano Mitsunobu.jpg"
+ },
+ "sengoku-28": {
+  "at": "2026-12-23",
+  "query": "Sekigahara byobu",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-01": {
+  "at": "2026-12-23",
+  "query": "Suzuki Bunji Yuaikai",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-02": {
+  "at": "2026-12-23",
+  "query": "1913 Taisho political crisis Diet crowd",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-03": {
+  "at": "2026-12-23",
+  "query": "Twenty-One Demands 1915",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-04": {
+  "at": "2026-12-23",
+  "query": "Kawasaki Dockyard Kobe Taisho",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-05": {
+  "at": "2026-12-23",
+  "query": "Chuo Koron 1916",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-06": {
+  "at": "2026-12-23",
+  "query": "Rice riots 1918 Japan",
+  "result": "saved",
+  "title": "File:Map of the Japanese rice riots of 1918.jpg"
+ },
+ "taisho-07": {
+  "at": "2026-12-23",
+  "query": "Japanese troops Vladivostok 1918 Siberian Intervention",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-08": {
+  "at": "2026-12-23",
+  "query": "Hara Takashi cabinet 1918",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-09": {
+  "at": "2026-12-23",
+  "query": "March 1st Movement 1919 Korea",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-10": {
+  "at": "2026-12-23",
+  "query": "Signing of Peace Treaty Hall of Mirrors Versailles 1919",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-11": {
+  "at": "2026-12-23",
+  "query": "Shin Fujin Kyokai Hiratsuka Raicho Ichikawa Fusae",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-12": {
+  "at": "2026-12-23",
+  "query": "Washington Naval Conference 1921",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-13": {
+  "at": "2026-12-23",
+  "query": "Suiheisha declaration 1922",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-14": {
+  "at": "2026-12-23",
+  "query": "Great Kanto earthquake 1923 Tokyo",
+  "result": "saved",
+  "title": "File:Enshrine Ceremony of the Bone of Buddha in Great Kanto Earthquake memorial hall.jpg"
+ },
+ "taisho-15": {
+  "at": "2026-12-23",
+  "query": "Kato Takaaki cabinet 1924",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Premier Takaaki Kato.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Cabinet (de) coalition japonais - btv1b531364932.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Takaaki Katō Cabinet 19250329.jpg"
+   }
+  ]
+ },
+ "taisho-16": {
+  "at": "2026-12-23",
+  "query": "JOAK Atagoyama radio station 1925",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-17": {
+  "at": "2026-12-23",
+  "query": "Peace Preservation Law 1925 Japan",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-18": {
+  "at": "2026-12-23",
+  "query": "1928 general election Japan poster",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-19": {
+  "at": "2026-12-23",
+  "query": "1927 Showa financial crisis bank run",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-20": {
+  "at": "2026-12-23",
+  "query": "Huanggutun incident 1928 Zhang Zuolin",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-21": {
+  "at": "2026-12-23",
+  "query": "Inoue Junnosuke",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-22": {
+  "at": "2026-12-23",
+  "query": "London Naval Conference 1930",
+  "result": "saved",
+  "title": "File:London Naval Conference 1930.jpg"
+ },
+ "taisho-23": {
+  "at": "2026-12-23",
+  "query": "Mukden Incident 1931 Liutiaohu railway",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-24": {
+  "at": "2026-12-23",
+  "query": "May 15 Incident 1932 Inukai",
+  "result": "saved",
+  "title": "File:Tsuyoshi Inukai May 15 Incident Asahi Shimbun.png"
+ },
+ "taisho-25": {
+  "at": "2026-12-23",
+  "query": "Lytton Commission 1932",
+  "result": "saved",
+  "title": "File:Lytton Commission in Shanghai.jpg"
+ },
+ "taisho-26": {
+  "at": "2026-12-23",
+  "query": "Minobe Tatsukichi",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-27": {
+  "at": "2026-12-23",
+  "query": "Oomoto Ayabe Kameoka Onisaburo",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-28": {
+  "at": "2026-12-23",
+  "query": "February 26 Incident 1936",
+  "result": "saved",
+  "title": "File:Lt Nibu Masatada Rebels Feb 26 Incident 1936.png"
+ },
+ "taisho-29": {
+  "at": "2026-12-23",
+  "query": "Marco Polo Bridge Lugou",
+  "result": "saved",
+  "title": "File:Thomas Child - Marco Polo Bridge (Lugou Qiao), Peking, 1877 NA01-75.jpg"
+ },
+ "taisho-30": {
+  "at": "2026-12-23",
+  "query": "National Mobilization Law 1938 Japan poster",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-31": {
+  "at": "2026-12-23",
+  "query": "Attack on Pearl Harbor 1941",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-32": {
+  "at": "2026-12-23",
+  "query": "Tokyo 1945 air raid aftermath",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-33": {
+  "at": "2026-12-23",
+  "query": "Battle of Okinawa 1945",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-34": {
+  "at": "2026-12-23",
+  "query": "Hiroshima Prefectural Industrial Promotion Hall",
+  "result": "none",
+  "tried": []
+ },
+ "taisho-35": {
+  "at": "2026-12-23",
+  "query": "Cecilienhof Potsdam Conference 1945",
+  "result": "saved",
+  "title": "File:Potsdam Conference group portrait, July 1945.jpg"
+ },
+ "yayoi-01": {
+  "at": "2026-12-23",
+  "query": "Yayoi period rice paddy reconstruction",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-02": {
+  "at": "2026-12-23",
+  "query": "Itazuke site Fukuoka",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Itazuke Ruins.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japan Airlines - JAL (Japan Air Commuter - JAC) Saab 340B Plus JA8642.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:NDL11612953 676- Cable, Telegraph and Telephone, Binder No. 6, 1 May - 15 Aug 1950 part1.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:NDL11612953 676- Cable, Telegraph and Telephone, Binder No. 6, 1 May - 15 Aug 1950 part3.pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:NDL11612953 676- Cable, Telegraph and Telephone, Binder No. 6, 1 May - 15 Aug 1950 part2.pdf"
+   }
+  ]
+ },
+ "yayoi-03": {
+  "at": "2026-12-23",
+  "query": "Doigahama site Yayoi",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Yamaguchi géolocalisation relief.svg"
+   }
+  ]
+ },
+ "yayoi-04": {
+  "at": "2026-12-23",
+  "query": "Yayoi pottery jar",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-05": {
+  "at": "2026-12-23",
+  "query": "Yayoi period bronze iron artifacts",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-06": {
+  "at": "2026-12-23",
+  "query": "Ishibocho stone reaping knife",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-07": {
+  "at": "2026-12-23",
+  "query": "Tareyanagi site Inakadate",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:Tareyanagi site.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Tareyanagi ruins paddy field.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Tareyanagi ruin doki.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Tareyanagi ruin Inagadate village.jpg"
+   }
+  ]
+ },
+ "yayoi-08": {
+  "at": "2026-12-23",
+  "query": "Zoku-Jomon pottery Hokkaido",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-09": {
+  "at": "2026-12-23",
+  "query": "Otsuka site Yokohama Yayoi moat",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-10": {
+  "at": "2026-12-23",
+  "query": "Yoshinogari",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-11": {
+  "at": "2026-12-23",
+  "query": "Kamekan jar burial Yayoi",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-12": {
+  "at": "2026-12-23",
+  "query": "Dotaku bronze bell",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-13": {
+  "at": "2026-12-23",
+  "query": "Kojindani bronze swords",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Koujindani Remains 03.JPG"
+   }
+  ]
+ },
+ "yayoi-14": {
+  "at": "2026-12-23",
+  "query": "Lelang commandery artifact",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-15": {
+  "at": "2026-12-23",
+  "query": "Shiudeyama site Kagawa",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-16": {
+  "at": "2026-12-23",
+  "query": "King of Na gold seal",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-17": {
+  "at": "2026-12-23",
+  "query": "Toro site Shizuoka",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-18": {
+  "at": "2026-12-23",
+  "query": "Book of the Later Han",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-20": {
+  "at": "2026-12-23",
+  "query": "Tatetsuki burial mound",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-21": {
+  "at": "2026-12-23",
+  "query": "Wajinden Records of the Three Kingdoms",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-22": {
+  "at": "2026-12-23",
+  "query": "Sanguozhi manuscript Wei",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-23": {
+  "at": "2026-12-23",
+  "query": "Sankakubuchi shinjukyo bronze mirror",
+  "result": "none",
+  "tried": []
+ },
+ "yayoi-24": {
+  "at": "2026-12-23",
+  "query": "Hashihaka kofun Makimuku",
   "result": "none",
   "tried": []
  }

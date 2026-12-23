@@ -449,6 +449,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Abe_Masahiro_Portrait.png",
   "title": "Abe Masahiro Portrait"
  },
+ "portrait-p_ashikaga_yoshiaki": {
+  "author": "Published by Meguro Shoten (目黒書店)",
+  "commonsTitle": "File:Ashikaga Yoshiaki.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_ashikaga_yoshiaki.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ashikaga_Yoshiaki.jpg",
+  "title": "Ashikaga Yoshiaki"
+ },
  "portrait-p_ashikaga_yoshimitsu": {
   "author": "",
   "commonsTitle": "File:Yoshimitsu Ashikaga enlarged.jpg",
@@ -557,6 +566,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Razan_Hayashi.jpg",
   "title": "Razan Hayashi"
  },
+ "portrait-p_ichikawa_fusae": {
+  "author": "sekaitsushin",
+  "commonsTitle": "File:Ichikawa Fusae (cropped).jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_ichikawa_fusae.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ichikawa_Fusae_(cropped).jpg",
+  "title": "Ichikawa Fusae (cropped)"
+ },
  "portrait-p_ii_naosuke": {
   "author": "Ii Naoyasu (1851-1935)",
   "commonsTitle": "File:Ii Naosuke Portrait by Ii Naoyasu.jpg",
@@ -565,6 +583,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Ii_Naosuke_Portrait_by_Ii_Naoyasu.jpg",
   "title": "Ii Naosuke Portrait by Ii Naoyasu"
+ },
+ "portrait-p_inukai_tsuyoshi": {
+  "author": "Unknown authorUnknown author",
+  "commonsTitle": "File:Inukai Tsuyoshi.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_inukai_tsuyoshi.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Inukai_Tsuyoshi.jpg",
+  "title": "Inukai Tsuyoshi"
  },
  "portrait-p_ito_hirobumi": {
   "author": "Unknown authorUnknown author",
@@ -592,6 +619,24 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Sen_Katayama.jpg",
   "title": "Sen Katayama"
+ },
+ "portrait-p_kato_takaaki": {
+  "author": "Bain",
+  "commonsTitle": "File:Kato Takaaki circa 1915.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_kato_takaaki.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kato_Takaaki_circa_1915.jpg",
+  "title": "Kato Takaaki circa 1915"
+ },
+ "portrait-p_katsura_taro": {
+  "author": "故桂公爵記念事業会",
+  "commonsTitle": "File:Prince Katsura Tarō.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_katsura_taro.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Prince_Katsura_Tar%C5%8D.jpg",
+  "title": "Prince Katsura Tarō"
  },
  "portrait-p_kawaji_toshiakira": {
   "author": "published by 東洋文化協會 (The Eastern Culture Association)",
@@ -647,6 +692,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:JutaroKomura.jpeg",
   "title": "JutaroKomura"
  },
+ "portrait-p_makino_nobuaki": {
+  "author": "ウィーンの写真館？",
+  "commonsTitle": "File:Makino Nobuaki 1900.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_makino_nobuaki.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Makino_Nobuaki_1900.jpg",
+  "title": "Makino Nobuaki 1900"
+ },
  "portrait-p_matsudaira_katamori": {
   "author": "Photographer is unknown",
   "commonsTitle": "File:Matsudaira Katamori and his Samurai.jpg",
@@ -701,6 +755,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Stele_of_Petitjean_1865_DSCN0663_20100903.JPG",
   "title": "Stele of Petitjean 1865 DSCN0663 20100903"
  },
+ "portrait-p_saionji_kinmochi": {
+  "author": "published by 東京合資會社冨山房 (The Fuzanbo Publishing Co. Tokyo,Japan)",
+  "commonsTitle": "File:Kinmochi Saionji.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_saionji_kinmochi.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kinmochi_Saionji.jpg",
+  "title": "Kinmochi Saionji"
+ },
  "portrait-p_sakanoue_no_tamuramaro": {
   "author": "Kikuchi Yōsai",
   "commonsTitle": "File:Sakanoue Tamuramaro.jpg",
@@ -719,6 +782,24 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sei_Shonagon2.jpg",
   "title": "Sei Shonagon2"
  },
+ "portrait-p_sen_no_rikyu": {
+  "author": "painted by 長谷川等伯, calligraphy by 春屋宗園",
+  "commonsTitle": "File:Sen no Rikyu JPN (cropped).jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_sen_no_rikyu.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sen_no_Rikyu_JPN_(cropped).jpg",
+  "title": "Sen no Rikyu JPN (cropped)"
+ },
+ "portrait-p_shidehara_kijuro": {
+  "author": "Shidehara Peace Foundation",
+  "commonsTitle": "File:Kijuro shidehara.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_shidehara_kijuro.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kijuro_shidehara.jpg",
+  "title": "Kijuro shidehara"
+ },
  "portrait-p_taira_no_masakado": {
   "author": "Unknown authorUnknown author",
   "commonsTitle": "File:Taira no Masakado 01.jpg",
@@ -727,6 +808,24 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Taira_no_Masakado_01.jpg",
   "title": "Taira no Masakado 01"
+ },
+ "portrait-p_takahashi_korekiyo": {
+  "author": "ウィキ太郎(Wiki Taro)",
+  "commonsTitle": "File:The old house of TAKAHASHI Korekiyo at Edo-Tokyo Open Air Architectural Museum, Koganei City.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_takahashi_korekiyo.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_old_house_of_TAKAHASHI_Korekiyo_at_Edo-Tokyo_Open_Air_Architectural_Museum,_Koganei_City.jpg",
+  "title": "The old house of TAKAHASHI Korekiyo at Edo-Tokyo Open Air Architectural Museum, Koganei City"
+ },
+ "portrait-p_takeda_shingen": {
+  "author": "Unknown authorUnknown author",
+  "commonsTitle": "File:Takeda Shingen portrait scroll.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_takeda_shingen.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Takeda_Shingen_portrait_scroll.jpg",
+  "title": "Takeda Shingen portrait scroll"
  },
  "portrait-p_tokugawa_hidetada": {
   "author": "Unknown (A painter of the Kanō school)",
@@ -755,6 +854,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshimune.jpg",
   "title": "Portrait of Tokugawa Yoshimune"
  },
+ "portrait-p_toyotomi_hideyoshi": {
+  "author": "Unknown authorUnknown author",
+  "commonsTitle": "File:Portrait of Toyotomi Hideyoshi.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_toyotomi_hideyoshi.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Toyotomi_Hideyoshi.jpg",
+  "title": "Portrait of Toyotomi Hideyoshi"
+ },
  "portrait-p_uchimura_kanzo": {
   "author": "益本重雄, 藤沢音吉",
   "commonsTitle": "File:Uchimura Kanzo.jpg",
@@ -772,6 +880,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:UesugiNorizaneTomb.jpg",
   "title": "UesugiNorizaneTomb"
+ },
+ "portrait-p_wakatsuki_reijiro": {
+  "author": "Unknown authorUnknown author",
+  "commonsTitle": "File:Reijiro Wakatsuki posing cropped.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/portrait-p_wakatsuki_reijiro.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_posing_cropped.jpg",
+  "title": "Reijiro Wakatsuki posing cropped"
  },
  "portrait-p_wake_no_kiyomaro": {
   "author": "Yoshitoshi",
@@ -844,5 +961,104 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Aeral_view_of_National_Diet_Building_in_1952.jpg",
   "title": "Aeral view of National Diet Building in 1952"
+ },
+ "sengoku-18": {
+  "author": "Kanō Eitoku",
+  "commonsTitle": "File:Kano Eitoku 002.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/sengoku-18.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kano_Eitoku_002.jpg",
+  "title": "Chinese Lions (Karajishi)"
+ },
+ "sengoku-20": {
+  "author": "German 'newspaper' Newe Zeyttung",
+  "commonsTitle": "File:First Japanese Embassy to Europe 1586.png",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/sengoku-20.png",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:First_Japanese_Embassy_to_Europe_1586.png",
+  "title": "First Japanese Embassy to Europe 1586"
+ },
+ "sengoku-27": {
+  "author": "Kanō Mitsunobu",
+  "commonsTitle": "File:Hizen Nagoya Castle byobu by Kano Mitsunobu.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/sengoku-27.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hizen_Nagoya_Castle_byobu_by_Kano_Mitsunobu.jpg",
+  "title": "Hizen Nagoya Castle byobu by Kano Mitsunobu"
+ },
+ "taisho-06": {
+  "author": "Michael Lewis",
+  "commonsTitle": "File:Map of the Japanese rice riots of 1918.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-06.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Japanese_rice_riots_of_1918.jpg",
+  "title": "Map of the Japanese rice riots of 1918"
+ },
+ "taisho-14": {
+  "author": "東京市",
+  "commonsTitle": "File:Enshrine Ceremony of the Bone of Buddha in Great Kanto Earthquake memorial hall.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-14.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Enshrine_Ceremony_of_the_Bone_of_Buddha_in_Great_Kanto_Earthquake_memorial_hall.jpg",
+  "title": "Enshrine Ceremony of the Bone of Buddha in Great Kanto Earthquake memorial hall"
+ },
+ "taisho-22": {
+  "author": "Admiral William V. Pratt",
+  "commonsTitle": "File:London Naval Conference 1930.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-22.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:London_Naval_Conference_1930.jpg",
+  "title": "London Naval Conference 1930"
+ },
+ "taisho-24": {
+  "author": "Tokyo Asahi Shimbun",
+  "commonsTitle": "File:Tsuyoshi Inukai May 15 Incident Asahi Shimbun.png",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-24.png",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tsuyoshi_Inukai_May_15_Incident_Asahi_Shimbun.png",
+  "title": "Tsuyoshi Inukai May 15 Incident Asahi Shimbun"
+ },
+ "taisho-25": {
+  "author": "Unknown authorUnknown author",
+  "commonsTitle": "File:Lytton Commission in Shanghai.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-25.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lytton_Commission_in_Shanghai.jpg",
+  "title": "Lytton Commission in Shanghai"
+ },
+ "taisho-28": {
+  "author": "Chosakai (?)",
+  "commonsTitle": "File:Lt Nibu Masatada Rebels Feb 26 Incident 1936.png",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-28.png",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lt_Nibu_Masatada_Rebels_Feb_26_Incident_1936.png",
+  "title": "Lt Nibu Masatada Rebels Feb 26 Incident 1936"
+ },
+ "taisho-29": {
+  "author": "Thomas Child (1841-1898)",
+  "commonsTitle": "File:Thomas Child - Marco Polo Bridge (Lugou Qiao), Peking, 1877 NA01-75.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-29.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Thomas_Child_-_Marco_Polo_Bridge_(Lugou_Qiao),_Peking,_1877_NA01-75.jpg",
+  "title": "Thomas Child - Marco Polo Bridge (Lugou Qiao), Peking, 1877 NA01-75"
+ },
+ "taisho-35": {
+  "author": "not listed",
+  "commonsTitle": "File:Potsdam Conference group portrait, July 1945.jpg",
+  "fetchedAt": "2026-12-23",
+  "file": "img/commons/taisho-35.jpg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Potsdam_Conference_group_portrait,_July_1945.jpg",
+  "title": "Potsdam Conference group portrait, July 1945"
  }
 }
