@@ -245,3 +245,4 @@ main { padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 24px); outline: no
 .digest-item .avatar { width: 32px; height: 32px; font-size: .85rem; }
 .digest-n { color: var(--faint); font-size: .8rem; padding-top: 6px; text-align: right; }
 .digest-item .post-text { margin: 0; font-size: .92rem; }
+.inline-replies .post-replyto { display: none; }
