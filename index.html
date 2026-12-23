@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="">
+<meta name="description" content="タイムラインを眺める感覚で日本史の出来事とつながりを覚える学習アプリ">
+<title></title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" id="manifest-link">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/config.js"></script>
+<script>
+  // アプリ名は js/config.js の1か所だけで決める
+  (function () {
+    var c = window.APP_CONFIG;
+    document.title = c.APP_NAME + '｜' + c.APP_TAGLINE;
+    document.querySelector('meta[name="apple-mobile-web-app-title"]').setAttribute('content', c.APP_SHORT);
+    // マニフェストも設定から組み立てる（名前の書き換えを1か所で済ませるため）
+    var base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
+    var m = {
+      name: c.APP_NAME, short_name: c.APP_SHORT, description: c.APP_TAGLINE,
+      start_url: base, scope: base, display: 'standalone', orientation: 'portrait',
+      background_color: c.THEME_COLOR, theme_color: c.THEME_COLOR, lang: 'ja',
+      icons: [
+        { src: base + 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { src: base + 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+        { src: base + 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        { src: base + 'icons/icon.svg', sizes: 'any', type: 'image/svg+xml' }
+      ]
+    };
+    document.getElementById('manifest-link').setAttribute('href',
+      'data:application/manifest+json,' + encodeURIComponent(JSON.stringify(m)));
+  })();
+</script>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="topbar-row">
+      <button class="icon-btn" id="btn-about" aria-label="このアプリについて">
+        <img src="icons/icon.svg" alt="" class="topbar-logo">
+      </button>
+      <h1 class="app-name" data-app-name></h1>
+      <button class="icon-btn" id="btn-back" aria-label="戻る" hidden>
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <nav class="era-bar" id="era-bar" aria-label="時代を選ぶ"></nav>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="メニュー">
+    <button data-tab="home" class="tab is-active">
+      <svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+      <span>ホーム</span>
+    </button>
+    <button data-tab="trend" class="tab">
+      <svg viewBox="0 0 24 24"><path d="M9 4L7 20M17 4l-2 16M4 9h16M3 15h16"/></svg>
+      <span>トレンド</span>
+    </button>
+    <button data-tab="likes" class="tab">
+      <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+      <span>いいね</span>
+    </button>
+    <button data-tab="people" class="tab">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg>
+      <span>人物</span>
+    </button>
+  </nav>
+</div>
+
+<div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" hidden>
+  <div class="sheet-handle"></div>
+  <div class="sheet-body" id="sheet-body"></div>
+</section>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/store.js"></script>
+<script src="js/data.js"></script>
+<script src="js/render.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

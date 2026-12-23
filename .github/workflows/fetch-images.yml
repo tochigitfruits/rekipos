@@ -1,0 +1,44 @@
+name: 実物の画像を取得する
+
+on:
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: '見つからなかった画像も探し直す（yes/no）'
+        default: 'no'
+  push:
+    branches: [main]
+    paths:
+      - 'data/eras/**'
+      - 'img/gen/**'
+  schedule:
+    - cron: '30 18 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wikimedia Commons から PD / CC0 の画像を取得
+        run: |
+          if [ "${{ github.event.inputs.retry }}" = "yes" ]; then python tools/fetch_images.py --max=150 --retry; else python tools/fetch_images.py --max=150; fi
+      - name: 届いた絵の登録とプロンプトのまとめ
+        run: python tools/prompts.py
+      - name: 変更をコミット
+        run: |
+          git config user.name "rekipos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/commons data/images.json data/images_log.json data/genimages.json prompts
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "画像の取得と登録（自動）"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

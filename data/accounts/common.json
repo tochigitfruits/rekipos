@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    { "id": "sensei", "type": "commentator", "name": "ふみ先生（解説）", "handle": "fumi_sensei", "initial": "ふ",
+      "bio": "日本史の先生役。出来事の原因と結果、用語の意味を短く説明します。架空のアカウントです。" },
+    { "id": "sensei2", "type": "commentator", "name": "時田ゼミ（解説）", "handle": "tokita_seminar", "initial": "時",
+      "bio": "難関大の論述でねらわれる「つながり」を整理する解説係。架空のアカウントです。" },
+    { "id": "quiz", "type": "quiz", "name": "トキ出題係", "handle": "toki_quiz", "initial": "問",
+      "bio": "クイズを出すだけのアカウント。答えと解説は投稿を開いた返信欄にあります。" },
+    { "id": "kouhou_kouko", "type": "official", "name": "考古ニュース（公式）", "handle": "kouko_news", "initial": "考",
+      "bio": "遺跡の発掘や研究の成果を伝える架空の報道アカウント。" },
+    { "id": "mirai", "type": "commoner", "name": "未来から見てる人", "handle": "mirai_kara", "initial": "未",
+      "bio": "後の時代から振り返ってひとこと言う架空のアカウント。" }
+  ]
+}

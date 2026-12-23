@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- C案「年輪の吹き出し」：墨色の地に、時代の層を重ねた丸い吹き出し -->
+  <rect width="512" height="512" rx="112" fill="#1f1b16"/>
+  <path d="M256 104a152 152 0 1 1-96 270l-58 30 18-62a152 152 0 0 1 136-238z" fill="#f6f1e7"/>
+  <circle cx="256" cy="256" r="104" fill="none" stroke="#b5452b" stroke-width="12"/>
+  <circle cx="256" cy="256" r="66" fill="none" stroke="#2d4a6b" stroke-width="12"/>
+  <circle cx="256" cy="256" r="28" fill="#1f1b16"/>
+</svg>

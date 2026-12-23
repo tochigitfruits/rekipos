@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- B案「巻物のタイムライン」：和紙色の地に、広げた巻物と流れる時間 -->
+  <rect width="512" height="512" rx="112" fill="#f6f1e7"/>
+  <rect x="96" y="150" width="320" height="212" fill="#fffdf8" stroke="#1f1b16" stroke-width="10"/>
+  <rect x="70" y="136" width="34" height="240" rx="12" fill="#2d4a6b"/>
+  <rect x="408" y="136" width="34" height="240" rx="12" fill="#2d4a6b"/>
+  <path d="M130 300 C190 230, 250 330, 310 250 S380 220, 392 214" fill="none" stroke="#1f1b16" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="150" cy="282" r="16" fill="#b5452b"/>
+  <circle cx="262" cy="292" r="16" fill="#b5452b"/>
+  <circle cx="370" cy="226" r="16" fill="#b5452b"/>
+</svg>
