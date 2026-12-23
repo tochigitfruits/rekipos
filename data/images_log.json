@@ -1,1 +1,1128 @@
-{}
+{
+ "asuka-01": {
+  "at": "2026-12-23",
+  "query": "Ishibutai Kofun",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-02": {
+  "at": "2026-12-23",
+  "query": "Asuka-dera Great Buddha",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Annual events in Japan (IA annualeventsinja00japa).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Selected relics of Japanese art .. (IA gri 33125015940659).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Handbook of the old shrines and temples and their treasures in Japan (IA handbookofoldshr00japa).pdf"
+   }
+  ]
+ },
+ "asuka-03": {
+  "at": "2026-12-23",
+  "query": "Emperor Wen of Sui Thirteen Emperors Scroll",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Sui Wendi Tang.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:隋文帝 杨坚.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of the collection of Mr. Bernhard D. Schramm ... (09-19-1883) (IA catalogueofcolle00hase 8).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of the collection of Mr. Bernhard D. Schramm ... (09-19-1883) (IA catalogueofcolle00hase 1).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The art of the Chinese potter from the Han dynasty to the end of the Ming (IA artofchinesepott00hobs).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Oriental ceramic art - illustrated by examples from the collection of W.T. Walters - with one hundred and sixteen plates in colors and over four hundred reproductions in black and white (IA gri 33125015239359).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Chinese art (IA chineseart01bush).pdf"
+   }
+  ]
+ },
+ "asuka-05": {
+  "at": "2026-12-23",
+  "query": "Seventeen-article constitution manuscript",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "画像ではない",
+    "title": "File:Letters and manuscripts of all of the signers of the Declaration of independence, extracted from one of the seventeen complete sets which have been formed .. (IA lettersmanuscrip00myer).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Constitution (IA constitution00bonn).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Supreme court and the Constitution (IA cu31924020105536).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Supreme court and the Constitution (IA supremecourtcons00bear).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Constitution of the United States in outline (IA constitutionofun00rush).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:History of the constitutions of Iowa.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:History of the constitutions of Iowa (IA historyofconstit00shamiala).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Sketch of Charles Pinckney's plan for a constitution, 1787; (IA sketchofcharlesp00mcla).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The constitution of the general society of the Sons of the revolution (IA constitutionofge00sonso).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The constitution and by-laws of the Union county historical society .. (IA constitutionbyla00unio).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Constitution and records of the Claim association of John County, Iowa; (IA constitutionreco00clai).pdf"
+   },
+   {
+    "skip": "画像ではない",
+    "title": "File:History of Amesbury, including the first seventeen years of Salisbury, to the separation in 1654; and Merrimac, from its incorporation in 1876; (IA historyofamesbur00merr 0).pdf"
+   }
+  ]
+ },
+ "asuka-06": {
+  "at": "2026-12-23",
+  "query": "Ono no Imoko tomb",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-07": {
+  "at": "2026-12-23",
+  "query": "Horyu-ji five-storied pagoda",
+  "result": "saved",
+  "title": "File:Horyu-ji, kondou and tou.jpg"
+ },
+ "asuka-08": {
+  "at": "2026-12-23",
+  "query": "Emperor Yang of Sui Thirteen Emperors Scroll",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-10": {
+  "at": "2026-12-23",
+  "query": "Shaka Triad Horyu-ji",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-11": {
+  "at": "2026-12-23",
+  "query": "Kentoshi ship replica",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-12": {
+  "at": "2026-12-23",
+  "query": "Tonomine Engi Emaki Iruka",
+  "result": "saved",
+  "title": "File:Irukaansatsuzu.jpg"
+ },
+ "asuka-13": {
+  "at": "2026-12-23",
+  "query": "Naniwa Palace site",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-16": {
+  "at": "2026-12-23",
+  "query": "Mizuki Dazaifu",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-17": {
+  "at": "2026-12-23",
+  "query": "Shosoin family register 702 Mino",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-18": {
+  "at": "2026-12-23",
+  "query": "Fuwa barrier site",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Interstate 295- Hessian Avenue to Repaupo Road, Gloucester County, New Jersey- Final environmental impact statement - USACE-p16021coll7-22803.pdf"
+   }
+  ]
+ },
+ "asuka-19": {
+  "at": "2026-12-23",
+  "query": "Yakushi-ji East Pagoda",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-20": {
+  "at": "2026-12-23",
+  "query": "Fuhonsen coin",
+  "result": "saved",
+  "title": "File:大福遺跡出土 富本銭.JPG"
+ },
+ "asuka-22": {
+  "at": "2026-12-23",
+  "query": "Asuka Palace site Kiyomihara",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-23": {
+  "at": "2026-12-23",
+  "query": "Fujiwara Palace site",
+  "result": "none",
+  "tried": []
+ },
+ "asuka-24": {
+  "at": "2026-12-23",
+  "query": "Takamatsuzuka Tomb mural",
+  "result": "saved",
+  "title": "File:Takamatsuzuka Tomb mural stamp.JPG"
+ },
+ "asuka-26": {
+  "at": "2026-12-23",
+  "query": "Wado kaichin coin",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 4.0",
+    "title": "File:Wado Copper Mine Archaeological Site - Descriptive Sign.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of a collection of coins, etc., comprising a number of Mexican curios, also several very fine and rare coins. (08-16-1887) (IA catalogueofcolle00wood 15).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Catalogue of a collection of coins, etc., comprising a number of Mexican curios, also several very fine and rare coins. (08-16-1887) (IA catalogueofcolle00wood 31).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japanese sword-mounts - a descriptive catalogue of the collection of J.C. Hawkshaw, Esq., M.A., of Hollycombe, Liphook (IA japaneseswordmou00joly).pdf"
+   }
+  ]
+ },
+ "bakumatsu-01": {
+  "at": "2026-12-23",
+  "query": "Perry Black Ships 1853 Japanese print",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-02": {
+  "at": "2026-12-23",
+  "query": "Perry landing Yokohama 1854",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-03": {
+  "at": "2026-12-23",
+  "query": "Treaty of Shimoda 1855 Russia Putyatin",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-04": {
+  "at": "2026-12-23",
+  "query": "Shinagawa Daiba battery",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Gotenyama shita Daiba -01.jpg"
+   }
+  ]
+ },
+ "bakumatsu-05": {
+  "at": "2026-12-23",
+  "query": "Bansho Shirabesho Kaiseisho",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-06": {
+  "at": "2026-12-23",
+  "query": "Treaty of Amity and Commerce 1858 Harris Japan",
+  "result": "saved",
+  "title": "File:Stamp US 1960 JapanTreaty100th.jpg"
+ },
+ "bakumatsu-07": {
+  "at": "2026-12-23",
+  "query": "Shoka Sonjuku Hagi",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-08": {
+  "at": "2026-12-23",
+  "query": "Yokohama-e ukiyo-e foreigners",
+  "result": "saved",
+  "title": "File:Yokohama-Sumo-Wrestler-Defeating-a-Foreigner-1861-Ipposai-Yoshifuji.png"
+ },
+ "bakumatsu-09": {
+  "at": "2026-12-23",
+  "query": "Sakuradamon Incident",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-10": {
+  "at": "2026-12-23",
+  "query": "Nihonbashi Hiroshige",
+  "result": "saved",
+  "title": "File:Nihonbashi Bridge Ichiryusai Hiroshige 1830s.png"
+ },
+ "bakumatsu-11": {
+  "at": "2026-12-23",
+  "query": "Man'en koban gold coin",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-12": {
+  "at": "2026-12-23",
+  "query": "Kazunomiya procession",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-13": {
+  "at": "2026-12-23",
+  "query": "daimyo procession ukiyo-e Tokaido",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-14": {
+  "at": "2026-12-23",
+  "query": "Namamugi Incident",
+  "result": "saved",
+  "title": "File:Namamugi incident.jpg"
+ },
+ "bakumatsu-15": {
+  "at": "2026-12-23",
+  "query": "Bombardment of Kagoshima 1863",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-16": {
+  "at": "2026-12-23",
+  "query": "Kyoto Imperial Palace gate old photograph",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Imperial Palace in Kyoto - south gate of main building.JPG"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Kyoto industrial exhibition of 1895- held in celebration of the eleven hundredth anniversary of the city's existence. Written at the request of the Kyoto city government (IA kyotoindustriale00brinrich).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Tales from old Japanese dramas (1915).djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The world and its peoples photographed and described- a political, geographical, social, and commercial history of the various countries of the world and their political dependencies; (IA worlditspeoplesp00rand).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Primitive & Mediaeval Japanese Texts (transliterated - Dickins - OUP - 1906).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Out Of The East.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Lafcadio Hearn - Out of the East (1895).djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Hundredversesfro00fujiuoft.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Blue Trousers (Waley 1928).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Brinkley - Japan - Volume 4.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Brinkley - Japan - Volume 6.djvu"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:A Japanese interior (IA japaneseinterior00bacouoft).pdf"
+   }
+  ]
+ },
+ "bakumatsu-17": {
+  "at": "2026-12-23",
+  "query": "Hamaguri Gomon Kyoto",
+  "result": "saved",
+  "title": "File:Hamaguri-Gomon 002.jpg"
+ },
+ "bakumatsu-18": {
+  "at": "2026-12-23",
+  "query": "Shimonoseki bombardment 1864 battery Beato",
+  "result": "saved",
+  "title": "File:Choshu-Battery-Capture-Shimonoseki-1864.jpg"
+ },
+ "bakumatsu-19": {
+  "at": "2026-12-23",
+  "query": "Oura Church Nagasaki old photograph",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-20": {
+  "at": "2026-12-23",
+  "query": "Satcho Alliance letter Kido Sakamoto",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-21": {
+  "at": "2026-12-23",
+  "query": "Yokohama 1860s photograph Beato",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-22": {
+  "at": "2026-12-23",
+  "query": "Second Choshu expedition",
+  "result": "saved",
+  "title": "File:Operations map of the Second Choshu Expedition by Sakamoto Ryoma.jpg"
+ },
+ "bakumatsu-23": {
+  "at": "2026-12-23",
+  "query": "uchikowashi riot Edo period",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-24": {
+  "at": "2026-12-23",
+  "query": "Eejanaika",
+  "result": "saved",
+  "title": "File:Eejanaika 3.jpg"
+ },
+ "bakumatsu-25": {
+  "at": "2026-12-23",
+  "query": "Nijo Castle Ninomaru palace",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-26": {
+  "at": "2026-12-23",
+  "query": "Kogosho conference Meiji Restoration painting",
+  "result": "none",
+  "tried": []
+ },
+ "bakumatsu-27": {
+  "at": "2026-12-23",
+  "query": "Battle of Toba-Fushimi",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-01": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Ieyasu portrait",
+  "result": "saved",
+  "title": "File:Tokugawa Ieyasu2.JPG"
+ },
+ "edo1-02": {
+  "at": "2026-12-23",
+  "query": "Nanban byobu Portuguese ship",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-03": {
+  "at": "2026-12-23",
+  "query": "Shuinsen ema ship",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-04": {
+  "at": "2026-12-23",
+  "query": "Shuri Castle old photograph",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-05": {
+  "at": "2026-12-23",
+  "query": "Fumie Christian persecution",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-06": {
+  "at": "2026-12-23",
+  "query": "Hoko-ji bell Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-07": {
+  "at": "2026-12-23",
+  "query": "Buke shohatto",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-08": {
+  "at": "2026-12-23",
+  "query": "Kyoto Imperial Palace Shishinden old photograph",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:霊元天皇即位・後西天皇譲位図屏風.jpg"
+   }
+  ]
+ },
+ "edo1-09": {
+  "at": "2026-12-23",
+  "query": "Daitokuji Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-10": {
+  "at": "2026-12-23",
+  "query": "Daimyo procession",
+  "result": "saved",
+  "title": "File:Unknown (Japan) - Insect Daimyo Procession, late 19th century - Minneapolis Institute of Art.jpg"
+ },
+ "edo1-11": {
+  "at": "2026-12-23",
+  "query": "Nikko Toshogu Yomeimon",
+  "result": "saved",
+  "title": "File:Nikko Toshogu Yomeimon M3247.jpg"
+ },
+ "edo1-12": {
+  "at": "2026-12-23",
+  "query": "Hara Castle ruins Shimabara",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-13": {
+  "at": "2026-12-23",
+  "query": "Dejima Nagasaki",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-14": {
+  "at": "2026-12-23",
+  "query": "Shumon aratame cho",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-16": {
+  "at": "2026-12-23",
+  "query": "Yui Shosetsu ukiyo-e",
+  "result": "saved",
+  "title": "File:NDL-DC 1305319-Utagawa Kunisada-東海道五十三次の内 由井 民部之助-crd.jpg"
+ },
+ "edo1-17": {
+  "at": "2026-12-23",
+  "query": "Musashi abumi Meireki fire",
+  "result": "saved",
+  "title": "File:Musashiabumi Great Fire of Meireki.jpg"
+ },
+ "edo1-18": {
+  "at": "2026-12-23",
+  "query": "Hayashi Razan portrait",
+  "result": "saved",
+  "title": "File:Razan Hayashi.jpg"
+ },
+ "edo1-20": {
+  "at": "2026-12-23",
+  "query": "Bezaisen Kitamaebune model",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-21": {
+  "at": "2026-12-23",
+  "query": "Nogyo zensho Miyazaki Yasusada",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-22": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Tsunayoshi portrait",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-23": {
+  "at": "2026-12-23",
+  "query": "Yushima Seido Edo",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-24": {
+  "at": "2026-12-23",
+  "query": "Settsu meisho zue Dojima",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-25": {
+  "at": "2026-12-23",
+  "query": "Matsuo Basho portrait",
+  "result": "saved",
+  "title": "File:Nakamura Hochu - Portrait of Matsuo Basho - 2006.210.10a-b - Yale University Art Gallery.jpg"
+ },
+ "edo1-26": {
+  "at": "2026-12-23",
+  "query": "Genroku koban",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-27": {
+  "at": "2026-12-23",
+  "query": "Ogata Korin Irises screen",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-28": {
+  "at": "2026-12-23",
+  "query": "Shotoku koban",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-29": {
+  "at": "2026-12-23",
+  "query": "Korean embassy Edo Chosen tsushinshi",
+  "result": "none",
+  "tried": []
+ },
+ "edo1-30": {
+  "at": "2026-12-23",
+  "query": "Nagasaki Tojin yashiki Chinese junk",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-01": {
+  "at": "2026-12-23",
+  "query": "Edo Castle Honmaru Edo period painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-02": {
+  "at": "2026-12-23",
+  "query": "Chinese translation western astronomy book Qing Jesuit",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Wing Yin Pang - A Historical Review of the Comparative Study of Mohism and Christianity During the Late Qing and Republican China Periods.pdf"
+   }
+  ]
+ },
+ "edo2-03": {
+  "at": "2026-12-23",
+  "query": "Koishikawa Botanical Garden Yojosho well",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-04": {
+  "at": "2026-12-23",
+  "query": "Daimyo procession Edo period painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-05": {
+  "at": "2026-12-23",
+  "query": "Mushi okuri insect repelling ritual rice Edo",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-06": {
+  "at": "2026-12-23",
+  "query": "Shirasu court Edo period magistrate trial",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-07": {
+  "at": "2026-12-23",
+  "query": "Kasa renpanjo peasant uprising Edo",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-08": {
+  "at": "2026-12-23",
+  "query": "Suzuki Harunobu woodblock print",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-09": {
+  "at": "2026-12-23",
+  "query": "Inba-numa lake Edo period map",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-10": {
+  "at": "2026-12-23",
+  "query": "Nanryo Nishugin silver coin",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-11": {
+  "at": "2026-12-23",
+  "query": "Kaitai Shinsho anatomy 1774",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-12": {
+  "at": "2026-12-23",
+  "query": "Asama eruption 1783 painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-13": {
+  "at": "2026-12-23",
+  "query": "Ezo map Edo period Kuril",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-14": {
+  "at": "2026-12-23",
+  "query": "Nanko park Shirakawa Fukushima",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: Attribution",
+    "title": "File:AroundNankoParkJp1975.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Shirakawa nanko.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.0",
+    "title": "File:Nanko-kouen(park) Reflection 反映(はんえい).jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 3.0",
+    "title": "File:Frozen Nanko - panoramio.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 3.0",
+    "title": "File:Nanko Park - panoramio.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 3.0",
+    "title": "File:Nanko Park - panoramio - Fumihiko Ueno.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:A view of the Nanko park - panoramio.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 3.0",
+    "title": "File:Nanko Park - panoramio - Fumihiko Ueno (1).jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Autamn leaves in the Nanko park - panoramio.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:南湖 - panoramio (1).jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:南湖公園 - panoramio.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:南湖公園「花月」 - panoramio (1).jpg"
+   }
+  ]
+ },
+ "edo2-15": {
+  "at": "2026-12-23",
+  "query": "Asakusa Kuramae rice storehouse ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-16": {
+  "at": "2026-12-23",
+  "query": "Yushima Seido Taiseiden",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-17": {
+  "at": "2026-12-23",
+  "query": "Laxman ship Nemuro 1792 Japanese painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-18": {
+  "at": "2026-12-23",
+  "query": "Motoori Norinaga house Suzunoya Matsusaka",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-19": {
+  "at": "2026-12-23",
+  "query": "Rezanov Nagasaki 1804 Japanese painting",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_abe_masahiro": {
+  "at": "2026-12-23",
+  "query": "Abe Masahiro portrait",
+  "result": "saved",
+  "title": "File:Abe Masahiro Portrait.png"
+ },
+ "portrait-p_chikamatsu_monzaemon": {
+  "at": "2026-12-23",
+  "query": "Chikamatsu Monzaemon portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_daikokuya_kodayu": {
+  "at": "2026-12-23",
+  "query": "Daikokuya Kodayu",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fukuzawa_yukichi": {
+  "at": "2026-12-23",
+  "query": "Fukuzawa Yukichi photograph",
+  "result": "saved",
+  "title": "File:Fukuzawa Yukichi by Kawamura Kiyoo.jpg"
+ },
+ "portrait-p_gomizunoo_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Mizunoo portrait",
+  "result": "saved",
+  "title": "File:Emperor Go-Mizunoo2.jpg"
+ },
+ "portrait-p_goto_shojiro": {
+  "at": "2026-12-23",
+  "query": "Goto Shojiro photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_harris": {
+  "at": "2026-12-23",
+  "query": "Townsend Harris portrait",
+  "result": "saved",
+  "title": "File:Townsend Harris Portrait by James Bogle 1855.png"
+ },
+ "portrait-p_hashimoto_sanai": {
+  "at": "2026-12-23",
+  "query": "Hashimoto Sanai",
+  "result": "saved",
+  "title": "File:Hashimoto sanai.jpg"
+ },
+ "portrait-p_hayashi_razan": {
+  "at": "2026-12-23",
+  "query": "Hayashi Razan portrait",
+  "result": "saved",
+  "title": "File:Razan Hayashi.jpg"
+ },
+ "portrait-p_hotta_masayoshi": {
+  "at": "2026-12-23",
+  "query": "Hotta Masayoshi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ii_naosuke": {
+  "at": "2026-12-23",
+  "query": "Ii Naosuke portrait",
+  "result": "saved",
+  "title": "File:Ii Naosuke Portrait by Ii Naoyasu.jpg"
+ },
+ "portrait-p_iwakura_tomomi": {
+  "at": "2026-12-23",
+  "query": "Iwakura Tomomi photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_jito_tenno": {
+  "at": "2026-12-23",
+  "query": "Empress Jito Hyakunin Isshu",
+  "result": "saved",
+  "title": "File:百人一首 うはかゑとき 持統天皇-Poem by Jitō Tenno (Empress Jitō), from the series One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki) MET DP141104.jpg"
+ },
+ "portrait-p_katsu_kaishu": {
+  "at": "2026-12-23",
+  "query": "Katsu Kaishu photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_katsushika_hokusai": {
+  "at": "2026-12-23",
+  "query": "Hokusai self-portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_kawaji_toshiakira": {
+  "at": "2026-12-23",
+  "query": "Kawaji Toshiakira",
+  "result": "saved",
+  "title": "File:Toshiakira Kawaji.jpg"
+ },
+ "portrait-p_kazunomiya": {
+  "at": "2026-12-23",
+  "query": "Kazunomiya Chikako",
+  "result": "saved",
+  "title": "File:和宮親子内親王.jpg"
+ },
+ "portrait-p_kido_takayoshi": {
+  "at": "2026-12-23",
+  "query": "Kido Takayoshi photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_kobayashi_issa": {
+  "at": "2026-12-23",
+  "query": "Kobayashi Issa portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_komei_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Komei portrait",
+  "result": "saved",
+  "title": "File:Emperor Komei Portrait by Koyama Shotaro 1902.png"
+ },
+ "portrait-p_matsudaira_katamori": {
+  "at": "2026-12-23",
+  "query": "Matsudaira Katamori photograph",
+  "result": "saved",
+  "title": "File:Matsudaira Katamori and his Samurai.jpg"
+ },
+ "portrait-p_matsudaira_sadanobu": {
+  "at": "2026-12-23",
+  "query": "Matsudaira Sadanobu portrait",
+  "result": "saved",
+  "title": "File:Matsudaira Sadanobu 2.jpg"
+ },
+ "portrait-p_matsudaira_yoshinaga": {
+  "at": "2026-12-23",
+  "query": "Matsudaira Yoshinaga Shungaku",
+  "result": "saved",
+  "title": "File:Matsudaira Yoshinaga.jpg"
+ },
+ "portrait-p_matsuo_basho": {
+  "at": "2026-12-23",
+  "query": "Matsuo Basho portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_mizuno_tadakuni": {
+  "at": "2026-12-23",
+  "query": "Mizuno Tadakuni portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_nakanooe": {
+  "at": "2026-12-23",
+  "query": "Emperor Tenji Hyakunin Isshu",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_nakatomi_no_kamatari": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Kamatari portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_okubo_toshimichi": {
+  "at": "2026-12-23",
+  "query": "Okubo Toshimichi photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ooka_tadasuke": {
+  "at": "2026-12-23",
+  "query": "Ooka Tadasuke portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_oshio_heihachiro": {
+  "at": "2026-12-23",
+  "query": "Oshio Heihachiro portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_perry": {
+  "at": "2026-12-23",
+  "query": "Matthew Calbraith Perry portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_petitjean": {
+  "at": "2026-12-23",
+  "query": "Bernard Petitjean",
+  "result": "saved",
+  "title": "File:Stele of Petitjean 1865 DSCN0663 20100903.JPG"
+ },
+ "portrait-p_putyatin": {
+  "at": "2026-12-23",
+  "query": "Yevfimy Putyatin portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_rezanov": {
+  "at": "2026-12-23",
+  "query": "Nikolai Rezanov portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_saigo_takamori": {
+  "at": "2026-12-23",
+  "query": "Saigo Takamori portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_sakamoto_ryoma": {
+  "at": "2026-12-23",
+  "query": "Sakamoto Ryoma photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_sanjo_sanetomi": {
+  "at": "2026-12-23",
+  "query": "Sanjo Sanetomi photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_shimazu_hisamitsu": {
+  "at": "2026-12-23",
+  "query": "Shimazu Hisamitsu photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_siebold": {
+  "at": "2026-12-23",
+  "query": "Philipp Franz von Siebold portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_sugita_genpaku": {
+  "at": "2026-12-23",
+  "query": "Sugita Genpaku portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_takasugi_shinsaku": {
+  "at": "2026-12-23",
+  "query": "Takasugi Shinsaku photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tanuma_okitsugu": {
+  "at": "2026-12-23",
+  "query": "Tanuma Okitsugu portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_hidetada": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Hidetada portrait",
+  "result": "saved",
+  "title": "File:Hidetada.jpg"
+ },
+ "portrait-p_tokugawa_iemitsu": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Iemitsu portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_iemochi": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Iemochi portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_ienobu": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Ienobu portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_ieyasu": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Ieyasu portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_nariaki": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Nariaki portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_tokugawa_tsunayoshi": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Tsunayoshi portrait",
+  "result": "saved",
+  "title": "File:Tokugawa Tsunayoshi Hōryū-ji.jpg"
+ },
+ "portrait-p_tokugawa_yoshimune": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Yoshimune portrait",
+  "result": "saved",
+  "title": "File:Tokugawa Yoshimune.jpg"
+ },
+ "portrait-p_tokugawa_yoshinobu": {
+  "at": "2026-12-23",
+  "query": "Tokugawa Yoshinobu photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_toyotomi_hideyori": {
+  "at": "2026-12-23",
+  "query": "Toyotomi Hideyori portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_umayado_no_o": {
+  "at": "2026-12-23",
+  "query": "Prince Shotoku portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_watanabe_kazan": {
+  "at": "2026-12-23",
+  "query": "Watanabe Kazan portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_yamauchi_toyoshige": {
+  "at": "2026-12-23",
+  "query": "Yamauchi Yodo Toyoshige",
+  "result": "saved",
+  "title": "File:Yamauchi Toyoshige.png"
+ },
+ "portrait-p_yoshida_shoin": {
+  "at": "2026-12-23",
+  "query": "Yoshida Shoin portrait",
+  "result": "none",
+  "tried": []
+ }
+}
