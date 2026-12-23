@@ -1,0 +1,1848 @@
+{
+ "era": "meiji",
+ "accounts": [
+  {
+   "id": "o_meiji_seifu",
+   "type": "official",
+   "name": "明治政府・太政官（公式）",
+   "handle": "meiji_dajokan",
+   "initial": "政",
+   "bio": "1868年から1885年の内閣制度まで、新政府の中心にあった太政官。布告や通達を出す。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_kaitakushi",
+   "type": "official",
+   "name": "開拓使（公式）",
+   "handle": "kaitakushi",
+   "initial": "拓",
+   "bio": "1869年に置かれた北海道開拓のための役所。札幌に本庁を置き、1882年に廃止された。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_monbusho",
+   "type": "official",
+   "name": "文部省（公式）",
+   "handle": "monbusho_meiji",
+   "initial": "文",
+   "bio": "1871年に置かれた教育行政の役所。学制や学校令、教育勅語の配布などを担った。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_okurasho",
+   "type": "official",
+   "name": "大蔵省（公式）",
+   "handle": "okurasho_meiji",
+   "initial": "蔵",
+   "bio": "新政府の財政を担当した役所。地租改正や紙幣の整理を進めた。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_tomioka",
+   "type": "official",
+   "name": "官営富岡製糸場（公式）",
+   "handle": "tomioka_seishijo",
+   "initial": "富",
+   "bio": "1872年に群馬県富岡で操業を始めた官営の模範工場。フランスの技術を取り入れた。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_yawata",
+   "type": "official",
+   "name": "官営八幡製鉄所（公式）",
+   "handle": "yawata_seitetsujo",
+   "initial": "鉄",
+   "bio": "福岡県八幡村に建てられた官営の製鉄所。1901年に操業を始めた。運用は架空のアカウント。"
+  },
+  {
+   "id": "o_gasuto_nippo",
+   "type": "official",
+   "name": "瓦斯灯日報（架空の新聞）",
+   "handle": "gasuto_nippo",
+   "initial": "瓦",
+   "bio": "明治の東京で発行されている、という設定の架空の新聞。政治や戦争の報道を担当。実在の新聞社とは関係ありません。"
+  },
+  {
+   "id": "o_kiteki_shinpo",
+   "type": "official",
+   "name": "汽笛新報（架空の新聞）",
+   "handle": "kiteki_shinpo",
+   "initial": "汽",
+   "bio": "明治の世の中の動きを伝える、という設定の架空の新聞。政変や事件の報道を担当。実在の新聞社とは関係ありません。"
+  },
+  {
+   "id": "p_yuri_kimimasa",
+   "type": "person",
+   "name": "由利公正",
+   "handle": "yuri_kimimasa",
+   "initial": "由",
+   "born": 1829,
+   "died": 1909,
+   "bornLabel": "1829年",
+   "diedLabel": "1909年",
+   "bio": "福井藩士。新政府で財政を担当し、太政官札を発行した。五箇条の誓文のもとになった「議事之体大意」を書いた。",
+   "deeds": [
+    "五箇条の誓文の原案「議事之体大意」を起草した",
+    "太政官札（金札）の発行を進めた",
+    "1874年の民撰議院設立の建白書に名を連ねた"
+   ],
+   "portrait": {
+    "commonsSearch": "Yuri Kimimasa",
+    "mustAny": [
+     "Yuri",
+     "由利"
+    ]
+   }
+  },
+  {
+   "id": "p_kido_takayoshi",
+   "type": "person",
+   "name": "木戸孝允",
+   "handle": "kido_takayoshi",
+   "initial": "木",
+   "born": 1833,
+   "died": 1877,
+   "bornLabel": "1833年",
+   "diedLabel": "1877年",
+   "bio": "長州藩出身。幕末は桂小五郎の名で知られる。新政府で版籍奉還・廃藩置県を進め、岩倉使節団の副使も務めた。",
+   "deeds": [
+    "五箇条の誓文の最終案をまとめた",
+    "版籍奉還・廃藩置県を推進した",
+    "岩倉使節団の副使として欧米を視察した"
+   ],
+   "portrait": {
+    "commonsSearch": "Kido Takayoshi",
+    "mustAny": [
+     "Kido",
+     "木戸"
+    ]
+   }
+  },
+  {
+   "id": "p_okubo_toshimichi",
+   "type": "person",
+   "name": "大久保利通",
+   "handle": "okubo_toshimichi",
+   "initial": "大",
+   "born": 1830,
+   "died": 1878,
+   "bornLabel": "1830年",
+   "diedLabel": "1878年",
+   "bio": "薩摩藩出身。岩倉使節団の副使。帰国後は内治優先を主張し、内務卿として殖産興業を進めた。1878年に暗殺された。",
+   "deeds": [
+    "版籍奉還・廃藩置県を推進した",
+    "岩倉使節団の副使を務めた",
+    "内務省を設けて内務卿となり、殖産興業を進めた"
+   ],
+   "portrait": {
+    "commonsSearch": "Okubo Toshimichi",
+    "mustAny": [
+     "Okubo",
+     "大久保"
+    ]
+   }
+  },
+  {
+   "id": "p_saigo_takamori",
+   "type": "person",
+   "name": "西郷隆盛",
+   "handle": "saigo_takamori",
+   "initial": "西",
+   "born": 1828,
+   "died": 1877,
+   "bornLabel": "1828年",
+   "diedLabel": "1877年",
+   "bio": "薩摩藩出身。留守政府の中心となったが明治六年の政変で下野し、西南戦争で敗れて亡くなった。確実な写真は残っていない。",
+   "deeds": [
+    "廃藩置県で御親兵を率い、断行を支えた",
+    "岩倉使節団の留守中、政府の中心となった",
+    "1877年の西南戦争で私学校の士族に擁されて挙兵した"
+   ],
+   "portrait": {
+    "commonsSearch": "Saigo Takamori portrait Chiossone",
+    "mustAny": [
+     "Saigo",
+     "西郷"
+    ]
+   }
+  },
+  {
+   "id": "p_iwakura_tomomi",
+   "type": "person",
+   "name": "岩倉具視",
+   "handle": "iwakura_tomomi",
+   "initial": "岩",
+   "born": 1825,
+   "died": 1883,
+   "bornLabel": "1825年",
+   "diedLabel": "1883年",
+   "bio": "公家出身。王政復古を進め、新政府の右大臣となった。1871年から欧米を回った使節団の大使。",
+   "deeds": [
+    "王政復古の大号令にかかわった",
+    "岩倉使節団の特命全権大使を務めた",
+    "明治六年の政変で朝鮮への使節派遣の延期を決めさせた"
+   ],
+   "portrait": {
+    "commonsSearch": "Iwakura Tomomi",
+    "mustAny": [
+     "Iwakura",
+     "岩倉"
+    ]
+   }
+  },
+  {
+   "id": "p_ito_hirobumi",
+   "type": "person",
+   "name": "伊藤博文",
+   "handle": "ito_hirobumi",
+   "initial": "伊",
+   "born": 1841,
+   "died": 1909,
+   "bornLabel": "1841年",
+   "diedLabel": "1909年",
+   "bio": "長州藩出身。初代内閣総理大臣。憲法の起草を主導し、日清戦争の講和にあたった。初代韓国統監。1909年にハルビンで暗殺された。",
+   "deeds": [
+    "岩倉使節団の副使を務めた",
+    "ヨーロッパで憲法を調べ、大日本帝国憲法の起草を主導した",
+    "1885年に初代内閣総理大臣となった",
+    "下関条約に全権として調印した"
+   ],
+   "portrait": {
+    "commonsSearch": "Ito Hirobumi",
+    "mustAny": [
+     "Ito Hirobumi",
+     "伊藤博文"
+    ]
+   }
+  },
+  {
+   "id": "p_tsuda_umeko",
+   "type": "person",
+   "name": "津田梅子",
+   "handle": "tsuda_umeko",
+   "initial": "津",
+   "born": 1864,
+   "died": 1929,
+   "bornLabel": "1864年",
+   "diedLabel": "1929年",
+   "bio": "岩倉使節団とともに渡米した女子留学生の最年少。帰国後は女子教育に力を注ぎ、1900年に女子英学塾を開いた。",
+   "deeds": [
+    "1871年、満6歳でアメリカに留学した",
+    "1889年から再び渡米し、ブリンマー大学で学んだ",
+    "1900年に女子英学塾（のちの津田塾大学）を開いた"
+   ],
+   "portrait": {
+    "commonsSearch": "Tsuda Umeko",
+    "mustAny": [
+     "Tsuda",
+     "津田"
+    ]
+   }
+  },
+  {
+   "id": "p_yamagata_aritomo",
+   "type": "person",
+   "name": "山県有朋",
+   "handle": "yamagata_aritomo",
+   "initial": "山",
+   "born": 1838,
+   "died": 1922,
+   "bornLabel": "1838年",
+   "diedLabel": "1922年",
+   "bio": "長州藩出身。徴兵令による近代的な陸軍づくりを進めた。首相を2度務め、元老として長く影響力をもった。",
+   "deeds": [
+    "1873年の徴兵令の制定を進めた",
+    "首相として教育勅語の発布や治安警察法の制定にかかわった",
+    "元老として政界に影響を与え続けた"
+   ],
+   "portrait": {
+    "commonsSearch": "Yamagata Aritomo",
+    "mustAny": [
+     "Yamagata",
+     "山県",
+     "山縣"
+    ]
+   }
+  },
+  {
+   "id": "p_itagaki_taisuke",
+   "type": "person",
+   "name": "板垣退助",
+   "handle": "itagaki_taisuke",
+   "initial": "板",
+   "born": 1837,
+   "died": 1919,
+   "bornLabel": "1837年",
+   "diedLabel": "1919年",
+   "bio": "土佐藩出身。明治六年の政変で参議を辞め、民撰議院設立の建白書を出した。自由民権運動の中心となり、自由党を結成した。",
+   "deeds": [
+    "1874年に民撰議院設立の建白書を提出した",
+    "立志社・愛国社をつくった",
+    "1881年に自由党を結成し総理となった"
+   ],
+   "portrait": {
+    "commonsSearch": "Itagaki Taisuke",
+    "mustAny": [
+     "Itagaki",
+     "板垣"
+    ]
+   }
+  },
+  {
+   "id": "p_kuroda_kiyotaka",
+   "type": "person",
+   "name": "黒田清隆",
+   "handle": "kuroda_kiyotaka",
+   "initial": "黒",
+   "born": 1840,
+   "died": 1900,
+   "bornLabel": "1840年",
+   "diedLabel": "1900年",
+   "bio": "薩摩藩出身。開拓次官・長官として北海道開拓を進めた。日朝修好条規の全権を務め、のちに首相となった。",
+   "deeds": [
+    "開拓使の次官・長官として北海道開拓を指揮した",
+    "1876年に全権として日朝修好条規を結んだ",
+    "首相のときに大日本帝国憲法が発布された"
+   ],
+   "portrait": {
+    "commonsSearch": "Kuroda Kiyotaka",
+    "mustAny": [
+     "Kuroda",
+     "黒田"
+    ]
+   }
+  },
+  {
+   "id": "p_okuma_shigenobu",
+   "type": "person",
+   "name": "大隈重信",
+   "handle": "okuma_shigenobu",
+   "initial": "隈",
+   "born": 1838,
+   "died": 1922,
+   "bornLabel": "1838年",
+   "diedLabel": "1922年",
+   "bio": "肥前藩出身。大蔵卿として財政を担当。明治十四年の政変で政府を追われ、立憲改進党と東京専門学校（のちの早稲田大学）をつくった。",
+   "deeds": [
+    "大蔵卿として明治初期の財政を担当した",
+    "1881年、明治十四年の政変で参議を罷免された",
+    "1882年に立憲改進党と東京専門学校をつくった"
+   ],
+   "portrait": {
+    "commonsSearch": "Okuma Shigenobu",
+    "mustAny": [
+     "Okuma",
+     "大隈"
+    ]
+   }
+  },
+  {
+   "id": "p_matsukata_masayoshi",
+   "type": "person",
+   "name": "松方正義",
+   "handle": "matsukata_masayoshi",
+   "initial": "松",
+   "born": 1835,
+   "died": 1924,
+   "bornLabel": "1835年",
+   "diedLabel": "1924年",
+   "bio": "薩摩藩出身。1881年に大蔵卿となり、紙幣の整理と日本銀行の設立を進めた。のちに首相も務めた。",
+   "deeds": [
+    "増税と歳出の削減で不換紙幣を整理した",
+    "1882年に日本銀行を設立した",
+    "1897年に金本位制を確立した"
+   ],
+   "portrait": {
+    "commonsSearch": "Matsukata Masayoshi",
+    "mustAny": [
+     "Matsukata",
+     "松方"
+    ]
+   }
+  },
+  {
+   "id": "p_futabatei_shimei",
+   "type": "person",
+   "name": "二葉亭四迷",
+   "handle": "futabatei_shimei",
+   "initial": "二",
+   "born": 1864,
+   "died": 1909,
+   "bornLabel": "1864年",
+   "diedLabel": "1909年",
+   "bio": "小説家・翻訳家。言文一致体の小説『浮雲』を書き、ツルゲーネフの翻訳でも知られる。",
+   "deeds": [
+    "1887年から『浮雲』を発表した",
+    "ツルゲーネフの「あひゞき」などを翻訳した"
+   ],
+   "portrait": {
+    "commonsSearch": "Futabatei Shimei",
+    "mustAny": [
+     "Futabatei",
+     "二葉亭"
+    ]
+   }
+  },
+  {
+   "id": "p_tsubouchi_shoyo",
+   "type": "person",
+   "name": "坪内逍遙",
+   "handle": "tsubouchi_shoyo",
+   "initial": "坪",
+   "born": 1859,
+   "died": 1935,
+   "bornLabel": "1859年",
+   "diedLabel": "1935年",
+   "bio": "小説家・評論家。『小説神髄』で写実主義を説いた。のちにシェークスピアの全作品を翻訳した。",
+   "deeds": [
+    "1885〜86年に『小説神髄』を著した",
+    "小説『当世書生気質』を書いた",
+    "シェークスピア全集を翻訳した"
+   ],
+   "portrait": {
+    "commonsSearch": "Tsubouchi Shoyo",
+    "mustAny": [
+     "Tsubouchi",
+     "坪内"
+    ]
+   }
+  },
+  {
+   "id": "p_inoue_kowashi",
+   "type": "person",
+   "name": "井上毅",
+   "handle": "inoue_kowashi",
+   "initial": "毅",
+   "born": 1844,
+   "died": 1895,
+   "bornLabel": "1844年",
+   "diedLabel": "1895年",
+   "bio": "熊本藩出身の官僚。伊藤博文のもとで大日本帝国憲法の草案づくりにあたり、教育勅語の起草にもかかわった。",
+   "deeds": [
+    "大日本帝国憲法の起草にかかわった",
+    "教育勅語の文案を作成した",
+    "文部大臣を務めた"
+   ],
+   "portrait": {
+    "commonsSearch": "Inoue Kowashi",
+    "mustAny": [
+     "Inoue Kowashi",
+     "井上毅"
+    ]
+   }
+  },
+  {
+   "id": "p_tanaka_shozo",
+   "type": "person",
+   "name": "田中正造",
+   "handle": "tanaka_shozo",
+   "initial": "田",
+   "born": 1841,
+   "died": 1913,
+   "bornLabel": "1841年",
+   "diedLabel": "1913年",
+   "bio": "下野国（栃木県）出身の衆議院議員。足尾銅山の鉱毒問題を議会で追及し、議員を辞めて天皇への直訴を試みた。",
+   "deeds": [
+    "1891年から帝国議会で足尾鉱毒問題を追及した",
+    "1901年に議員を辞職し、天皇への直訴を試みた",
+    "谷中村に移り住み、廃村に反対し続けた"
+   ],
+   "portrait": {
+    "commonsSearch": "Tanaka Shozo",
+    "mustAny": [
+     "Tanaka Shozo",
+     "田中正造"
+    ]
+   }
+  },
+  {
+   "id": "p_mutsu_munemitsu",
+   "type": "person",
+   "name": "陸奥宗光",
+   "handle": "mutsu_munemitsu",
+   "initial": "陸",
+   "born": 1844,
+   "died": 1897,
+   "bornLabel": "1844年",
+   "diedLabel": "1897年",
+   "bio": "紀伊藩出身。第2次伊藤内閣の外務大臣として領事裁判権の撤廃に成功し、日清戦争の外交と講和にあたった。",
+   "deeds": [
+    "1894年に日英通商航海条約を結び、領事裁判権を撤廃させた",
+    "日清戦争の開戦外交を担った",
+    "下関条約に全権として調印し、回想録『蹇蹇録』を書いた"
+   ],
+   "portrait": {
+    "commonsSearch": "Mutsu Munemitsu",
+    "mustAny": [
+     "Mutsu",
+     "陸奥"
+    ]
+   }
+  },
+  {
+   "id": "p_takano_fusataro",
+   "type": "person",
+   "name": "高野房太郎",
+   "handle": "takano_fusataro",
+   "initial": "高",
+   "born": 1869,
+   "died": 1904,
+   "bornLabel": "1869年",
+   "diedLabel": "1904年",
+   "bio": "アメリカで働きながら労働運動を学び、帰国して労働組合期成会をつくった。日本の労働組合運動の先がけ。",
+   "deeds": [
+    "アメリカで労働運動にふれ、アメリカ労働総同盟とかかわった",
+    "1897年に労働組合期成会を結成した",
+    "鉄工組合の結成を支えた"
+   ],
+   "portrait": {
+    "commonsSearch": "Takano Fusataro",
+    "mustAny": [
+     "Takano",
+     "高野"
+    ]
+   }
+  },
+  {
+   "id": "p_katayama_sen",
+   "type": "person",
+   "name": "片山潜",
+   "handle": "katayama_sen",
+   "initial": "片",
+   "born": 1859,
+   "died": 1933,
+   "bornLabel": "1859年",
+   "diedLabel": "1933年",
+   "bio": "アメリカで学んだのち労働運動・社会主義運動に加わった。労働組合期成会の機関紙『労働世界』を編集した。",
+   "deeds": [
+    "労働組合期成会の結成にかかわった",
+    "『労働世界』の編集にあたった",
+    "1901年に社会民主党の結成に加わった"
+   ],
+   "portrait": {
+    "commonsSearch": "Katayama Sen",
+    "mustAny": [
+     "Katayama",
+     "片山"
+    ]
+   }
+  },
+  {
+   "id": "p_komura_jutaro",
+   "type": "person",
+   "name": "小村寿太郎",
+   "handle": "komura_jutaro",
+   "initial": "小",
+   "born": 1855,
+   "died": 1911,
+   "bornLabel": "1855年",
+   "diedLabel": "1911年",
+   "bio": "日向国飫肥藩出身の外交官。桂内閣の外務大臣として日英同盟、ポーツマス条約、関税自主権の回復にあたった。",
+   "deeds": [
+    "1902年に日英同盟を結んだ",
+    "1905年にポーツマス条約に全権として調印した",
+    "1911年に関税自主権を回復した"
+   ],
+   "portrait": {
+    "commonsSearch": "Komura Jutaro",
+    "mustAny": [
+     "Komura",
+     "小村"
+    ]
+   }
+  },
+  {
+   "id": "p_hiratsuka_raicho",
+   "type": "person",
+   "name": "平塚らいてう",
+   "handle": "hiratsuka_raicho",
+   "initial": "平",
+   "born": 1886,
+   "died": 1971,
+   "bornLabel": "1886年",
+   "diedLabel": "1971年",
+   "bio": "女性解放運動の先がけ。1911年に青鞜社をつくり、雑誌『青鞜』を出した。1920年には市川房枝らと新婦人協会をつくった。",
+   "deeds": [
+    "1911年に青鞜社を結成し『青鞜』を創刊した",
+    "1920年に新婦人協会を設立した"
+   ],
+   "portrait": {
+    "commonsSearch": "Hiratsuka Raicho",
+    "mustAny": [
+     "Hiratsuka",
+     "平塚"
+    ]
+   }
+  },
+  {
+   "id": "p_uchimura_kanzo",
+   "type": "person",
+   "name": "内村鑑三",
+   "handle": "uchimura_kanzo",
+   "initial": "内",
+   "born": 1861,
+   "died": 1930,
+   "bornLabel": "1861年",
+   "diedLabel": "1930年",
+   "bio": "札幌農学校で学んだキリスト教徒。教育勅語の奉読式での態度が問題とされた。日露戦争では非戦論を唱えた。",
+   "deeds": [
+    "1891年、不敬事件で第一高等中学校の教職を退いた",
+    "日露戦争前に非戦論を唱えた",
+    "無教会主義を説いた"
+   ],
+   "portrait": {
+    "commonsSearch": "Uchimura Kanzo",
+    "mustAny": [
+     "Uchimura",
+     "内村"
+    ]
+   }
+  },
+  {
+   "id": "p_fukuzawa_yukichi",
+   "type": "person",
+   "name": "福沢諭吉",
+   "handle": "fukuzawa_yukichi",
+   "initial": "福",
+   "born": 1835,
+   "died": 1901,
+   "bornLabel": "1835年",
+   "diedLabel": "1901年",
+   "bio": "中津藩出身の思想家・教育者。慶応義塾をつくり、『西洋事情』『学問のすゝめ』で西洋の考え方を広めた。",
+   "deeds": [
+    "慶応義塾を開いた",
+    "1872年から『学問のすゝめ』を刊行した",
+    "『文明論之概略』を書いた"
+   ],
+   "portrait": {
+    "commonsSearch": "Fukuzawa Yukichi",
+    "mustAny": [
+     "Fukuzawa",
+     "福沢",
+     "福澤"
+    ]
+   }
+  },
+  {
+   "id": "p_shibusawa_eiichi",
+   "type": "person",
+   "name": "渋沢栄一",
+   "handle": "shibusawa_eiichi",
+   "initial": "渋",
+   "born": 1840,
+   "died": 1931,
+   "bornLabel": "1840年",
+   "diedLabel": "1931年",
+   "bio": "武蔵国の農家出身。大蔵省の官僚を経て実業界に移り、第一国立銀行や大阪紡績会社など多くの会社の設立にかかわった。",
+   "deeds": [
+    "大蔵省で富岡製糸場の設立にかかわった",
+    "第一国立銀行の設立を主導した",
+    "大阪紡績会社など多くの企業の設立にかかわった"
+   ],
+   "portrait": {
+    "commonsSearch": "Shibusawa Eiichi",
+    "mustAny": [
+     "Shibusawa",
+     "渋沢",
+     "澁澤"
+    ]
+   }
+  },
+  {
+   "id": "p_yosano_akiko",
+   "type": "person",
+   "name": "与謝野晶子",
+   "handle": "yosano_akiko",
+   "initial": "与",
+   "born": 1878,
+   "died": 1942,
+   "bornLabel": "1878年",
+   "diedLabel": "1942年",
+   "bio": "歌人。歌集『みだれ髪』で知られる。日露戦争中に「君死にたまふことなかれ」を発表した。",
+   "deeds": [
+    "1901年に歌集『みだれ髪』を出した",
+    "1904年に「君死にたまふことなかれ」を雑誌『明星』に発表した",
+    "『青鞜』創刊号に詩を寄せた"
+   ],
+   "portrait": {
+    "commonsSearch": "Yosano Akiko",
+    "mustAny": [
+     "Yosano",
+     "与謝野"
+    ]
+   }
+  },
+  {
+   "id": "p_li_hongzhang",
+   "type": "person",
+   "name": "李鴻章",
+   "handle": "li_hongzhang",
+   "initial": "李",
+   "born": 1823,
+   "died": 1901,
+   "bornLabel": "1823年",
+   "diedLabel": "1901年",
+   "bio": "清の政治家。洋務運動を進め、北洋軍を率いた。日清戦争の講和で全権として下関に来た。",
+   "deeds": [
+    "洋務運動を進めた",
+    "1885年に伊藤博文と天津条約を結んだ",
+    "1895年に下関条約に全権として調印した"
+   ],
+   "portrait": {
+    "commonsSearch": "Li Hongzhang",
+    "mustAny": [
+     "Li Hongzhang",
+     "李鴻章"
+    ]
+   }
+  },
+  {
+   "id": "p_okakura_tenshin",
+   "type": "person",
+   "name": "岡倉天心",
+   "handle": "okakura_tenshin",
+   "initial": "岡",
+   "born": 1863,
+   "died": 1913,
+   "bornLabel": "1863年",
+   "diedLabel": "1913年",
+   "bio": "美術行政家・思想家。フェノロサとともに古社寺の文化財を調査し、東京美術学校の設立に尽くした。",
+   "deeds": [
+    "フェノロサとともに法隆寺などの文化財を調査した",
+    "東京美術学校の設立にかかわり校長となった",
+    "日本美術院を設立した"
+   ],
+   "portrait": {
+    "commonsSearch": "Okakura Kakuzo",
+    "mustAny": [
+     "Okakura",
+     "岡倉"
+    ]
+   }
+  },
+  {
+   "id": "p_matsuura_takeshiro",
+   "type": "person",
+   "name": "松浦武四郎",
+   "handle": "matsuura_takeshiro",
+   "initial": "浦",
+   "born": 1818,
+   "died": 1888,
+   "bornLabel": "1818年",
+   "diedLabel": "1888年",
+   "bio": "伊勢国出身の探検家。幕末に蝦夷地を何度も調べ、アイヌの人々の暮らしを記録した。「北加伊道」の名を提案した。",
+   "deeds": [
+    "幕末に蝦夷地を6度にわたって調査した",
+    "道名の案として「北加伊道」などを提出した",
+    "開拓判官となったが、1870年に辞任した"
+   ],
+   "portrait": {
+    "commonsSearch": "Matsuura Takeshiro",
+    "mustAny": [
+     "Matsuura",
+     "松浦"
+    ]
+   }
+  },
+  {
+   "id": "p_inoue_kaoru",
+   "type": "person",
+   "name": "井上馨",
+   "handle": "inoue_kaoru",
+   "initial": "井",
+   "born": 1836,
+   "died": 1915,
+   "bornLabel": "1836年",
+   "diedLabel": "1915年",
+   "bio": "長州藩出身。日朝修好条規で副全権を務め、外務卿・外務大臣として欧化政策を進めながら条約改正に取り組んだ。",
+   "deeds": [
+    "1876年の日朝修好条規で副全権を務めた",
+    "鹿鳴館を中心とする欧化政策を進めた",
+    "外国人判事の任用案が反対を受け、1887年に外務大臣を辞任した"
+   ],
+   "portrait": {
+    "commonsSearch": "Inoue Kaoru",
+    "mustAny": [
+     "Inoue Kaoru",
+     "井上馨"
+    ]
+   }
+  },
+  {
+   "id": "p_kotoku_shusui",
+   "type": "person",
+   "name": "幸徳秋水",
+   "handle": "kotoku_shusui",
+   "initial": "幸",
+   "born": 1871,
+   "died": 1911,
+   "bornLabel": "1871年",
+   "diedLabel": "1911年",
+   "bio": "高知県出身の社会主義者。中江兆民に学んだ。日露戦争に反対して『平民新聞』を出した。大逆事件で処刑された。",
+   "deeds": [
+    "1901年に社会民主党の結成に加わった",
+    "田中正造の直訴状の文案を書いた",
+    "1903年に堺利彦と平民社をつくり、非戦論を唱えた"
+   ],
+   "portrait": {
+    "commonsSearch": "Kotoku Shusui",
+    "mustAny": [
+     "Kotoku",
+     "幸徳"
+    ]
+   }
+  },
+  {
+   "id": "p_ishikawa_takuboku",
+   "type": "person",
+   "name": "石川啄木",
+   "handle": "ishikawa_takuboku",
+   "initial": "石",
+   "born": 1886,
+   "died": 1912,
+   "bornLabel": "1886年",
+   "diedLabel": "1912年",
+   "bio": "岩手県出身の歌人。歌集『一握の砂』で知られる。大逆事件に強い衝撃を受け、評論「時代閉塞の現状」を書いた。",
+   "deeds": [
+    "1910年に歌集『一握の砂』を出した",
+    "評論「時代閉塞の現状」を書いた（生前は発表されなかった）"
+   ],
+   "portrait": {
+    "commonsSearch": "Ishikawa Takuboku",
+    "mustAny": [
+     "Takuboku",
+     "啄木"
+    ]
+   }
+  },
+  {
+   "id": "p_tokutomi_roka",
+   "type": "person",
+   "name": "徳冨蘆花",
+   "handle": "tokutomi_roka",
+   "initial": "蘆",
+   "born": 1868,
+   "died": 1927,
+   "bornLabel": "1868年",
+   "diedLabel": "1927年",
+   "bio": "小説家。徳富蘇峰の弟。小説『不如帰』で知られる。大逆事件の判決後、第一高等学校で講演「謀叛論」を行った。",
+   "deeds": [
+    "小説『不如帰』を書いた",
+    "1911年に第一高等学校で講演「謀叛論」を行った"
+   ],
+   "portrait": {
+    "commonsSearch": "Tokutomi Roka",
+    "mustAny": [
+     "Tokutomi",
+     "徳冨",
+     "蘆花"
+    ]
+   }
+  },
+  {
+   "id": "c_kyo_gofukuya_ihei",
+   "type": "commoner",
+   "name": "京の呉服屋・伊兵衛",
+   "handle": "kyo_gofukuya_ihei",
+   "initial": "伊",
+   "bio": "京都で呉服屋を営む町人。新しい世の中の高札や瓦版をこまめに読む。架空の人物。"
+  },
+  {
+   "id": "c_nara_sou_myokai",
+   "type": "commoner",
+   "name": "奈良の寺の僧・明海",
+   "handle": "nara_sou_myokai",
+   "initial": "明",
+   "bio": "奈良の寺に仕える僧。神仏分離の嵐を寺の中から見ている。架空の人物。"
+  },
+  {
+   "id": "c_motohanshi_tetsunoshin",
+   "type": "commoner",
+   "name": "元藩士の鉄之進",
+   "handle": "motohanshi_tetsu",
+   "initial": "鉄",
+   "bio": "ある藩に仕えていた武士。版籍奉還、廃藩置県、秩禄処分と、身の回りが次々に変わる。架空の人物。"
+  },
+  {
+   "id": "c_kotoni_tondenhei_kichizo",
+   "type": "commoner",
+   "name": "琴似の屯田兵・吉蔵",
+   "handle": "kotoni_tondenhei",
+   "initial": "吉",
+   "bio": "東北から家族と北海道に渡った屯田兵。開墾と訓練の日々。架空の人物。"
+  },
+  {
+   "id": "c_kawa_shokunin_genji",
+   "type": "commoner",
+   "name": "皮革の職人・源次",
+   "handle": "kawa_shokunin_genji",
+   "initial": "源",
+   "bio": "皮革の仕事を受け継いできた職人。身分の呼び名が廃止された後も続く差別と向き合う。架空の人物。"
+  },
+  {
+   "id": "c_yokohama_kiitoya_mohei",
+   "type": "commoner",
+   "name": "横浜の生糸商・茂兵衛",
+   "handle": "yokohama_kiito",
+   "initial": "茂",
+   "bio": "横浜で外国商館に生糸を売る商人。条約と関税の話には敏感。架空の人物。"
+  },
+  {
+   "id": "c_musashi_noka_gonza",
+   "type": "commoner",
+   "name": "武蔵の農家・権左",
+   "handle": "musashi_noka_gonza",
+   "initial": "権",
+   "bio": "武蔵国の村で田畑を耕す農家。学校の費用や税のことで頭を悩ませる。架空の人物。"
+  },
+  {
+   "id": "c_tomioka_kojo_hatsu",
+   "type": "commoner",
+   "name": "富岡の工女・はつ",
+   "handle": "tomioka_kojo_hatsu",
+   "initial": "は",
+   "bio": "地元の期待を背負って富岡製糸場に来た工女。技術を覚えて帰るのが目標。架空の人物。"
+  },
+  {
+   "id": "c_noka_jinan_jirokichi",
+   "type": "commoner",
+   "name": "農家の次男・次郎吉",
+   "handle": "noka_jirokichi",
+   "initial": "次",
+   "bio": "村の農家の次男。徴兵検査を受ける年になった。架空の人物。"
+  },
+  {
+   "id": "c_urakami_shinto_inosuke",
+   "type": "commoner",
+   "name": "浦上の信徒・伊之助",
+   "handle": "urakami_inosuke",
+   "initial": "之",
+   "bio": "長崎・浦上の潜伏キリシタンの家に生まれた信徒。家族とともに配流された。架空の人物。"
+  },
+  {
+   "id": "c_tokyo_daiku_tatsugoro",
+   "type": "commoner",
+   "name": "東京の大工・辰五郎",
+   "handle": "tokyo_daiku_tatsu",
+   "initial": "辰",
+   "bio": "東京の下町に住む大工。新聞の読み聞かせで世の中の動きを知る。架空の人物。"
+  },
+  {
+   "id": "c_shosei_kenkichi",
+   "type": "commoner",
+   "name": "書生・健吉",
+   "handle": "shosei_kenkichi",
+   "initial": "健",
+   "bio": "地方から東京に出てきて学ぶ書生。演説会と新しい小説が好き。架空の人物。"
+  },
+  {
+   "id": "c_heishi_kumakichi",
+   "type": "commoner",
+   "name": "徴兵の兵士・熊吉",
+   "handle": "heishi_kumakichi",
+   "initial": "熊",
+   "bio": "徴兵されて鎮台の兵となった農家の出の若者。架空の人物。"
+  },
+  {
+   "id": "c_shuri_motoshizoku_tarugani",
+   "type": "commoner",
+   "name": "首里の元士族・樽金",
+   "handle": "shuri_tarugani",
+   "initial": "樽",
+   "bio": "琉球王府に仕えてきた首里の士族の家の者。架空の人物。"
+  },
+  {
+   "id": "c_chichibu_yosan_mitsu",
+   "type": "commoner",
+   "name": "秩父の養蚕農家・ミツ",
+   "handle": "chichibu_mitsu",
+   "initial": "ミ",
+   "bio": "秩父で蚕を育て、繭を売って暮らす農家。架空の人物。"
+  },
+  {
+   "id": "c_watarase_noka_tome",
+   "type": "commoner",
+   "name": "渡良瀬川べりの農家・とめ",
+   "handle": "watarase_tome",
+   "initial": "と",
+   "bio": "渡良瀬川の流域で米や麦をつくってきた農家。架空の人物。"
+  },
+  {
+   "id": "c_heishi_sadakichi",
+   "type": "commoner",
+   "name": "広島から出征した兵士・定吉",
+   "handle": "heishi_sadakichi",
+   "initial": "定",
+   "bio": "日清戦争で広島の宇品港から朝鮮半島へ渡った兵士。架空の人物。"
+  },
+  {
+   "id": "c_tekko_toramatsu",
+   "type": "commoner",
+   "name": "砲兵工廠の鉄工・寅松",
+   "handle": "tekko_toramatsu",
+   "initial": "寅",
+   "bio": "東京の工場で働く鉄工。仲間と組合をつくろうとしている。架空の人物。"
+  },
+  {
+   "id": "c_chikuho_tanko_yasu",
+   "type": "commoner",
+   "name": "筑豊の炭鉱で働くヤス",
+   "handle": "chikuho_yasu",
+   "initial": "ヤ",
+   "bio": "筑豊の炭鉱で家族とともに働く。掘った石炭は八幡や門司へ運ばれる。架空の人物。"
+  },
+  {
+   "id": "c_komeya_okami_kiku",
+   "type": "commoner",
+   "name": "東京の米屋のおかみ・きく",
+   "handle": "komeya_kiku",
+   "initial": "き",
+   "bio": "東京の下町で米屋を営む。息子は出征中。架空の人物。"
+  },
+  {
+   "id": "c_hanseong_shodo_boku",
+   "type": "commoner",
+   "name": "漢城の書堂の先生・朴",
+   "handle": "hanseong_shodo_boku",
+   "initial": "朴",
+   "bio": "漢城（ソウル）で子どもたちに漢文を教える書堂の先生。架空の人物。"
+  },
+  {
+   "id": "c_jogakusei_chiyo",
+   "type": "commoner",
+   "name": "女学生・千代",
+   "handle": "jogakusei_chiyo",
+   "initial": "千",
+   "bio": "東京の高等女学校に通う生徒。新しい雑誌と新しい考えに興味津々。架空の人物。"
+  }
+ ],
+ "threads": [
+  {
+   "id": "meiji-01",
+   "year": 1868,
+   "month": 3,
+   "yearLabel": "1868年3月",
+   "title": "五箇条の誓文",
+   "field": "政治",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "五箇条の誓文",
+    "五榜の掲示",
+    "木戸孝允",
+    "由利公正"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_meiji_seifu",
+    "text": "新政府の基本方針を発表します。天皇が公家と大名を率い、天地の神々に誓う形の5か条。広く会議を開いて公論で決める、古い悪い習わしを破る、知識を世界に求める、など。#五箇条の誓文",
+    "image": {
+     "key": "meiji-01",
+     "caption": "五箇条の誓文の誓いの儀式を描いた絵",
+     "commonsSearch": "Charter Oath 1868 painting",
+     "mustAny": [
+      "Charter Oath",
+      "Gokajo",
+      "五箇条"
+     ],
+     "prompt": "明治初めの京都御所の広間。衣冠姿の公家と裃姿の大名が板敷きにずらりと並び、奥の祭壇に向かって頭を下げている。人物はすべて後ろ姿か遠景で顔は描かない。落ち着いた日本画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "p_yuri_kimimasa",
+     "tone": "当事者",
+     "text": "最初の案「議事之体大意」を書いたのは私。庶民までそれぞれ志をとげられるように、という条文はその案から残った。"
+    },
+    {
+     "by": "p_kido_takayoshi",
+     "tone": "当事者",
+     "text": "福岡孝弟の案にあった「列侯会議」を「広く会議を興し」に改めた。大名だけの会議に限らない言い方にしたかった。"
+    },
+    {
+     "by": "c_kyo_gofukuya_ihei",
+     "tone": "茶化し",
+     "text": "誓文は新しいのに、翌日に町に立った高札は、徒党禁止、キリシタン禁制と、江戸のころとほぼ同じ文面だった。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "翌日に民衆向けに出されたのが五榜の掲示。誓文は公議世論と開国和親を大名・公家に示し、掲示は民衆に旧来の道徳と禁令を守らせた。役割が違う。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "後世",
+     "text": "1946年の昭和天皇のいわゆる「人間宣言」の冒頭には、この五箇条がそのまま引用された。戦後の出発点にも持ち出された文書。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei2",
+     "ref": "bakumatsu-26",
+     "text": "王政復古の大号令で幕府と摂政・関白を廃した新政府が、自分たちの方針を初めて示したのがこの誓文。旧幕府勢力との戦いのさなかだった。"
+    }
+   ],
+   "quiz": {
+    "q": "五箇条の誓文が出された翌日、民衆向けに高札で示され、キリスト教の禁止などを引き継いだものはどれか。",
+    "choices": [
+     "五榜の掲示",
+     "政体書",
+     "王政復古の大号令",
+     "讒謗律"
+    ],
+    "answer": 0,
+    "explain": "五榜の掲示は、儒教的な道徳、徒党や強訴の禁止、キリスト教の禁止などを掲げた。政体書は同じ1868年閏4月に出された政府の組織を定めたもの。"
+   },
+   "memo": {
+    "facts": "1868年3月14日、明治天皇が公卿・諸侯を率いて天地神明に誓う形で五箇条の誓文が示された。原案は由利公正の「議事之体大意」で、福岡孝弟が修正し、木戸孝允が「広ク会議ヲ興シ」とするなど最終的に整えた。翌15日には民衆向けに五榜の掲示が出され、キリスト教禁止などが引き継がれた。",
+    "creative": "政府の公式アカウントの投稿と町人アカウントは架空。由利公正・木戸孝允の返信は、起草の経緯として伝わる事実を本人の言葉の形に直した創作。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-02",
+   "year": 1868,
+   "month": 3,
+   "yearLabel": "1868年3月",
+   "title": "神仏分離令と廃仏毀釈",
+   "field": "宗教",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "神仏分離令",
+    "廃仏毀釈",
+    "神仏習合",
+    "岡倉天心"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_meiji_seifu",
+    "text": "神社から仏像・仏具・鰐口などを取り除き、神社に仕える僧は還俗するように通達しました。神と仏をはっきり分けるのがねらいです。#神仏分離令",
+    "image": {
+     "key": "meiji-02",
+     "caption": "頭部が失われた石仏（廃仏毀釈の跡とされるもの）",
+     "commonsSearch": "Haibutsu kishaku headless jizo statues",
+     "mustAny": [
+      "Haibutsu",
+      "廃仏",
+      "kishaku"
+     ],
+     "prompt": "明治初めの山あいの寺の境内。草の生えた参道に、壊された石仏や倒れた灯籠が並び、遠くに人の後ろ姿が小さく見える。顔は描かない。静かで寂しい水彩画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "c_nara_sou_myokai",
+     "tone": "当事者",
+     "text": "神仏習合で千年近く一緒にやってきたものを、数日で分けろと言われても。寺に仕えていた僧が、神職に転じる例も出ている。"
+    },
+    {
+     "by": "c_kyo_gofukuya_ihei",
+     "tone": "茶化し",
+     "text": "「仏を神社から出せ」が、いつの間にか「寺を壊せ」と受け取られている。通達の文面より、世の中の勢いのほうが先に走っている。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "政府のねらいは神道を国の中心にすること。命令は分離だったが、寺請制度への反感や国学の影響もあって、各地で寺院や仏像を壊す廃仏毀釈が起きた。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "補足",
+     "text": "薩摩藩のように領内の寺をほぼすべて廃した例もある。1870年には大教宣布の詔が出され、神道を広める動きが続いた。"
+    },
+    {
+     "by": "p_okakura_tenshin",
+     "tone": "後世",
+     "text": "1884年、フェノロサとともに法隆寺夢殿の救世観音の厨子を開けさせて調査した。古い寺の宝を守る仕組みが必要だと考えた。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "このあと1897年に古社寺保存法ができ、寺社の建物や宝物を国が守る仕組みが始まる。いまの文化財保護法の先祖。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei",
+     "ref": "edo1-14",
+     "text": "江戸時代、寺は寺請制度で人々を檀家として管理する役所のような役目を負った。その反感が、廃仏毀釈の勢いを強めた一因とされる。"
+    }
+   ],
+   "quiz": {
+    "q": "廃仏毀釈で荒れた古社寺の文化財を調査し、のちに東京美術学校の設立にかかわった人物の組み合わせはどれか。",
+    "choices": [
+     "モース・ナウマン",
+     "ベルツ・ボアソナード",
+     "フェノロサ・岡倉天心",
+     "コンドル・キヨソネ"
+    ],
+    "answer": 2,
+    "explain": "アメリカ人フェノロサと岡倉天心は古社寺の宝物を調べ、日本美術の価値を説いた。モースは大森貝塚、ベルツは医学、ボアソナードは法律、コンドルは建築で知られる。"
+   },
+   "memo": {
+    "facts": "1868年3月以降、新政府は神仏判然令（神仏分離令）を出し、神社から仏教的な要素を除かせた。これをきっかけに各地で寺院・仏像・経典を破壊する廃仏毀釈が起こった。のちにフェノロサや岡倉天心が古社寺の文化財を調査し、1897年には古社寺保存法が制定された。",
+    "creative": "奈良の僧と京都の町人のアカウントは架空。岡倉天心の返信は、法隆寺夢殿の調査にかかわった事実を本人の言葉の形にした創作。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-03",
+   "year": 1869,
+   "month": 6,
+   "yearLabel": "1869年",
+   "title": "版籍奉還",
+   "field": "政治",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "版籍奉還",
+    "知藩事",
+    "木戸孝允",
+    "大久保利通"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "p_kido_takayoshi",
+    "text": "薩摩・長州・土佐・肥前の4藩主が、そろって版（土地）と籍（人民）を天皇に返すと申し出た。ほかの藩も次々に続いている。私が早くから説いてきたことが形になった。#版籍奉還",
+    "image": {
+     "key": "meiji-03",
+     "caption": "版籍奉還のころの藩主と家臣（イメージ）",
+     "commonsSearch": null,
+     "mustAny": [
+      "Hanseki",
+      "版籍"
+     ],
+     "prompt": "明治初めの大名屋敷の書院。裃姿の家臣たちが畳に並んで座り、床の間の前に置かれた文書箱に向かって頭を下げている。人物はすべて後ろ姿で顔は描かない。落ち着いた日本画風。文字は入れない。"
+    },
+    "poll": {
+     "q": "土地と人民を返した旧藩主は、この後どうなったと思う？",
+     "options": [
+      "領地を離れて隠居させられた",
+      "知藩事として引き続き藩を治めた",
+      "全員が東京で政府の役人になった"
+     ],
+     "answer": 1,
+     "explain": "旧藩主はそのまま知藩事に任命され、藩の政治を続けた。中身はあまり変わらなかったため、2年後の1871年に廃藩置県で藩そのものが廃止される。"
+    }
+   },
+   "replies": [
+    {
+     "by": "p_okubo_toshimichi",
+     "tone": "当事者",
+     "text": "薩摩の側からも働きかけた。4藩が先にそろって出せば、ほかの藩も出さないわけにはいかない。"
+    },
+    {
+     "by": "c_motohanshi_tetsunoshin",
+     "tone": "茶化し",
+     "text": "殿様は知藩事という名前になって、相変わらず城にいる。看板を掛けかえただけに見えるのは気のせいか。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "同じ1869年、公家と大名は華族、藩士は士族とされた。知藩事には旧領の石高の10分の1が家禄として与えられた。形のうえでは全国の土地と人民が天皇のものになった。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "知藩事が残ったので、徴税も軍事も藩ごとのまま。これを本当に一本化するのが2年後の廃藩置県。"
+    }
+   ],
+   "quotes": [],
+   "quiz": {
+    "q": "版籍奉還について述べた文として正しいものはどれか。",
+    "choices": [
+     "政府が任命した府知事・県令が各地に派遣された",
+     "旧藩主は知藩事に任命され、藩政をとり続けた",
+     "藩の借金は旧藩主個人がすべて返すことになった",
+     "最初に願い出たのは会津・桑名など東北の諸藩だった"
+    ],
+    "answer": 1,
+    "explain": "旧藩主は知藩事として藩政を続けた。府知事・県令の派遣と藩の借金の政府による引き継ぎは1871年の廃藩置県。最初に願い出たのは薩長土肥の4藩主。"
+   },
+   "memo": {
+    "facts": "1869年1月、薩摩・長州・土佐・肥前の4藩主が版籍奉還を上表し、6月に勅許されて諸藩もこれにならった。旧藩主は知藩事に任命され、家禄を与えられた。同年、公卿・諸侯は華族、藩士は士族とされた。",
+    "creative": "木戸孝允・大久保利通の投稿は、二人が版籍奉還を推進した事実を本人の言葉の形にした創作。元藩士のアカウントは架空。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-04",
+   "year": 1869,
+   "month": 7,
+   "yearLabel": "1869年7月",
+   "title": "開拓使の設置",
+   "field": "社会",
+   "importance": 2,
+   "sensitive": true,
+   "tags": [
+    "開拓使",
+    "北海道",
+    "屯田兵",
+    "アイヌ",
+    "北海道旧土人保護法"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_kaitakushi",
+    "text": "開拓使を置きました。蝦夷地は北海道と改め、11の国と86の郡に分けます。土地の開墾、道路や港の整備、北方の守りを進めます。#開拓使 #北海道",
+    "image": {
+     "key": "meiji-04",
+     "caption": "明治初めに建てられた開拓使札幌本庁舎",
+     "commonsSearch": "Kaitakushi Sapporo main office building",
+     "mustAny": [
+      "Kaitakushi",
+      "開拓使"
+     ],
+     "prompt": "明治初めの北海道の原野。遠くに洋風の木造庁舎が建ち、手前では人々が斧と鍬で森を切り開いている。人物は遠景で小さく、顔は描かない。冷たい空気の水彩画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "p_kuroda_kiyotaka",
+     "tone": "当事者",
+     "text": "開拓次官として、アメリカからケプロンを招いた。寒い土地での農業と開発は、アメリカのやり方に学ぶ。"
+    },
+    {
+     "by": "p_matsuura_takeshiro",
+     "tone": "当事者",
+     "text": "道の名に「北加伊道」を提案した。この地で暮らす人々を、カイと呼ぶ言い方があると聞いたからだ。私は1870年に開拓判官を辞めた。"
+    },
+    {
+     "by": "c_kotoni_tondenhei_kichizo",
+     "tone": "当事者",
+     "text": "家族で海を渡り、兵として訓練しながら木を切り、畑を開く。最初の冬の寒さは、故郷の比ではない。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "開拓の陰で、アイヌの人々は土地を政府のものとされ、サケ漁やシカ猟を規制され、日本風の名前や風習を求められた。暮らしの基盤を失う人が多かった。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "後世",
+     "text": "1899年の北海道旧土人保護法は保護を名目に農業を勧めたが、同化を進める法律でもあった。1997年に廃止され、2019年の法律でアイヌは先住民族と明記された。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei2",
+     "ref": "edo1-19",
+     "text": "江戸時代、松前藩との不利な交易に抗ったのがシャクシャインの戦い。アイヌの土地と暮らしへの外からの圧力は、明治の開拓で一気に強まる。"
+    }
+   ],
+   "quiz": {
+    "q": "北海道の開拓について述べた文として正しいものはどれか。",
+    "choices": [
+     "開拓使は廃藩置県と同時に廃止された",
+     "札幌農学校にはドイツ人ケプロンが招かれ教頭となった",
+     "北海道旧土人保護法でアイヌの同化政策は廃止された",
+     "屯田兵は北方の警備と開墾をかねる制度だった"
+    ],
+    "answer": 3,
+    "explain": "屯田兵は1874年に制度化され、翌年から入植した。開拓使の廃止は1882年。ケプロンは開拓使顧問のアメリカ人で、札幌農学校の教頭はクラーク。保護法は同化を進める法律だった。"
+   },
+   "memo": {
+    "facts": "1869年7月に開拓使が置かれ、8月に蝦夷地は北海道と改称された。開拓次官（のち長官）黒田清隆はアメリカからケプロンらを招き、1874年に屯田兵制度が設けられた。開拓の過程でアイヌの人々は土地や生業を奪われ、1899年の北海道旧土人保護法は同化を進めた。同法は1997年に廃止された。",
+    "creative": "開拓使の公式アカウントと屯田兵のアカウントは架空。黒田清隆・松浦武四郎の返信は、記録に残る行動を本人の言葉の形にした創作。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-05",
+   "year": 1871,
+   "month": 7,
+   "yearLabel": "1871年7月",
+   "title": "廃藩置県",
+   "field": "政治",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "廃藩置県",
+    "御親兵",
+    "府知事・県令",
+    "西郷隆盛"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_meiji_seifu",
+    "text": "本日、藩を廃して県を置きます。知藩事は職を免じ、東京に住んでもらいます。府知事・県令は政府が任命して派遣します。#廃藩置県",
+    "image": {
+     "key": "meiji-05",
+     "caption": "廃藩置県の詔を伝える場面を描いた絵",
+     "commonsSearch": "Haihan-chiken painting Kobori Tomoto",
+     "mustAny": [
+      "Haihan",
+      "廃藩"
+     ],
+     "prompt": "明治初めの皇居の広間。洋装と和装が入り混じった役人たちが並び、奥に向かって頭を下げている。人物はすべて後ろ姿で顔は描かない。落ち着いた日本画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "p_saigo_takamori",
+     "tone": "当事者",
+     "text": "薩長土から兵を集めて御親兵とした。もし異論が出て藩が動けば、兵を率いて抑える。その覚悟で決めた。"
+    },
+    {
+     "by": "c_motohanshi_tetsunoshin",
+     "tone": "感想",
+     "text": "殿様が東京へ行ってしまわれた。藩がなくなったら、われら藩士の家禄は誰が払うのか。"
+    },
+    {
+     "by": "c_kyo_gofukuya_ihei",
+     "tone": "茶化し",
+     "text": "大きな反乱は起きなかったらしい。藩の借金も政府が引き受けると聞いて、内心ほっとした藩もあったとか。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "最初は3府302県、同じ年の末には3府72県に整理された。徴税と軍事を中央に集める仕組みがここで整い、中央集権の体制ができた。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "補足",
+     "text": "藩の借金（藩債）や士族の家禄は政府が引き継いだ。この家禄が財政を圧迫し、1876年の秩禄処分へつながる。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei",
+     "ref": "meiji-03",
+     "text": "版籍奉還では旧藩主が知藩事として残った。その知藩事を罷免し、中央から役人を送るのが廃藩置県。2段階で藩を消した。"
+    }
+   ],
+   "quiz": {
+    "q": "廃藩置県を断行する際、政府の軍事力の背景となったものはどれか。",
+    "choices": [
+     "御親兵",
+     "屯田兵",
+     "奇兵隊",
+     "鎮台"
+    ],
+    "answer": 0,
+    "explain": "1871年に薩摩・長州・土佐の兵で御親兵が編成され、その武力を背景に廃藩置県が行われた。鎮台は廃藩置県の後に全国4か所に置かれた。"
+   },
+   "memo": {
+    "facts": "1871年7月14日、政府は廃藩置県の詔を出し、知藩事を罷免して東京に住まわせ、府知事・県令を中央から派遣した。薩長土3藩の兵からなる御親兵が背景となった。府県は当初3府302県、同年末に3府72県に統合された。藩債や家禄は政府が引き継いだ。",
+    "creative": "政府の公式アカウントと町人・元藩士のアカウントは架空。西郷隆盛の返信は、異論が出れば兵で抑えると述べたと伝わる話をもとにした創作。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-06",
+   "year": 1871,
+   "month": 8,
+   "yearLabel": "1871年8月",
+   "title": "「解放令」",
+   "field": "社会",
+   "importance": 2,
+   "sensitive": true,
+   "tags": [
+    "解放令",
+    "身分制度",
+    "四民平等",
+    "全国水平社"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_meiji_seifu",
+    "text": "布告を出しました。これまで差別されてきた人々に使われていた呼び名を廃止し、身分も職業も平民と同じとします。#解放令 #四民平等",
+    "image": {
+     "key": "meiji-06",
+     "caption": "明治初めの町の高札場（イメージ）",
+     "commonsSearch": null,
+     "mustAny": [
+      "kosatsu",
+      "高札"
+     ],
+     "prompt": "明治初めの町はずれの高札場。屋根付きの台に木の札が並び、その前に着物姿の人々が数人集まって見上げている。人物は後ろ姿で顔は描かない。札の文字は描かない。落ち着いた木版画風。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "c_kawa_shokunin_genji",
+     "tone": "当事者",
+     "text": "呼び名はなくなった。けれど村の外での付き合いは何も変わらない。皮の仕事で認められていた特権はなくなり、税と兵役の負担だけが増えた。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "布告は法の上での身分差別をなくしたが、生活の場での差別は残った。結婚や就職、住む場所での差別が続き、それをなくす取り組みは長く続く。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "補足",
+     "text": "布告の後、これに反対する一揆が西日本などで起き、被差別部落が襲われる事件もあった。差別は人々の意識の中に根強く残っていた。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "1922年、差別を受けてきた人々が自ら全国水平社をつくり、「人の世に熱あれ、人間に光あれ」と宣言した。2016年には部落差別解消推進法が施行された。"
+    }
+   ],
+   "quotes": [],
+   "quiz": {
+    "q": "1922年、被差別部落の人々が自らの力で差別からの解放をめざして結成した団体はどれか。",
+    "choices": [
+     "友愛会",
+     "日本農民組合",
+     "全国水平社",
+     "新婦人協会"
+    ],
+    "answer": 2,
+    "explain": "全国水平社は1922年に京都で創立され、水平社宣言を発表した。友愛会は労働者、日本農民組合は小作人、新婦人協会は女性の地位向上をめざした団体。"
+   },
+   "memo": {
+    "facts": "1871年8月28日、太政官布告で差別的な身分呼称を廃止し、身分・職業とも平民同様とすることが定められた（いわゆる解放令）。しかし社会的な差別は残り、布告に反対する一揆も起こった。1922年には全国水平社が創立された。",
+    "creative": "皮革の職人のアカウントは架空で、当時の被差別部落の人々が置かれた状況（特権の喪失と負担の増加）をもとに書いた。布告の本文に含まれる差別的な呼称は投稿では用いていない。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-07",
+   "year": 1871,
+   "month": 11,
+   "yearLabel": "1871年11月",
+   "title": "岩倉使節団の出発",
+   "field": "外交",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "岩倉使節団",
+    "条約改正",
+    "岩倉具視",
+    "津田梅子"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "p_iwakura_tomomi",
+    "text": "横浜を出港した。特命全権大使として、アメリカとヨーロッパを回る。目的は条約改正の下交渉と、各国の制度や産業の見学。副使は木戸・大久保・伊藤・山口。#岩倉使節団",
+    "image": {
+     "key": "meiji-07",
+     "caption": "岩倉使節団の大使と副使4人の写真",
+     "commonsSearch": "Iwakura Mission 1872 photograph",
+     "mustAny": [
+      "Iwakura",
+      "岩倉"
+     ],
+     "prompt": "明治初めの横浜港。外輪のついた大きな蒸気船に小舟で人々が向かい、岸壁には見送りの人々が並ぶ。人物は遠景か後ろ姿で顔は描かない。穏やかな水彩画風。文字は入れない。"
+    },
+    "poll": {
+     "q": "アメリカで始めた条約改正の交渉は、どうなったと思う？",
+     "options": [
+      "領事裁判権の撤廃に成功した",
+      "関税自主権だけ回復した",
+      "交渉は打ち切りになった"
+     ],
+     "answer": 2,
+     "explain": "交渉を始めたものの、天皇からの全権委任状がないと言われ、大久保と伊藤が取りに戻った。結局、交渉は打ち切られ、使節団は視察に専念した。"
+    }
+   },
+   "replies": [
+    {
+     "by": "p_tsuda_umeko",
+     "tone": "当事者",
+     "text": "5人の女子留学生のうち私は最年少で、満6歳だった。アメリカで10年あまり暮らすことになる。"
+    },
+    {
+     "by": "p_ito_hirobumi",
+     "tone": "当事者",
+     "text": "サンフランシスコの歓迎会で、英語で演説した。日の丸は封じられた国の印ではなく、昇る朝日の印になる、と。"
+    },
+    {
+     "by": "c_yokohama_kiitoya_mohei",
+     "tone": "茶化し",
+     "text": "委任状を取りに、太平洋を往復した副使が二人いたらしい。片道だけで何週間もかかるのに。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "使節団は約1年10か月かけて米欧を回り、1873年に帰国した。工場や議会、学校を見た経験から、帰国組は外に出るより国内を固めるのが先だと考えた。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "随行した久米邦武が、旅の記録を『特命全権大使米欧回覧実記』にまとめた。明治の日本人が見た欧米が細かく書かれている。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei2",
+     "ref": "bakumatsu-06",
+     "text": "日米修好通商条約で認めた領事裁判権と協定関税。この不平等をどう直すかが、使節団から始まる明治外交の大きな課題になる。"
+    }
+   ],
+   "quiz": {
+    "q": "岩倉使節団の副使ではなかった人物はどれか。",
+    "choices": [
+     "木戸孝允",
+     "大久保利通",
+     "伊藤博文",
+     "西郷隆盛"
+    ],
+    "answer": 3,
+    "explain": "西郷隆盛は国内に残り、留守政府の中心となった。副使は木戸孝允・大久保利通・伊藤博文・山口尚芳の4人。"
+   },
+   "memo": {
+    "facts": "1871年11月、右大臣岩倉具視を特命全権大使とする使節団が横浜を出発した。副使は木戸孝允・大久保利通・伊藤博文・山口尚芳で、津田梅子ら女子留学生5人も同行した。アメリカでの条約改正交渉は委任状の問題などで打ち切られ、使節団は欧米を視察して1873年に帰国した。",
+    "creative": "岩倉・伊藤・津田の投稿は、記録に残る行動を本人の言葉の形にした創作。伊藤の演説は英語のいわゆる「日の丸演説」の内容を要約した。生糸商のアカウントは架空。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-08",
+   "year": 1872,
+   "month": 8,
+   "yearLabel": "1872年8月",
+   "title": "学制",
+   "field": "文化",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "学制",
+    "学問のすゝめ",
+    "福沢諭吉",
+    "教育令"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_monbusho",
+    "text": "学制を公布しました。全国を大学区・中学区・小学区に分け、学校をつくります。目標は、村に学ばない家がなく、家に学ばない人がいないようにすること。#学制",
+    "image": {
+     "key": "meiji-08",
+     "caption": "明治初めに建てられた擬洋風の小学校校舎",
+     "commonsSearch": "Kaichi School Matsumoto",
+     "mustAny": [
+      "Kaichi",
+      "開智"
+     ],
+     "prompt": "明治初めの擬洋風の木造校舎。白い壁と塔のある建物の前を、着物姿の子どもたちが風呂敷包みを抱えて歩いている。人物は後ろ姿で顔は描かない。明るい水彩画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "p_fukuzawa_yukichi",
+     "tone": "当事者",
+     "text": "天は人の上に人をつくらず、人の下に人をつくらず、と言われる。それでも賢い人と愚かな人の差ができるのは、学ぶか学ばないかによる。そう『学問のすゝめ』に書いた。"
+    },
+    {
+     "by": "c_musashi_noka_gonza",
+     "tone": "当事者",
+     "text": "授業料は家で払え、校舎も村で建てろ。そのうえ子どもは大事な働き手。学校に出したくても、すぐには出せない。"
+    },
+    {
+     "by": "c_shosei_kenkichi",
+     "tone": "茶化し",
+     "text": "全国を8大学区、その下に32中学区、さらに210小学区。計算すると小学校は5万以上。数字だけは立派。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "学制はフランスの学区制にならった。費用は地元負担で、学制反対の一揆も起きた。1879年の教育令、1886年の学校令へと改められていく。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "長野県松本の旧開智学校の校舎は1876年に建てられ、2019年に近代の学校建築として初めて国宝になった。"
+    }
+   ],
+   "quotes": [],
+   "quiz": {
+    "q": "1872年の学制が手本とした国の制度はどれか。",
+    "choices": [
+     "イギリス",
+     "フランス",
+     "アメリカ",
+     "ドイツ"
+    ],
+    "answer": 1,
+    "explain": "学制はフランスの中央集権的な学区制にならった。1879年の教育令はアメリカの制度にならい、地方の自由を広げた。"
+   },
+   "memo": {
+    "facts": "1872年8月、政府は学制を公布し、国民皆学をめざして全国に学区を設けた。フランスの制度にならったもので、学校の費用は住民の負担とされ、反対一揆も起きた。同じ1872年に福沢諭吉『学問のすゝめ』初編が刊行された。",
+    "creative": "文部省の公式アカウント、農家と書生のアカウントは架空。福沢諭吉の返信は『学問のすゝめ』冒頭の内容を今の言葉に直したもの。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-09",
+   "year": 1872,
+   "month": 10,
+   "yearLabel": "1872年10月",
+   "title": "富岡製糸場の操業開始",
+   "field": "経済",
+   "importance": 2,
+   "sensitive": false,
+   "tags": [
+    "富岡製糸場",
+    "殖産興業",
+    "官営模範工場",
+    "生糸"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "o_tomioka",
+    "text": "操業を始めました。フランス製の繰糸器300釜を並べ、フランス人技師ブリュナの指導で生糸をつくります。全国から集まった工女が技術を覚え、地元に伝えるのが役目です。#富岡製糸場 #殖産興業",
+    "image": {
+     "key": "meiji-09",
+     "caption": "操業当時の富岡製糸場を描いた錦絵",
+     "commonsSearch": "Tomioka silk mill ukiyo-e",
+     "mustAny": [
+      "Tomioka",
+      "富岡"
+     ],
+     "prompt": "明治初めの製糸工場の内部。長い木造の建物に繰糸の機械が並び、着物にたすき掛けの女性たちが湯気の立つ鍋の前で糸を繰っている。人物は後ろ姿か横向きの遠景で顔は描かない。木版画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "c_tomioka_kojo_hatsu",
+     "tone": "当事者",
+     "text": "士族の娘も多い。ここで一等工女になって、地元にできる製糸場で教えるのが私たちの役目。"
+    },
+    {
+     "by": "c_kyo_gofukuya_ihei",
+     "tone": "茶化し",
+     "text": "フランス人が飲む赤ワインを見て「生き血を飲んでいる」という噂が立ち、最初は工女がなかなか集まらなかった、と伝わる。"
+    },
+    {
+     "by": "p_shibusawa_eiichi",
+     "tone": "当事者",
+     "text": "大蔵省で設立にかかわった。初代の場長は、私の従兄の尾高惇忠。惇忠は娘の勇を最初の工女にして、噂を打ち消そうとした。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "生糸は幕末以来の最大の輸出品。品質をそろえるため政府自ら模範工場をつくった。これが殖産興業。1893年に三井に払い下げられた。"
+    },
+    {
+     "by": "mirai",
+     "tone": "後世",
+     "text": "2014年、「富岡製糸場と絹産業遺産群」が世界文化遺産になった。木骨れんが造りの建物がいまも残っている。"
+    }
+   ],
+   "quotes": [
+    {
+     "by": "sensei2",
+     "ref": "bakumatsu-08",
+     "text": "開港で生糸が飛ぶように売れたが、粗悪品も出回った。輸出の柱の品質を立て直すことが、富岡製糸場をつくった大きな理由。"
+    }
+   ],
+   "quiz": {
+    "q": "富岡製糸場で技術指導にあたったフランス人はどれか。",
+    "choices": [
+     "ボアソナード",
+     "ブリュナ",
+     "コンドル",
+     "モッセ"
+    ],
+    "answer": 1,
+    "explain": "ブリュナが機械の導入と技術指導にあたった。ボアソナードは民法などの法典、コンドルは鹿鳴館などの建築、モッセは地方制度の整備にかかわった。"
+   },
+   "memo": {
+    "facts": "1872年10月、群馬県富岡に官営模範工場の富岡製糸場が操業を開始した。フランス人ブリュナの指導のもと、フランス式の繰糸器を導入した。初代場長は尾高惇忠で、設立には大蔵省の渋沢栄一もかかわった。1893年に三井に払い下げられ、2014年に世界文化遺産に登録された。",
+    "creative": "製糸場の公式アカウント、工女・町人のアカウントは架空。「生き血」の噂は広く伝わる話として紹介した。渋沢栄一の返信は記録に残る経緯を本人の言葉の形にした創作。",
+    "sources": [],
+    "checkedAt": null
+   }
+  },
+  {
+   "id": "meiji-10",
+   "year": 1873,
+   "month": 1,
+   "yearLabel": "1873年1月",
+   "title": "徴兵令",
+   "field": "政治",
+   "importance": 3,
+   "sensitive": false,
+   "tags": [
+    "徴兵令",
+    "国民皆兵",
+    "血税一揆",
+    "山県有朋"
+   ],
+   "status": "確認中",
+   "disputed": null,
+   "post": {
+    "by": "p_yamagata_aritomo",
+    "text": "徴兵令を出した。満20歳の男子は身分を問わず検査を受け、合格すれば3年間、常備軍に入る。戦うのは武士だけ、という時代は終わりだ。#徴兵令 #国民皆兵",
+    "image": {
+     "key": "meiji-10",
+     "caption": "明治初めの兵士の訓練（イメージ）",
+     "commonsSearch": null,
+     "mustAny": [
+      "conscription",
+      "徴兵"
+     ],
+     "prompt": "明治初めの練兵場。紺の洋式軍服に笠のような帽子をかぶった若い兵士たちが、銃を肩に横一列で行進している。人物は遠景か後ろ姿で顔は描かない。落ち着いた木版画風。文字は入れない。"
+    },
+    "poll": null
+   },
+   "replies": [
+    {
+     "by": "c_noka_jinan_jirokichi",
+     "tone": "当事者",
+     "text": "検査を受ける年になった。兄は跡取りなので免除。結局、行くのは次男三男ばかり、と村の年寄りがぼやく。"
+    },
+    {
+     "by": "c_motohanshi_tetsunoshin",
+     "tone": "感想",
+     "text": "刀を差して戦うのが武士の役目だった。それが百姓町人の兵と同じ列に並ぶ。居場所がなくなっていく。"
+    },
+    {
+     "by": "c_shosei_kenkichi",
+     "tone": "茶化し",
+     "text": "代人料270円を払えば免除。そんな大金を出せる家は、まず村にない。"
+    },
+    {
+     "by": "sensei",
+     "tone": "補足",
+     "text": "前年の徴兵告諭に「血税」とあったことが誤解され、負担への不満と重なって各地で血税一揆が起きた。戸主・跡継ぎ・官吏・学生などの免除規定も多かった。"
+    },
+    {
+     "by": "sensei2",
+     "tone": "後世",
+     "text": "1889年の改正で免除規定は大きく減り、国民皆兵の形に近づいた。徴兵軍の力が試されるのが1877年の西南戦争。"
+    }
+   ],
+   "quotes": [],
+   "quiz": {
+    "q": "徴兵告諭の「血税」という表現への誤解もあって起こった一揆はどれか。",
+    "choices": [
+     "世直し一揆",
+     "地租改正反対一揆",
+     "血税一揆",
+     "学制反対一揆"
+    ],
+    "answer": 2,
+    "explain": "兵役を血で払う税と表現したことが誤解を生み、兵役の負担への反発とあわせて血税一揆が起きた。地租改正反対一揆は1876年ごろに大きくなった。"
+   },
+   "memo": {
+    "facts": "1872年11月に徴兵告諭が出され、1873年1月に徴兵令が公布された。満20歳以上の男子に3年間の常備兵役を課したが、戸主・跡継ぎ・官吏・学生や、代人料270円を納めた者などは免除された。告諭の「血税」の語が誤解されたこともあり、各地で血税一揆が起きた。",
+    "creative": "山県有朋の投稿は、徴兵制を進めた立場を本人の言葉の形にした創作。農家の次男・元藩士・書生のアカウントは架空。",
+    "sources": [],
+    "checkedAt": null
+   }
+  }
+ ]
+}
