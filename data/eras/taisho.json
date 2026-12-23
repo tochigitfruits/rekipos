@@ -832,7 +832,8 @@
    "yearLabel": "1912年8月",
    "title": "友愛会の結成",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "友愛会",
@@ -935,6 +936,7 @@
    "title": "第一次護憲運動と大正政変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "第一次護憲運動",
@@ -1058,6 +1060,7 @@
    "title": "二十一か条の要求",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "二十一か条の要求",
@@ -1165,7 +1168,8 @@
    "yearLabel": "1915〜1918年",
    "title": "大戦景気",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "大戦景気",
@@ -1269,6 +1273,7 @@
    "title": "吉野作造の民本主義",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "民本主義",
@@ -1372,6 +1377,7 @@
    "title": "米騒動",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "米騒動",
@@ -1483,6 +1489,7 @@
    "title": "シベリア出兵",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "シベリア出兵",
@@ -1591,6 +1598,7 @@
    "title": "原敬内閣の成立",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "原敬",
@@ -1716,6 +1724,7 @@
    "title": "三・一独立運動",
    "field": "外交",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "三・一独立運動",
@@ -1827,7 +1836,8 @@
    "yearLabel": "1919年6月",
    "title": "ヴェルサイユ条約",
    "field": "外交",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "ヴェルサイユ条約",
@@ -1933,7 +1943,8 @@
    "yearLabel": "1920年3月",
    "title": "新婦人協会の設立",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "新婦人協会",
@@ -2041,6 +2052,7 @@
    "title": "ワシントン会議",
    "field": "外交",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "ワシントン会議",
@@ -2166,7 +2178,8 @@
    "yearLabel": "1922年3月",
    "title": "全国水平社の創立",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "全国水平社",
@@ -2278,6 +2291,7 @@
    "title": "関東大震災",
    "field": "社会",
    "importance": 3,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "関東大震災",
@@ -2388,6 +2402,7 @@
    "title": "第二次護憲運動と護憲三派内閣",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "第二次護憲運動",
@@ -2507,7 +2522,8 @@
    "yearLabel": "1925年3月",
    "title": "ラジオ放送の開始",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "ラジオ放送",
@@ -2610,7 +2626,8 @@
    "yearLabel": "1925年4月",
    "title": "治安維持法",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "治安維持法",
@@ -2721,7 +2738,8 @@
    "yearLabel": "1925年5月",
    "title": "普通選挙法",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "普通選挙法",
@@ -2841,7 +2859,8 @@
    "yearLabel": "1927年3月",
    "title": "金融恐慌",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "金融恐慌",
@@ -2956,6 +2975,7 @@
    "title": "張作霖爆殺事件",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "張作霖爆殺事件",
@@ -3060,6 +3080,7 @@
    "title": "金解禁と昭和恐慌",
    "field": "経済",
    "importance": 3,
+   "difficulty": 5,
    "sensitive": true,
    "tags": [
     "金解禁",
@@ -3176,6 +3197,7 @@
    "title": "ロンドン海軍軍縮条約",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "ロンドン海軍軍縮条約",
@@ -3292,7 +3314,8 @@
    "yearLabel": "1931年9月",
    "title": "満州事変",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "満州事変",
@@ -3406,6 +3429,7 @@
    "title": "五・一五事件",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "五・一五事件",
@@ -3515,6 +3539,7 @@
    "title": "国際連盟脱退",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "国際連盟脱退",
@@ -3623,6 +3648,7 @@
    "title": "天皇機関説事件",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "天皇機関説事件",
@@ -3728,6 +3754,7 @@
    "title": "第二次大本事件",
    "field": "宗教",
    "importance": 1,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "大本事件",
@@ -3835,6 +3862,7 @@
    "title": "二・二六事件",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "二・二六事件",
@@ -3957,7 +3985,8 @@
    "yearLabel": "1937年7月",
    "title": "日中戦争の始まり",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "日中戦争",
@@ -4070,6 +4099,7 @@
    "title": "国家総動員法",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "国家総動員法",
@@ -4193,7 +4223,8 @@
    "yearLabel": "1941年12月",
    "title": "太平洋戦争（アジア太平洋戦争）の開戦",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "太平洋戦争",
@@ -4309,7 +4340,8 @@
    "yearLabel": "1945年3月",
    "title": "東京大空襲と本土空襲",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "東京大空襲",
@@ -4432,6 +4464,7 @@
    "title": "沖縄戦",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "沖縄戦",
@@ -4537,7 +4570,8 @@
    "yearLabel": "1945年8月",
    "title": "原子爆弾の投下",
    "field": "社会",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "原子爆弾",
@@ -4650,7 +4684,8 @@
    "yearLabel": "1945年8月",
    "title": "ポツダム宣言の受諾",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "ポツダム宣言",

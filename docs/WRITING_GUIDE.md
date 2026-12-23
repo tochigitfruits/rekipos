@@ -70,7 +70,7 @@
 {
   "id": "sengoku-04", "style": 2,
   "year": 1488, "month": 6, "yearLabel": "1488年",
-  "title": "加賀の一向一揆", "field": "宗教", "importance": 3, "sensitive": false,
+  "title": "加賀の一向一揆", "field": "宗教", "importance": 3, "difficulty": 4, "sensitive": false,
   "tags": ["加賀の一向一揆", "蓮如", "富樫政親"],
   "status": "確認中", "disputed": null,
   "post": { "by": "c_kaga_monto", "text": "守護の富樫さま、倒しちゃった…… #加賀の一向一揆", "image": { "key": "sengoku-04", "caption": "…", "commonsSearch": "…", "mustAny": ["…"], "prompt": "…" }, "poll": null },
@@ -101,3 +101,10 @@
 2. スレッドを第2版の型で書き直す。
 3. `python3 tools/check_data.py <時代ID>` を実行し、[ERROR] がなくなるまで直す。
 4. 事実（年号・人名・地名・因果）を変えた・足した箇所は、コトバンクなどで2つ以上の辞典に当たって確かめ、`tools/mark_checked.py` で出典を記録する。確かめられない細部は書かない。
+
+## 重要度とややこしさ（第3版の数字）
+
+- `importance`（1〜4）：1小ネタ、2ふつう、3重要、4最重要。投稿の「勉強になるね」（ペン）の数の桁になる（4は数万〜十数万、3は数千、2は数百、1は数十）。
+- `difficulty`（1〜5）：人物や勢力の関係が込み入っている、似た用語と取り違えやすい、ほど大きくする。「どゆこと？」（？）の数の桁になる（5は数万、4は数千、3は数百、2は数十、1は1桁）。
+- 名言になる返信には `"meigen": true` を付ける。その返信の数は元の投稿に近くなる（ほかの返信と引用は元の投稿の1〜3割）。
+- 数字の計算は `js/counts.js` の `count()` だけで行う。

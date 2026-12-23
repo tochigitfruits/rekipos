@@ -1007,7 +1007,8 @@
    "yearLabel": "1853年6月",
    "title": "ペリー来航",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "ペリー来航",
@@ -1130,7 +1131,8 @@
    "yearLabel": "1854年3月",
    "title": "日米和親条約",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日米和親条約",
@@ -1245,6 +1247,7 @@
    "title": "日露和親条約",
    "field": "外交",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "日露和親条約",
@@ -1365,6 +1368,7 @@
    "title": "安政の改革",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "安政の改革",
@@ -1471,6 +1475,7 @@
    "title": "蕃書調所の設置",
    "field": "文化",
    "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "蕃書調所",
@@ -1586,7 +1591,8 @@
    "yearLabel": "1858年6月",
    "title": "日米修好通商条約",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "日米修好通商条約",
@@ -1705,6 +1711,7 @@
    "title": "安政の大獄",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "安政の大獄",
@@ -1819,6 +1826,7 @@
    "title": "横浜・長崎・箱館での貿易開始",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "開港",
@@ -1948,6 +1956,7 @@
    "title": "桜田門外の変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "桜田門外の変",
@@ -2054,6 +2063,7 @@
    "title": "五品江戸廻送令",
    "field": "経済",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "五品江戸廻送令",
@@ -2160,6 +2170,7 @@
    "title": "万延貨幣改鋳",
    "field": "経済",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "万延貨幣改鋳",
@@ -2271,6 +2282,7 @@
    "title": "和宮降嫁",
    "field": "政治",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "和宮降嫁",
@@ -2393,6 +2405,7 @@
    "title": "文久の改革",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "文久の改革",
@@ -2507,6 +2520,7 @@
    "title": "生麦事件",
    "field": "外交",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "生麦事件",
@@ -2609,6 +2623,7 @@
    "title": "薩英戦争",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "薩英戦争",
@@ -2724,6 +2739,7 @@
    "title": "八月十八日の政変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "八月十八日の政変",
@@ -2845,7 +2861,8 @@
    "yearLabel": "1864年7月",
    "title": "禁門の変",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "禁門の変",
@@ -2958,6 +2975,7 @@
    "title": "四国艦隊下関砲撃事件",
    "field": "外交",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "四国艦隊下関砲撃事件",
@@ -3068,6 +3086,7 @@
    "title": "大浦天主堂での信徒発見",
    "field": "宗教",
    "importance": 1,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "大浦天主堂",
@@ -3177,7 +3196,8 @@
    "yearLabel": "1866年1月",
    "title": "薩長連合",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "薩長連合",
@@ -3291,6 +3311,7 @@
    "title": "改税約書",
    "field": "経済",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "改税約書",
@@ -3403,7 +3424,8 @@
    "yearLabel": "1866年",
    "title": "第2次長州征討",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "第2次長州征討",
@@ -3520,7 +3542,8 @@
    "yearLabel": "1866年",
    "title": "世直し一揆と打ちこわし",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "世直し一揆",
@@ -3628,7 +3651,8 @@
    "yearLabel": "1867年",
    "title": "ええじゃないか",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "ええじゃないか",
@@ -3734,7 +3758,8 @@
    "yearLabel": "1867年10月",
    "title": "大政奉還",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大政奉還",
@@ -3865,7 +3890,8 @@
    "yearLabel": "1867年12月（新暦1868年1月）",
    "title": "王政復古の大号令",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "王政復古の大号令",
@@ -3976,6 +4002,7 @@
    "title": "鳥羽・伏見の戦い",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "鳥羽・伏見の戦い",

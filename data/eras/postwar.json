@@ -272,7 +272,8 @@
    "yearLabel": "1945年9月",
    "title": "降伏文書の調印とGHQによる占領の開始",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "降伏文書",
@@ -380,6 +381,7 @@
    "title": "五大改革指令",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "五大改革指令",
@@ -491,7 +493,8 @@
    "yearLabel": "1945年11月〜",
    "title": "財閥解体",
    "field": "経済",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "財閥解体",
@@ -595,6 +598,7 @@
    "title": "神道指令",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "神道指令",
@@ -704,6 +708,7 @@
    "title": "女性参政権の実現（衆議院議員選挙法の改正）",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "女性参政権",
@@ -822,6 +827,7 @@
    "title": "労働三法の制定",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "労働組合法",
@@ -941,7 +947,8 @@
    "yearLabel": "1946年〜",
    "title": "農地改革",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "農地改革",
@@ -1058,7 +1065,8 @@
    "yearLabel": "1946年11月",
    "title": "日本国憲法の公布",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日本国憲法",
@@ -1170,7 +1178,8 @@
    "yearLabel": "1947年3月",
    "title": "教育基本法",
    "field": "文化",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "教育基本法",
@@ -1283,7 +1292,8 @@
    "yearLabel": "1949年3月",
    "title": "ドッジ・ライン",
    "field": "経済",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "ドッジ・ライン",
@@ -1390,6 +1400,7 @@
    "title": "朝鮮戦争と特需景気",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "朝鮮戦争",
@@ -1501,7 +1512,8 @@
    "yearLabel": "1951年9月",
    "title": "サンフランシスコ平和条約と日米安全保障条約",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "サンフランシスコ平和条約",
@@ -1622,6 +1634,7 @@
    "title": "第五福竜丸事件",
    "field": "社会",
    "importance": 2,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "第五福竜丸",
@@ -1732,6 +1745,7 @@
    "title": "55年体制の成立",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "55年体制",
@@ -1844,6 +1858,7 @@
    "title": "「もはや戦後ではない」と高度経済成長",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "高度経済成長",
@@ -1961,6 +1976,7 @@
    "title": "日ソ共同宣言と国際連合加盟",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日ソ共同宣言",
@@ -2078,6 +2094,7 @@
    "title": "日米新安全保障条約と安保闘争",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "日米相互協力及び安全保障条約",
@@ -2200,6 +2217,7 @@
    "title": "所得倍増計画",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "所得倍増計画",
@@ -2321,6 +2339,7 @@
    "title": "東海道新幹線の開業と東京オリンピック",
    "field": "文化",
    "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "東海道新幹線",
@@ -2434,6 +2453,7 @@
    "title": "日韓基本条約",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日韓基本条約",
@@ -2545,7 +2565,8 @@
    "yearLabel": "1967年",
    "title": "公害対策基本法",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "公害対策基本法",
@@ -2663,6 +2684,7 @@
    "title": "沖縄返還",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "沖縄返還",
@@ -2775,6 +2797,7 @@
    "title": "日中共同声明",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日中共同声明",
@@ -2892,6 +2915,7 @@
    "title": "第1次石油危機",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "石油危機",
@@ -3019,6 +3043,7 @@
    "title": "プラザ合意とバブル経済",
    "field": "経済",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "プラザ合意",
@@ -3149,6 +3174,7 @@
    "title": "冷戦の終結",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "冷戦の終結",
@@ -3260,7 +3286,8 @@
    "yearLabel": "1992年6月",
    "title": "PKO協力法",
    "field": "外交",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "PKO協力法",
@@ -3383,6 +3410,7 @@
    "title": "非自民連立政権の成立と55年体制の崩壊",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "55年体制",
@@ -3502,7 +3530,8 @@
    "yearLabel": "1995年1月",
    "title": "阪神・淡路大震災",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "阪神・淡路大震災",
@@ -3615,7 +3644,8 @@
    "yearLabel": "2011年3月",
    "title": "東日本大震災",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "東日本大震災",

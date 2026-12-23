@@ -840,7 +840,8 @@
    "yearLabel": "794年",
    "title": "平安京遷都",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "平安京",
@@ -946,7 +947,8 @@
    "yearLabel": "792年（健児）・797年ごろ（勘解由使）",
    "title": "健児の制と勘解由使の設置",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "健児の制",
@@ -1058,6 +1060,7 @@
    "title": "坂上田村麻呂の蝦夷征討（胆沢城の造営）",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "坂上田村麻呂",
@@ -1176,7 +1179,8 @@
    "yearLabel": "804年",
    "title": "遣唐使と最澄・空海の入唐",
    "field": "外交",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "遣唐使",
@@ -1286,6 +1290,7 @@
    "title": "最澄と天台宗",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "最澄",
@@ -1397,6 +1402,7 @@
    "title": "空海と真言宗",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "空海",
@@ -1508,7 +1514,8 @@
    "yearLabel": "810年",
    "title": "平城太上天皇の変（薬子の変）",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "平城太上天皇の変",
@@ -1626,6 +1633,7 @@
    "title": "検非違使の設置",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "検非違使",
@@ -1730,7 +1738,8 @@
    "yearLabel": "823年",
    "title": "大宰府管内の公営田",
    "field": "経済",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "公営田",
@@ -1831,7 +1840,8 @@
    "yearLabel": "9世紀前半（綜芸種智院は828年ごろ）",
    "title": "大学別曹と綜芸種智院",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大学別曹",
@@ -1946,7 +1956,8 @@
    "yearLabel": "9世紀前半〜中ごろ",
    "title": "密教美術（曼荼羅と一木造の仏像）",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "弘仁・貞観文化",
@@ -2060,7 +2071,8 @@
    "yearLabel": "838年",
    "title": "最後の遣唐使と円仁の入唐",
    "field": "外交",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "遣唐使",
@@ -2171,7 +2183,8 @@
    "yearLabel": "842年",
    "title": "承和の変",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "承和の変",
@@ -2292,7 +2305,8 @@
    "yearLabel": "863年",
    "title": "神泉苑の御霊会",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "御霊会",
@@ -2397,7 +2411,8 @@
    "yearLabel": "866年",
    "title": "応天門の変と藤原良房の摂政",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "応天門の変",
@@ -2507,7 +2522,8 @@
    "yearLabel": "887〜888年",
    "title": "阿衡の紛議と藤原基経の関白",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "阿衡の紛議",
@@ -2625,6 +2641,7 @@
    "title": "遣唐使の派遣中止",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "遣唐使",
@@ -2749,6 +2766,7 @@
    "title": "菅原道真の左遷（昌泰の変）",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "菅原道真",
@@ -2865,7 +2883,8 @@
    "yearLabel": "902年",
    "title": "延喜の荘園整理令",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "延喜の荘園整理令",
@@ -2971,6 +2990,7 @@
    "title": "偽籍の横行と班田収授の途絶",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "偽籍",
@@ -3091,6 +3111,7 @@
    "title": "古今和歌集",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "古今和歌集",
@@ -3203,7 +3224,8 @@
    "yearLabel": "914年",
    "title": "三善清行の意見封事十二箇条",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "意見封事十二箇条",
@@ -3310,6 +3332,7 @@
    "title": "土佐日記",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "土佐日記",
@@ -3420,7 +3443,8 @@
    "yearLabel": "939〜940年",
    "title": "平将門の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "平将門の乱",
@@ -3534,6 +3558,7 @@
    "title": "藤原純友の乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "藤原純友の乱",

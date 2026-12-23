@@ -714,7 +714,8 @@
    "yearLabel": "1716年",
    "title": "享保の改革の開始",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "享保の改革",
@@ -826,6 +827,7 @@
    "title": "漢訳洋書の輸入制限の緩和",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "漢訳洋書",
@@ -938,7 +940,8 @@
    "yearLabel": "1721年",
    "title": "目安箱と小石川養生所",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "目安箱",
@@ -1038,7 +1041,8 @@
    "yearLabel": "1722年",
    "title": "上げ米",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "上げ米",
@@ -1157,6 +1161,7 @@
    "title": "享保の飢饉と打ちこわし",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "享保の飢饉",
@@ -1261,6 +1266,7 @@
    "title": "公事方御定書",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "公事方御定書",
@@ -1375,6 +1381,7 @@
    "title": "百姓一揆の広がり",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "百姓一揆",
@@ -1489,6 +1496,7 @@
    "title": "錦絵と宝暦・天明期の文化",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "錦絵",
@@ -1599,7 +1607,8 @@
    "yearLabel": "1767〜1786年",
    "title": "田沼意次の政治",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "田沼意次",
@@ -1717,6 +1726,7 @@
    "title": "南鐐二朱銀と株仲間の公認",
    "field": "経済",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "南鐐二朱銀",
@@ -1825,6 +1835,7 @@
    "title": "『解体新書』の刊行",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "解体新書",
@@ -1940,7 +1951,8 @@
    "yearLabel": "1782〜1787年",
    "title": "天明の飢饉",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "天明の飢饉",
@@ -2052,6 +2064,7 @@
    "title": "蝦夷地の調査",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "蝦夷地",
@@ -2177,7 +2190,8 @@
    "yearLabel": "1787〜1793年",
    "title": "寛政の改革",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "寛政の改革",
@@ -2289,7 +2303,8 @@
    "yearLabel": "1789年",
    "title": "棄捐令と囲米",
    "field": "経済",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "棄捐令",
@@ -2402,7 +2417,8 @@
    "yearLabel": "1790年",
    "title": "寛政異学の禁",
    "field": "文化",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "寛政異学の禁",
@@ -2516,6 +2532,7 @@
    "title": "ラクスマンの根室来航",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "ラクスマン",
@@ -2638,7 +2655,8 @@
    "yearLabel": "1798年",
    "title": "『古事記伝』と国学",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "古事記伝",
@@ -2761,6 +2779,7 @@
    "title": "レザノフの長崎来航",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "レザノフ",
@@ -2872,7 +2891,8 @@
    "yearLabel": "19世紀前半",
    "title": "化政文化",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "化政文化",
@@ -3000,6 +3020,7 @@
    "title": "シーボルトの鳴滝塾",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "シーボルト",
@@ -3113,6 +3134,7 @@
    "title": "異国船打払令",
    "field": "外交",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "異国船打払令",
@@ -3233,6 +3255,7 @@
    "title": "マニュファクチュア（工場制手工業）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "マニュファクチュア",
@@ -3338,6 +3361,7 @@
    "title": "御蔭参り",
    "field": "宗教",
    "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "御蔭参り",
@@ -3443,7 +3467,8 @@
    "yearLabel": "1833〜1836年ごろ",
    "title": "天保の飢饉",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "天保の飢饉",
@@ -3556,6 +3581,7 @@
    "title": "大塩平八郎の乱",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "大塩平八郎の乱",
@@ -3668,7 +3694,8 @@
    "yearLabel": "1837〜1839年",
    "title": "モリソン号事件と蛮社の獄",
    "field": "外交",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "モリソン号事件",
@@ -3785,7 +3812,8 @@
    "yearLabel": "1830年代〜1840年代",
    "title": "雄藩の藩政改革",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "藩政改革",
@@ -3907,7 +3935,8 @@
    "yearLabel": "1841〜1843年",
    "title": "天保の改革",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "天保の改革",
@@ -4041,7 +4070,8 @@
    "yearLabel": "1842年",
    "title": "天保の薪水給与令",
    "field": "外交",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "天保の薪水給与令",

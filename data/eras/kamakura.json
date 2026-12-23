@@ -729,7 +729,8 @@
    "yearLabel": "1185年",
    "title": "守護・地頭の設置",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "守護",
@@ -841,6 +842,7 @@
    "title": "奥州合戦（奥州藤原氏の滅亡）",
    "field": "政治",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "奥州合戦",
@@ -959,6 +961,7 @@
    "title": "栄西と臨済宗",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "栄西",
@@ -1066,6 +1069,7 @@
    "title": "源頼朝の征夷大将軍就任",
    "field": "政治",
    "importance": 3,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "征夷大将軍",
@@ -1173,6 +1177,7 @@
    "title": "法然と専修念仏",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "法然",
@@ -1279,6 +1284,7 @@
    "title": "十三人の合議制",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "十三人の合議制",
@@ -1385,7 +1391,8 @@
    "yearLabel": "1203年（金剛力士像）",
    "title": "東大寺の再建と金剛力士像",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "東大寺",
@@ -1499,7 +1506,8 @@
    "yearLabel": "1205年",
    "title": "新古今和歌集",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "新古今和歌集",
@@ -1607,7 +1615,8 @@
    "yearLabel": "1221年",
    "title": "承久の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "承久の乱",
@@ -1735,7 +1744,8 @@
    "yearLabel": "1223年",
    "title": "新補率法",
    "field": "経済",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "新補率法",
@@ -1844,6 +1854,7 @@
    "title": "親鸞と浄土真宗",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "親鸞",
@@ -1950,7 +1961,8 @@
    "yearLabel": "1225年",
    "title": "連署と評定衆の設置",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "連署",
@@ -2054,6 +2066,7 @@
    "title": "道元と曹洞宗",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "道元",
@@ -2159,7 +2172,8 @@
    "yearLabel": "1232年",
    "title": "御成敗式目",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "御成敗式目",
@@ -2277,6 +2291,7 @@
    "title": "惣領制",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "惣領制",
@@ -2383,6 +2398,7 @@
    "title": "平家物語",
    "field": "文化",
    "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "平家物語",
@@ -2490,6 +2506,7 @@
    "title": "引付の設置",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "引付",
@@ -2597,6 +2614,7 @@
    "title": "日蓮と立正安国論",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日蓮",
@@ -2720,7 +2738,8 @@
    "yearLabel": "13世紀後半",
    "title": "定期市（三斎市）と宋銭の流通",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "定期市",
@@ -2834,6 +2853,7 @@
    "title": "両統迭立",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "両統迭立",
@@ -2951,6 +2971,7 @@
    "title": "一遍と時宗",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "一遍",
@@ -3056,7 +3077,8 @@
    "yearLabel": "1274年",
    "title": "文永の役",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "文永の役",
@@ -3182,7 +3204,8 @@
    "yearLabel": "1275年",
    "title": "阿氐河荘の訴状と地頭の荘園侵略",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "阿氐河荘",
@@ -3281,6 +3304,7 @@
    "title": "弘安の役",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "弘安の役",
@@ -3403,6 +3427,7 @@
    "title": "霜月騒動",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "霜月騒動",
@@ -3514,6 +3539,7 @@
    "title": "永仁の徳政令",
    "field": "経済",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "永仁の徳政令",
@@ -3636,6 +3662,7 @@
    "title": "悪党の出現",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "悪党",
@@ -3742,7 +3769,8 @@
    "yearLabel": "1333年",
    "title": "鎌倉幕府の滅亡",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "鎌倉幕府の滅亡",

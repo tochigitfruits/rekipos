@@ -397,7 +397,8 @@
    "yearLabel": "紀元前10世紀ごろとされる",
    "title": "水稲耕作の始まりと弥生時代",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "水稲耕作",
@@ -507,7 +508,8 @@
    "yearLabel": "弥生時代早期（縄文晩期）",
    "title": "菜畑遺跡・板付遺跡の水田",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "菜畑遺跡",
@@ -612,6 +614,7 @@
    "title": "渡来人の到来と弥生人",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "渡来人",
@@ -715,7 +718,8 @@
    "yearLabel": "弥生時代",
    "title": "弥生土器",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "弥生土器",
@@ -823,6 +827,7 @@
    "title": "金属器の伝来（青銅器と鉄器）",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "青銅器",
@@ -921,6 +926,7 @@
    "title": "木製農具と石包丁（湿田と乾田）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "石包丁",
@@ -1030,6 +1036,7 @@
    "title": "稲作の東北への広がり（砂沢遺跡・垂柳遺跡）",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "砂沢遺跡",
@@ -1145,6 +1152,7 @@
    "title": "続縄文文化と貝塚後期文化",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "続縄文文化",
@@ -1262,6 +1270,7 @@
    "title": "環濠集落",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "環濠集落",
@@ -1376,6 +1385,7 @@
    "title": "吉野ヶ里遺跡",
    "field": "社会",
    "importance": 3,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "吉野ヶ里遺跡",
@@ -1485,6 +1495,7 @@
    "title": "甕棺墓・支石墓・方形周溝墓",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "甕棺墓",
@@ -1607,6 +1618,7 @@
    "title": "青銅器の祭り（銅鐸・銅剣・銅矛）",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "銅鐸",
@@ -1734,6 +1746,7 @@
    "title": "荒神谷遺跡・加茂岩倉遺跡",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "荒神谷遺跡",
@@ -1844,6 +1857,7 @@
    "title": "楽浪郡と倭の百余国（漢書地理志）",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "楽浪郡",
@@ -1949,6 +1963,7 @@
    "title": "高地性集落",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "高地性集落",
@@ -2051,7 +2066,8 @@
    "yearLabel": "57年",
    "title": "奴国王の朝貢と金印（後漢書東夷伝）",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "奴国",
@@ -2176,7 +2192,8 @@
    "yearLabel": "1世紀ごろ（弥生後期）",
    "title": "登呂遺跡",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "登呂遺跡",
@@ -2280,6 +2297,7 @@
    "title": "倭国王帥升の生口献上",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "帥升",
@@ -2377,7 +2395,8 @@
    "yearLabel": "2世紀後半",
    "title": "倭国大乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "倭国大乱",
@@ -2494,7 +2513,8 @@
    "yearLabel": "2世紀後半〜3世紀",
    "title": "墳丘墓の出現（楯築墳丘墓・四隅突出型墳丘墓）",
    "field": "政治",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "墳丘墓",
@@ -2596,7 +2616,8 @@
    "yearLabel": "2世紀末〜3世紀初め",
    "title": "卑弥呼の共立と邪馬台国",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "卑弥呼",
@@ -2713,7 +2734,8 @@
    "yearLabel": "3世紀前半",
    "title": "邪馬台国の社会（大人と下戸・租税・市）",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "邪馬台国",
@@ -2828,7 +2850,8 @@
    "yearLabel": "239年",
    "title": "卑弥呼が魏に遣使（親魏倭王）",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "卑弥呼",
@@ -2945,7 +2968,8 @@
    "yearLabel": "3世紀",
    "title": "邪馬台国の所在地論争（近畿説・九州説）",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "邪馬台国",
@@ -3075,6 +3099,7 @@
    "title": "卑弥呼の死と壹与の擁立",
    "field": "政治",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "卑弥呼",

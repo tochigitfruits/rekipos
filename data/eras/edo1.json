@@ -778,7 +778,8 @@
    "yearLabel": "1603年",
    "title": "江戸幕府の成立",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "江戸幕府",
@@ -885,7 +886,8 @@
    "yearLabel": "1604年",
    "title": "糸割符制度",
    "field": "経済",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "糸割符制度",
@@ -988,6 +990,7 @@
    "title": "朱印船貿易と日本町",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "朱印船貿易",
@@ -1094,7 +1097,8 @@
    "yearLabel": "1609年",
    "title": "島津氏の琉球侵攻",
    "field": "外交",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "琉球王国",
@@ -1209,6 +1213,7 @@
    "title": "禁教令",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "禁教令",
@@ -1319,7 +1324,8 @@
    "yearLabel": "1614〜1615年",
    "title": "大坂の陣",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "大坂の陣",
@@ -1435,7 +1441,8 @@
    "yearLabel": "1615年",
    "title": "武家諸法度（元和令）と一国一城令",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "武家諸法度",
@@ -1551,6 +1558,7 @@
    "title": "禁中並公家諸法度",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "禁中並公家諸法度",
@@ -1654,6 +1662,7 @@
    "title": "紫衣事件",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "紫衣事件",
@@ -1768,7 +1777,8 @@
    "yearLabel": "1635年",
    "title": "参勤交代の制度化（武家諸法度寛永令）",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "参勤交代",
@@ -1872,7 +1882,8 @@
    "yearLabel": "17世紀前半",
    "title": "寛永期の文化",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "寛永期の文化",
@@ -1988,7 +1999,8 @@
    "yearLabel": "1637〜1638年",
    "title": "島原の乱",
    "field": "宗教",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "島原の乱",
@@ -2097,6 +2109,7 @@
    "title": "ポルトガル船の来航禁止",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "ポルトガル船",
@@ -2207,7 +2220,8 @@
    "yearLabel": "17世紀中ごろ",
    "title": "寺請制度と宗門改め",
    "field": "宗教",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "寺請制度",
@@ -2319,6 +2333,7 @@
    "title": "寛永の飢饉と田畑永代売買の禁止",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "寛永の飢饉",
@@ -2441,7 +2456,8 @@
    "yearLabel": "1651年",
    "title": "慶安の変と末期養子の禁の緩和",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "慶安の変",
@@ -2567,6 +2583,7 @@
    "title": "明暦の大火",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "明暦の大火",
@@ -2669,6 +2686,7 @@
    "title": "儒学の興隆",
    "field": "文化",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "朱子学",
@@ -2788,6 +2806,7 @@
    "title": "シャクシャインの戦い",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "シャクシャインの戦い",
@@ -2890,6 +2909,7 @@
    "title": "河村瑞賢と東廻り・西廻り航路",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "河村瑞賢",
@@ -2996,7 +3016,8 @@
    "yearLabel": "17世紀後半",
    "title": "新田開発と農業技術の進歩",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "新田開発",
@@ -3117,6 +3138,7 @@
    "title": "生類憐みの令",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "生類憐みの令",
@@ -3217,6 +3239,7 @@
    "title": "湯島聖堂と林家",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "湯島聖堂",
@@ -3328,6 +3351,7 @@
    "title": "三都の発達",
    "field": "経済",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "三都",
@@ -3439,6 +3463,7 @@
    "title": "元禄文化（文学・芸能）",
    "field": "文化",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "元禄文化",
@@ -3549,7 +3574,8 @@
    "yearLabel": "1695年",
    "title": "元禄の貨幣改鋳",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "元禄小判",
@@ -3665,6 +3691,7 @@
    "title": "元禄文化（美術・工芸）",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "尾形光琳",
@@ -3782,6 +3809,7 @@
    "title": "正徳の政治",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "正徳の政治",
@@ -3890,7 +3918,8 @@
    "yearLabel": "1711年",
    "title": "朝鮮通信使の待遇簡素化",
    "field": "外交",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "朝鮮通信使",
@@ -4015,7 +4044,8 @@
    "yearLabel": "1715年",
    "title": "海舶互市新例",
    "field": "外交",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "海舶互市新例",

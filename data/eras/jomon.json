@@ -158,7 +158,8 @@
    "yearLabel": "約3万8千年前",
    "title": "人類の日本列島への到来と後期旧石器時代の始まり",
    "field": "社会",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "後期旧石器時代",
@@ -253,6 +254,7 @@
    "title": "打製石器の使用（ナイフ形石器・尖頭器）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "打製石器",
@@ -352,7 +354,8 @@
    "yearLabel": "後期旧石器時代",
    "title": "岩宿遺跡（関東ローム層の打製石器）",
    "field": "文化",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "岩宿遺跡",
@@ -462,6 +465,7 @@
    "title": "大型動物の狩猟（ナウマンゾウ・野尻湖遺跡）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "ナウマンゾウ",
@@ -568,6 +572,7 @@
    "title": "化石人骨（港川人・浜北人・白保竿根田原洞穴人）",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "化石人骨",
@@ -682,6 +687,7 @@
    "title": "細石器の出現",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "細石器",
@@ -781,7 +787,8 @@
    "yearLabel": "約1万6千年前",
    "title": "土器の出現（大平山元I遺跡）",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "土器",
@@ -880,7 +887,8 @@
    "yearLabel": "縄文時代草創期",
    "title": "弓矢の使用",
    "field": "経済",
-   "importance": 3,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "弓矢",
@@ -991,6 +999,7 @@
    "title": "完新世の温暖化と日本列島の成立",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "完新世",
@@ -1113,6 +1122,7 @@
    "title": "磨製石器の普及（新石器時代）",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "磨製石器",
@@ -1212,6 +1222,7 @@
    "title": "縄文土器の移り変わり（草創期〜晩期の6期）",
    "field": "文化",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "縄文土器",
@@ -1310,7 +1321,8 @@
    "yearLabel": "約9500年前",
    "title": "上野原遺跡と定住の始まり（竪穴住居）",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "上野原遺跡",
@@ -1417,7 +1429,8 @@
    "yearLabel": "縄文時代",
    "title": "木の実の採集と貯蔵穴",
    "field": "経済",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "貯蔵穴",
@@ -1528,6 +1541,7 @@
    "title": "漁労の発達（骨角器・丸木舟）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "骨角器",
@@ -1642,6 +1656,7 @@
    "title": "貝塚と大森貝塚の発掘",
    "field": "社会",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "貝塚",
@@ -1764,6 +1779,7 @@
    "title": "縄文海進",
    "field": "社会",
    "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "縄文海進",
@@ -1868,7 +1884,8 @@
    "yearLabel": "約5900〜4200年前",
    "title": "三内丸山遺跡",
    "field": "社会",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "三内丸山遺跡",
@@ -1997,6 +2014,7 @@
    "title": "黒曜石・ひすいの交易",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "黒曜石",
@@ -2114,7 +2132,8 @@
    "yearLabel": "縄文時代中期",
    "title": "火焔型土器",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "火焔型土器",
@@ -2223,7 +2242,8 @@
    "yearLabel": "縄文時代",
    "title": "土偶",
    "field": "宗教",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "土偶",
@@ -2347,7 +2367,8 @@
    "yearLabel": "縄文時代",
    "title": "石棒とアニミズム",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "アニミズム",
@@ -2451,7 +2472,8 @@
    "yearLabel": "縄文時代",
    "title": "抜歯と研歯",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "抜歯",
@@ -2552,7 +2574,8 @@
    "yearLabel": "縄文時代",
    "title": "屈葬",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 1,
    "sensitive": true,
    "tags": [
     "屈葬",
@@ -2656,7 +2679,8 @@
    "yearLabel": "縄文時代後期",
    "title": "環状列石（大湯環状列石）",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "環状列石",
@@ -2762,6 +2786,7 @@
    "title": "亀ヶ岡文化と遮光器土偶",
    "field": "文化",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "亀ヶ岡文化",

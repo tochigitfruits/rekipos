@@ -6,7 +6,7 @@ window.APP_CONFIG = {
   APP_TAGLINE: 'タイムラインで日本史',
   THEME_COLOR: '#f6f1e7',
   STORAGE_PREFIX: 'rekipos:',
-  // いいねしてから復習クイズを出すまでの日数
+  // ノートに入れてから復習クイズを出すまでの日数
   REVIEW_DAYS: [1, 3, 7],
-  VERSION: '0.2.0'
+  VERSION: '0.3.0'
 };

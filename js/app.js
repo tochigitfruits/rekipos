@@ -59,10 +59,10 @@
     var h = '';
     var due = S.dueReviews().filter(function (d) { return DB.threads[d.threadId] && DB.threads[d.threadId].quiz; });
     if (due.length) {
-      h += '<div class="thread-subhead">復習の時間（いいねした出来事から）</div>';
+      h += '<div class="thread-subhead">復習の時間（ノートの出来事から。「どゆこと？」が先）</div>';
       due.slice(0, 5).forEach(function (d) {
         var t = DB.threads[d.threadId];
-        h += R.quizCard(t, { stage: d.stage, key: t.id + ':rev' + d.stage, label: 'いいねした出来事の復習（' + (d.stage + 1) + '回目）' });
+        h += R.quizCard(t, { stage: d.stage, key: t.id + ':rev' + d.stage, label: (d.doyu ? 'どゆこと？' : '勉強になるね') + 'の出来事の復習（' + (d.stage + 1) + '回目）' });
       });
     }
     var viewedEras = Object.keys(S.viewed).filter(function (k) { return DB.eraById[k]; });
@@ -76,7 +76,7 @@
       var s = hash(dk + t.id);
       var accs = [t.post.by].concat((t.replies || []).map(function (r) { return r.by; }));
       if (accs.some(function (a) { return follows[a]; })) s += 0.8;
-      if (S.isLiked(t.id)) s -= 0.4;
+      if (S.inNote(t.id)) s -= 0.4;
       s += (t.importance || 1) * 0.08;
       return { t: t, s: s };
     }).sort(function (a, b) { return b.s - a.s; }).slice(0, 30);
@@ -202,15 +202,24 @@
     return h;
   }
 
-  function viewLikes() {
-    var ids = Object.keys(S.likes).filter(function (id) { return DB.threads[id]; })
-      .sort(function (a, b) { return S.likes[b] - S.likes[a]; });
-    var h = '<div class="section-head"><h2>いいね欄</h2><p>いいねした出来事は、翌日・3日後・7日後に「おすすめ」へ復習クイズが流れます。</p></div>';
-    if (!ids.length) return h + '<div class="empty"><strong>まだいいねがありません</strong>覚えたい出来事にハートを付けてください。</div>';
+  function viewNote(side) {
     var days = C.REVIEW_DAYS;
+    var all = S.noteThreads().filter(function (id) { return DB.threads[id]; });
+    var pen = all.filter(function (id) { return S.penThread(id); });
+    var doyu = all.filter(function (id) { return S.doyuThread(id); });
+    var ids = (side === 'doyu' ? doyu : pen).sort(function (a, b) { return (S.noteAt[b] || 0) - (S.noteAt[a] || 0); });
+    var h = '<div class="section-head"><h2>ノート</h2><p>押した投稿は、翌日・3日後・7日後に「おすすめ」へ復習クイズが流れます。「どゆこと？」の投稿が先に出て、正解すると「勉強になるね」へ移ります。</p></div>';
+    h += '<div class="note-tabs" role="tablist">' +
+      '<a class="note-tab' + (side === 'pen' ? ' is-active' : '') + '" href="#/note/pen" role="tab" aria-selected="' + (side === 'pen') + '">勉強になるね（' + pen.length + '）</a>' +
+      '<a class="note-tab' + (side === 'doyu' ? ' is-active' : '') + '" href="#/note/doyu" role="tab" aria-selected="' + (side === 'doyu') + '">どゆこと？（' + doyu.length + '）</a></div>';
+    if (!ids.length) {
+      return h + '<div class="empty"><strong>' + (side === 'doyu' ? 'まだ「どゆこと？」はありません' : 'まだ「勉強になるね」はありません') + '</strong>' +
+        (side === 'doyu' ? '分かりにくい投稿の？ボタンを押すと、ここにたまります。' : '覚えたい投稿のペンのボタンを押すと、ここにたまります。') + '</div>';
+    }
     ids.forEach(function (id) {
       var done = S.review[id] || 0;
-      h += '<div class="year-sep">復習 ' + done + '/' + days.length + (done >= days.length ? '（完了）' : '') + '</div>';
+      h += '<div class="year-sep">復習 ' + done + '/' + days.length + (done >= days.length ? '（完了）' : '') +
+        (side === 'doyu' ? '<button class="sep-btn" data-undoyu="' + id + '">ノートから外す</button>' : '') + '</div>';
       h += R.mainPost(DB.threads[id]);
     });
     return h;
@@ -250,7 +259,8 @@
       '<li><span class="status-pill pending">確認中</span>…年号・人名・因果関係を複数の資料でまだ確かめ終えていない投稿</li>' +
       '<li><span class="status-pill disputed">諸説あり</span>…学説が分かれる点を含む投稿</li>' +
       '<li><span class="badge-image">イメージ</span>…内容をイメージした絵で、実物の資料ではありません。実物の画像には出典とライセンスを表示しています。</li></ul>' +
-      '<h3>記録</h3><p>いいね・フォロー・回答の記録は、この端末の中だけに保存されます。</p>' +
+      '<h3>ボタン</h3><ul><li><strong>勉強になるね</strong>（ペン）…覚えておきたい投稿に。数は、その出来事の重要さの目安です。</li><li><strong>どゆこと？</strong>（？）…よく分からない投稿に。先生の「要は」と史実メモが開きます。数は、その出来事のややこしさの目安です。</li></ul><p>押した投稿は「ノート」にたまり、翌日・3日後・7日後に復習クイズが流れます。「どゆこと？」の投稿はクイズに正解すると「勉強になるね」へ移ります。数字は、最初から付いている架空の数に、自分が押した1を足したものです。</p>' +
+      '<h3>記録</h3><p>勉強になるね・どゆこと？・フォロー・回答の記録は、この端末の中だけに保存されます。</p>' +
       '<p><button class="btn ghost" id="btn-reset">記録をすべて消す</button></p>' +
       '<p style="color:var(--faint);font-size:.8rem">収録：' + DB.threadCount() + 'スレッド／版 ' + R.esc(C.VERSION) + '</p></div>';
     return h;
@@ -279,7 +289,8 @@
       case 'tag': html = viewTag(parts.slice(1).join('/')); isSub = true; break;
       case 'p': html = viewPerson(parts[1]); isSub = true; break;
       case 'trend': tab = 'trend'; showEra = true; html = viewTrend(); renderEraBar(trendEra()); break;
-      case 'likes': tab = 'likes'; html = viewLikes(); break;
+      case 'likes': location.replace('#/note'); return;
+      case 'note': tab = 'note'; html = viewNote(parts[1] === 'doyu' ? 'doyu' : 'pen'); break;
       case 'people': tab = 'people'; html = viewPeople(); break;
       case 'about': html = viewAbout(); isSub = true; break;
       default: location.hash = '#/home/recommend'; return;
@@ -290,7 +301,26 @@
     document.getElementById('btn-about').hidden = isSub;
     setTab(tab);
     currentRoute = hash;
+    S.flushSeen();
     window.scrollTo(0, scrollMemo[hash] || 0);
+  }
+
+  // 同じ投稿のボタンが画面に複数あってもまとめて描き直す
+  function refreshBtns(key) {
+    var sel = '[data-pen="' + key + '"],[data-doyu="' + key + '"]';
+    var boxes = [];
+    document.querySelectorAll(sel).forEach(function (b) { var p = b.parentNode; if (boxes.indexOf(p) < 0) boxes.push(p); });
+    boxes.forEach(function (p) {
+      var old = p.querySelector('[data-pen="' + key + '"]');
+      var hadDoyu = !!p.querySelector('[data-doyu="' + key + '"]');
+      var exp = p.querySelector('[data-doyu="' + key + '"]');
+      var expanded = exp && exp.getAttribute('aria-expanded') === 'true';
+      var tmp = document.createElement('div');
+      tmp.innerHTML = R.reactBtns(key, { noDoyu: !hadDoyu });
+      var penNew = tmp.querySelector('[data-pen]'), doyuNew = tmp.querySelector('[data-doyu]');
+      if (old) { if (old.classList.contains('is-drawing')) penNew.classList.add('is-drawing'); p.replaceChild(penNew, old); }
+      if (exp && doyuNew) { if (expanded) doyuNew.setAttribute('aria-expanded', 'true'); p.replaceChild(doyuNew, exp); }
+    });
   }
 
   // ---------- 操作 ----------
@@ -315,7 +345,7 @@
       if (box && box.classList.contains('more-replies')) { box.hidden = false; mb.remove(); }
       return;
     }
-    var el = ev.target.closest('[data-era],[data-like],[data-memo],[data-poll],[data-quiz],[data-reveal],[data-follow],[data-tab],#btn-reset');
+    var el = ev.target.closest('[data-era],[data-pen],[data-doyu],[data-undoyu],[data-memo],[data-poll],[data-quiz],[data-reveal],[data-follow],[data-tab],#btn-reset');
     if (el) {
       if (el.dataset.era) { location.hash = (currentRoute.indexOf('#/trend') === 0 ? '#/trend/' : '#/home/') + el.dataset.era; if (currentRoute.indexOf('#/trend') === 0) { S.setEra(el.dataset.era); route(); } return; }
       if (el.dataset.tab) {
@@ -323,12 +353,30 @@
         location.hash = tb === 'home' ? '#/home/' + (S.ui.era || 'recommend') : '#/' + tb;
         return;
       }
-      if (el.dataset.like) {
-        var on = S.toggleLike(el.dataset.like);
-        el.classList.toggle('is-on', on); el.setAttribute('aria-pressed', on);
-        toast(on ? 'いいね欄に入れました。翌日から復習クイズが流れます' : 'いいねを外しました');
+      if (el.dataset.pen) {
+        var pk = el.dataset.pen;
+        var on = S.togglePen(pk);
+        refreshBtns(pk);
+        if (on) { el.classList.remove('is-drawing'); void el.offsetWidth; el.classList.add('is-drawing'); }
+        toast(on ? 'ノートの「勉強になるね」に入れました' : '「勉強になるね」を取り消しました');
+        if (currentRoute.indexOf('#/note') === 0) route();
         return;
       }
+      if (el.dataset.doyu) {
+        var dk = el.dataset.doyu;
+        var body = el.closest('.post-body');
+        var panel = body && body.querySelector(':scope > .doyu-panel');
+        if (panel) { panel.remove(); el.setAttribute('aria-expanded', 'false'); return; }
+        var first = S.addDoyu(dk);
+        refreshBtns(dk);
+        if (body) {
+          body.insertAdjacentHTML('beforeend', R.doyuPanel(dk.split(':')[0]));
+          var nb = body.querySelector('[data-doyu="' + dk + '"]'); if (nb) nb.setAttribute('aria-expanded', 'true');
+        }
+        if (first) toast('ノートの「どゆこと？」に入れました');
+        return;
+      }
+      if (el.dataset.undoyu) { S.removeDoyuThread(el.dataset.undoyu); toast('「どゆこと？」から外しました'); route(); return; }
       if (el.dataset.memo) { openSheet(R.memoSheet(DB.threads[el.dataset.memo])); return; }
       if (el.dataset.poll) {
         var key = el.dataset.poll, idx = Number(el.dataset.idx);
@@ -344,6 +392,7 @@
         var qkey = stage == null ? qt.id + ':quiz' : qt.id + ':rev' + stage;
         S.setQuiz(qkey, pick, pick === qt.quiz.answer);
         if (stage != null) S.completeReview(qt.id, stage);
+        if (pick === qt.quiz.answer && S.resolveDoyu(qt.id)) toast('正解！「どゆこと？」から「勉強になるね」へ移しました');
         else if (S.quiz[qt.id + ':quiz']) { /* 通常のクイズ */ }
         view.innerHTML = viewQuiz(qt.id, stage);
         return;
@@ -364,7 +413,7 @@
         return;
       }
       if (el.id === 'btn-reset') {
-        if (confirm('いいね・フォロー・回答の記録をすべて消します。よろしいですか？')) {
+        if (confirm('ノート・フォロー・回答の記録をすべて消します。よろしいですか？')) {
           Object.keys(localStorage).forEach(function (k) { if (k.indexOf(C.STORAGE_PREFIX) === 0) localStorage.removeItem(k); });
           location.hash = '#/home/recommend'; location.reload();
         }

@@ -720,7 +720,8 @@
    "yearLabel": "1467〜1477年",
    "title": "応仁の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 5,
    "sensitive": true,
    "tags": [
     "応仁の乱",
@@ -757,7 +758,8 @@
     {
      "by": "p_ashikaga_yoshimasa",
      "tone": "当事者",
-     "text": "弟の義視を跡継ぎにしたら、その翌年に息子の義尚が生まれた。そこへ畠山や斯波の家の争いまで絡んできて……もう、私にはまとめられない"
+     "text": "弟の義視を跡継ぎにしたら、その翌年に息子の義尚が生まれた。そこへ畠山や斯波の家の争いまで絡んできて……もう、私にはまとめられない",
+     "meigen": true
     },
     {
      "by": "c_kyo_machishu",
@@ -835,6 +837,7 @@
    "title": "蓮如の吉崎布教",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "蓮如",
@@ -945,6 +948,7 @@
    "title": "山城の国一揆",
    "field": "社会",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "山城の国一揆",
@@ -1060,6 +1064,7 @@
    "title": "加賀の一向一揆",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "加賀の一向一揆",
@@ -1100,7 +1105,8 @@
     {
      "by": "p_rennyo",
      "tone": "当事者",
-     "text": "いや私、守護に逆らうなって何度も書いたよね？？"
+     "text": "いや私、守護に逆らうなって何度も書いたよね？？",
+     "meigen": true
     },
     {
      "by": "p_togashi_yasutaka",
@@ -1206,6 +1212,7 @@
    "title": "銀閣と東山文化",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "東山文化",
@@ -1319,6 +1326,7 @@
    "title": "北条早雲の伊豆進出と戦国大名の登場",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "北条早雲",
@@ -1426,7 +1434,8 @@
    "yearLabel": "1533年",
    "title": "石見銀山と灰吹法",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "石見銀山",
@@ -1550,7 +1559,8 @@
    "yearLabel": "1536年",
    "title": "天文法華の乱",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "天文法華の乱",
@@ -1662,6 +1672,7 @@
    "title": "分国法の制定",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "分国法",
@@ -1794,7 +1805,8 @@
    "yearLabel": "1543年",
    "title": "鉄砲伝来",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "鉄砲伝来",
@@ -1916,7 +1928,8 @@
    "yearLabel": "1549年",
    "title": "キリスト教の伝来",
    "field": "宗教",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "キリスト教",
@@ -2024,6 +2037,7 @@
    "title": "後期倭寇の活動",
    "field": "外交",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "倭寇",
@@ -2140,6 +2154,7 @@
    "title": "南蛮貿易",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "南蛮貿易",
@@ -2252,6 +2267,7 @@
    "title": "堺・博多の自治",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "堺",
@@ -2366,7 +2382,8 @@
    "yearLabel": "1570〜1580年",
    "title": "石山合戦",
    "field": "宗教",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "石山合戦",
@@ -2485,6 +2502,7 @@
    "title": "室町幕府の滅亡",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "室町幕府",
@@ -2601,6 +2619,7 @@
    "title": "長篠の戦い",
    "field": "政治",
    "importance": 3,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "長篠の戦い",
@@ -2645,7 +2664,8 @@
     {
      "by": "p_tokugawa_ieyasu",
      "tone": "当事者",
-     "text": "……待つのは得意だ"
+     "text": "……待つのは得意だ",
+     "meigen": true
     },
     {
      "by": "mirai",
@@ -2708,7 +2728,8 @@
    "yearLabel": "1576年",
    "title": "安土城と桃山文化",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "安土城",
@@ -2818,6 +2839,7 @@
    "title": "安土の楽市令",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "楽市令",
@@ -2926,6 +2948,7 @@
    "title": "天正遣欧使節",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "天正遣欧使節",
@@ -3034,7 +3057,8 @@
    "yearLabel": "1582年",
    "title": "本能寺の変",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "本能寺の変",
@@ -3079,7 +3103,8 @@
     {
      "by": "p_oda_nobunaga",
      "tone": "当事者",
-     "text": "是非に及ばず。"
+     "text": "是非に及ばず。",
+     "meigen": true
     },
     {
      "by": "p_toyotomi_hideyoshi",
@@ -3160,7 +3185,8 @@
    "yearLabel": "1582年〜",
    "title": "太閤検地",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "太閤検地",
@@ -3275,6 +3301,7 @@
    "title": "バテレン追放令",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "バテレン追放令",
@@ -3388,6 +3415,7 @@
    "title": "北野大茶湯と千利休",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "千利休",
@@ -3495,6 +3523,7 @@
    "title": "刀狩令",
    "field": "社会",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "刀狩令",
@@ -3606,6 +3635,7 @@
    "title": "人掃令（身分統制令）",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "人掃令",
@@ -3718,6 +3748,7 @@
    "title": "文禄・慶長の役",
    "field": "外交",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "文禄の役",
@@ -3846,7 +3877,8 @@
    "yearLabel": "1600年",
    "title": "関ヶ原の戦い",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "関ヶ原の戦い",

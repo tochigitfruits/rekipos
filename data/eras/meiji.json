@@ -1127,7 +1127,8 @@
    "yearLabel": "1868年3月",
    "title": "五箇条の誓文",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "五箇条の誓文",
@@ -1234,7 +1235,8 @@
    "yearLabel": "1868年3月",
    "title": "神仏分離令と廃仏毀釈",
    "field": "宗教",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "神仏分離令",
@@ -1350,6 +1352,7 @@
    "title": "版籍奉還",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "版籍奉還",
@@ -1453,7 +1456,8 @@
    "yearLabel": "1869年7月",
    "title": "開拓使の設置",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "開拓使",
@@ -1590,7 +1594,8 @@
    "yearLabel": "1871年7月",
    "title": "廃藩置県",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "廃藩置県",
@@ -1692,6 +1697,7 @@
    "title": "「解放令」",
    "field": "社会",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "解放令",
@@ -1802,6 +1808,7 @@
    "title": "岩倉使節団の出発",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "岩倉使節団",
@@ -1925,6 +1932,7 @@
    "title": "学制",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "学制",
@@ -2037,6 +2045,7 @@
    "title": "富岡製糸場の操業開始",
    "field": "経済",
    "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "富岡製糸場",
@@ -2147,6 +2156,7 @@
    "title": "徴兵令",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "徴兵令",
@@ -2245,7 +2255,8 @@
    "yearLabel": "1873年2月",
    "title": "キリスト教禁止の高札撤廃",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "高札撤廃",
@@ -2356,7 +2367,8 @@
    "yearLabel": "1873年7月",
    "title": "地租改正条例",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "地租改正",
@@ -2476,6 +2488,7 @@
    "title": "明治六年の政変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "明治六年の政変",
@@ -2588,6 +2601,7 @@
    "title": "民撰議院設立の建白書",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "民撰議院設立の建白書",
@@ -2703,6 +2717,7 @@
    "title": "日朝修好条規",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "日朝修好条規",
@@ -2810,6 +2825,7 @@
    "title": "西南戦争",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "西南戦争",
@@ -2918,6 +2934,7 @@
    "title": "琉球処分",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "琉球処分",
@@ -3023,6 +3040,7 @@
    "title": "明治十四年の政変と国会開設の勅諭",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "明治十四年の政変",
@@ -3156,6 +3174,7 @@
    "title": "松方財政",
    "field": "経済",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "松方財政",
@@ -3268,7 +3287,8 @@
    "yearLabel": "1887年",
    "title": "二葉亭四迷『浮雲』と言文一致体",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "浮雲",
@@ -3378,7 +3398,8 @@
    "yearLabel": "1889年2月",
    "title": "大日本帝国憲法の発布",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大日本帝国憲法",
@@ -3495,6 +3516,7 @@
    "title": "教育勅語",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "教育勅語",
@@ -3604,6 +3626,7 @@
    "title": "足尾鉱毒事件",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "足尾鉱毒事件",
@@ -3723,6 +3746,7 @@
    "title": "日英通商航海条約",
    "field": "外交",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "日英通商航海条約",
@@ -3843,7 +3867,8 @@
    "yearLabel": "1894年",
    "title": "日清戦争",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "日清戦争",
@@ -3954,7 +3979,8 @@
    "yearLabel": "1895年4月",
    "title": "下関条約と三国干渉",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "下関条約",
@@ -4084,7 +4110,8 @@
    "yearLabel": "1897年7月",
    "title": "労働組合期成会の結成",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "労働組合期成会",
@@ -4195,7 +4222,8 @@
    "yearLabel": "1901年",
    "title": "八幡製鉄所の操業開始",
    "field": "経済",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "八幡製鉄所",
@@ -4301,6 +4329,7 @@
    "title": "日英同盟",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "日英同盟",
@@ -4423,7 +4452,8 @@
    "yearLabel": "1904年2月",
    "title": "日露戦争",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "日露戦争",
@@ -4548,6 +4578,7 @@
    "title": "ポーツマス条約と日比谷焼打ち事件",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "ポーツマス条約",
@@ -4667,6 +4698,7 @@
    "title": "大逆事件",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "大逆事件",
@@ -4777,6 +4809,7 @@
    "title": "韓国併合",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "韓国併合",
@@ -4892,6 +4925,7 @@
    "title": "関税自主権の回復",
    "field": "外交",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "関税自主権",
@@ -5000,7 +5034,8 @@
    "yearLabel": "1911年9月",
    "title": "青鞜社の結成",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "青鞜社",

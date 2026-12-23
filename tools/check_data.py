@@ -112,6 +112,13 @@ def main():
             fields[t.get('field')] += 1
             if t.get('status') not in ('確認中', '確認済'):
                 E('status が不正')
+            if t.get('importance') not in (1, 2, 3, 4):
+                E('importance は1〜4（1小ネタ・2ふつう・3重要・4最重要）')
+            if t.get('difficulty') not in (1, 2, 3, 4, 5):
+                E('difficulty は1〜5（ややこしいほど大きい）')
+            for r in t.get('replies', []):
+                if 'meigen' in r and r['meigen'] is not True:
+                    E('meigen は true だけを書く')
             st['threads'] += 1
             if t.get('status') != '確認済':
                 st['pending'] += 1

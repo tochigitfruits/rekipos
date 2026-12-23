@@ -763,6 +763,7 @@
    "title": "安和の変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "安和の変",
@@ -883,7 +884,8 @@
    "yearLabel": "985年",
    "title": "源信の往生要集と浄土教の広まり",
    "field": "宗教",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "往生要集",
@@ -987,7 +989,8 @@
    "yearLabel": "988年",
    "title": "尾張国郡司百姓等解",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "尾張国郡司百姓等解",
@@ -1099,6 +1102,7 @@
    "title": "枕草子",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "枕草子",
@@ -1210,6 +1214,7 @@
    "title": "源氏物語",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "源氏物語",
@@ -1319,7 +1324,8 @@
    "yearLabel": "1016〜1018年",
    "title": "藤原道長の全盛",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "藤原道長",
@@ -1435,7 +1441,8 @@
    "yearLabel": "1019年",
    "title": "刀伊の入寇",
    "field": "外交",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "刀伊の入寇",
@@ -1555,6 +1562,7 @@
    "title": "平忠常の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "平忠常の乱",
@@ -1670,6 +1678,7 @@
    "title": "前九年合戦",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "前九年合戦",
@@ -1786,6 +1795,7 @@
    "title": "平等院鳳凰堂",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "平等院鳳凰堂",
@@ -1898,6 +1908,7 @@
    "title": "延久の荘園整理令",
    "field": "経済",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "延久の荘園整理令",
@@ -2020,7 +2031,8 @@
    "yearLabel": "1083〜1087年",
    "title": "後三年合戦",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "後三年合戦",
@@ -2148,7 +2160,8 @@
    "yearLabel": "1086年",
    "title": "白河上皇の院政の開始",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "院政",
@@ -2258,6 +2271,7 @@
    "title": "南都・北嶺の強訴",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "強訴",
@@ -2363,6 +2377,7 @@
    "title": "寄進地系荘園の広がり（鹿子木荘）",
    "field": "経済",
    "importance": 3,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "寄進地系荘園",
@@ -2471,7 +2486,8 @@
    "yearLabel": "1124年",
    "title": "中尊寺金色堂",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "中尊寺金色堂",
@@ -2575,7 +2591,8 @@
    "yearLabel": "1156年",
    "title": "保元の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "保元の乱",
@@ -2682,7 +2699,8 @@
    "yearLabel": "1159年",
    "title": "平治の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "平治の乱",
@@ -2799,6 +2817,7 @@
    "title": "平清盛の太政大臣就任",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "平清盛",
@@ -2915,6 +2934,7 @@
    "title": "日宋貿易と大輪田泊",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "日宋貿易",
@@ -3033,7 +3053,8 @@
    "yearLabel": "12世紀",
    "title": "院政期の絵巻物",
    "field": "文化",
-   "importance": 3,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "絵巻物",
@@ -3137,6 +3158,7 @@
    "title": "以仁王の挙兵と源平の争乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "以仁王",
@@ -3262,6 +3284,7 @@
    "title": "南都焼打ち",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "南都焼打ち",
@@ -3383,7 +3406,8 @@
    "yearLabel": "1181〜1182年",
    "title": "養和の飢饉",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "養和の飢饉",
@@ -3489,6 +3513,7 @@
    "title": "寿永二年十月宣旨",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "寿永二年十月宣旨",
@@ -3600,7 +3625,8 @@
    "yearLabel": "1185年",
    "title": "壇の浦の戦い",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "壇の浦の戦い",

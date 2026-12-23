@@ -10,7 +10,10 @@
   var ICON = {
     reply: '<svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg>',
     quote: '<svg viewBox="0 0 24 24"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v6M7 17v-6"/></svg>',
-    heart: '<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'
+    // ペン：押すとペン先の下に短い線を引く
+    pen: '<svg viewBox="0 0 24 24" class="ico-pen"><path class="pen-body" d="M15.5 3.5l3 3L8 17l-4 1 1-4z"/><path class="pen-body" d="M13.5 5.5l3 3"/><path class="pen-line" d="M3 21.5h9"/></svg>',
+    // クエスチョンマーク
+    doyu: '<svg viewBox="0 0 24 24" class="ico-doyu"><path d="M8.6 8.8a3.5 3.5 0 1 1 5.2 3.1c-1.1.6-1.8 1.4-1.8 2.6v.7"/><circle cx="12" cy="19" r=".9" class="dot"/></svg>'
   };
 
   function esc(s) {
@@ -54,28 +57,46 @@
     if (t.disputed) s += '<span class="status-pill disputed">諸説あり</span>';
     return s;
   }
-  // 架空のハートの数（重要度が高いほど多い。日によって変わらない）
-  function hearts(t) {
-    var h = 2166136261, id = t.id;
-    for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); }
-    var r = (h >>> 0) / 4294967295;
-    var imp = t.importance || 1;
-    var n = imp >= 3 ? 3000 + Math.floor(r * 6800) : imp === 2 ? 600 + Math.floor(r * 2300) : 40 + Math.floor(r * 540);
-    return n + (window.Store.isLiked(t.id) ? 1 : 0);
+  // 「勉強になるね」「どゆこと？」のボタン。key は投稿のキー（本投稿＝スレッドID、返信＝ID:r番号、引用＝ID:q番号）
+  function reactBtns(key, opts) {
+    opts = opts || {};
+    var C = window.Counts, S = window.Store;
+    var p = S.isPen(key), d = S.isDoyu(key);
+    var h = '<button class="act pen' + (p ? ' is-on' : '') + '" data-pen="' + esc(key) + '" data-stop aria-pressed="' + p + '" aria-label="勉強になるね" title="勉強になるね">' +
+      ICON.pen + '<span class="act-n">' + C.fmt(C.count('pen', key)) + '</span></button>';
+    if (!opts.noDoyu) {
+      h += '<button class="act doyu' + (d ? ' is-on' : '') + '" data-doyu="' + esc(key) + '" data-stop aria-pressed="' + d + '" aria-expanded="false" aria-label="どゆこと？" title="どゆこと？">' +
+        ICON.doyu + '<span class="act-n">' + C.fmt(C.count('doyu', key)) + '</span></button>';
+    }
+    return h;
   }
-  function fmt(n) { return n >= 10000 ? (n / 10000).toFixed(1) + '万' : n.toLocaleString('ja-JP'); }
   function actions(t, opts) {
     opts = opts || {};
-    var liked = window.Store.isLiked(t.id);
     var nRep = (t.replies || []).length + (t.quiz ? 1 : 0);
     var nQ = (window.DB.quotedBy[t.id] || []).length;
     return '<div class="post-actions">' +
       '<a class="act" href="#/t/' + t.id + '" data-stop aria-label="返信">' + ICON.reply + nRep + '</a>' +
       '<span class="act" aria-label="引用">' + ICON.quote + nQ + '</span>' +
-      '<button class="act heart' + (liked ? ' is-on' : '') + '" data-like="' + t.id + '" data-stop aria-pressed="' + liked + '" aria-label="いいね">' + ICON.heart + '<span class="heart-n">' + fmt(hearts(t)) + '</span></button>' +
+      reactBtns(t.id) +
       statusPills(t) +
       '<button class="act memo" data-memo="' + t.id + '" data-stop>史実メモ</button>' +
       '</div>';
+  }
+  // 「どゆこと？」で投稿の下に開く欄：先生の「要は」と史実メモ
+  function doyuPanel(tid) {
+    var t = window.DB.threads[tid];
+    if (!t) return '';
+    var yowa = (t.replies || []).filter(function (r) { return r.tone === '要は'; })[0];
+    var m = t.memo || {};
+    var h = '<div class="doyu-panel" data-stop>';
+    if (yowa) {
+      var a = window.DB.acc(yowa.by);
+      h += '<div class="doyu-yowa"><span class="doyu-who">' + esc(a.name) + '</span>' + richText(yowa.text) + '</div>';
+    }
+    if (m.facts) h += '<div class="doyu-h">史実メモ</div><p>' + esc(m.facts) + '</p>';
+    if (t.disputed) h += '<div class="doyu-h">諸説あり</div><p>' + esc(t.disputed) + '</p>';
+    h += '<button class="more-btn" data-memo="' + t.id + '" data-stop>出典と創作の部分を見る</button></div>';
+    return h;
   }
   function pollHtml(key, poll) {
     var picked = window.Store.polls[key];
@@ -152,6 +173,7 @@
       head(acc, '') + '<div class="post-replyto">返信先：@' + esc(parent.handle) + '</div>' +
       '<div class="post-text">' + richText(r.text) + '</div>' +
       (r.poll ? pollHtml(t.id + ':r' + i, r.poll) : '') +
+      '<div class="post-actions is-small">' + reactBtns(t.id + ':r' + i, { noDoyu: yowa }) + '</div>' +
       '</div></article>' + (r.cont ? contPost(acc, r.cont, '') : '');
   }
 
@@ -184,6 +206,7 @@
     return '<article class="post is-tappable" data-open="#/t/' + t.id + '">' + avatar(acc) + '<div class="post-body">' +
       head(acc, t.yearLabel) +
       quoteBox(q.ref) + '<div class="post-text">' + richText(q.text) + '</div>' +
+      '<div class="post-actions is-small">' + reactBtns(t.id + ':q' + Math.max(0, (t.quotes || []).indexOf(q))) + '</div>' +
       '</div></article>';
   }
 
@@ -208,7 +231,7 @@
     var res = window.Store.quiz[key];
     var answered = !!res;
     var h = '<article class="post is-focus">' + avatar(acc) + '<div class="post-body">' + head(acc, '') +
-      (stage != null ? '<div class="quote-label">いいねした出来事の復習（' + (stage + 1) + '回目）</div>' : '') +
+      (stage != null ? '<div class="quote-label">ノートの出来事の復習（' + (stage + 1) + '回目）</div>' : '') +
       '<div class="post-text">' + esc(t.quiz.q) + '</div><div class="poll">';
     t.quiz.choices.forEach(function (c, i) {
       var cls = 'poll-opt' + (answered && i === t.quiz.answer ? ' is-answer' : '') + (answered && i === res.pick ? ' is-picked' : '');
@@ -258,6 +281,6 @@
     esc: esc, richText: richText, mark: mark, MARK: MARK, avatar: avatar, head: head,
     mainPost: mainPost, replyPost: replyPost, quotePost: quotePost, quoteBox: quoteBox,
     quizCard: quizCard, quizDetail: quizDetail, memoSheet: memoSheet, pollHtml: pollHtml,
-    replyList: replyList, digest: digest, hearts: hearts
+    replyList: replyList, digest: digest, reactBtns: reactBtns, doyuPanel: doyuPanel
   };
 })();

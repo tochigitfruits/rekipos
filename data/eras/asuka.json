@@ -359,6 +359,7 @@
    "title": "崇峻天皇の暗殺と推古天皇の即位",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "推古天皇",
@@ -468,7 +469,8 @@
    "yearLabel": "596年（塔の完成）",
    "title": "飛鳥寺の建立",
    "field": "宗教",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "飛鳥寺",
@@ -585,6 +587,7 @@
    "title": "遣隋使の派遣（隋書倭国伝）",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "遣隋使",
@@ -690,7 +693,8 @@
    "yearLabel": "603年",
    "title": "冠位十二階",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "冠位十二階",
@@ -793,7 +797,8 @@
    "yearLabel": "604年",
    "title": "憲法十七条",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "憲法十七条",
@@ -898,7 +903,8 @@
    "yearLabel": "607年",
    "title": "小野妹子の遣隋使と国書",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "遣隋使",
@@ -1019,6 +1025,7 @@
    "title": "法隆寺の創建",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "法隆寺",
@@ -1133,6 +1140,7 @@
    "title": "裴世清の来日と留学生・学問僧の派遣",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "裴世清",
@@ -1253,6 +1261,7 @@
    "title": "天皇記・国記の編纂",
    "field": "文化",
    "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "天皇記",
@@ -1351,7 +1360,8 @@
    "yearLabel": "623年（光背銘）",
    "title": "法隆寺金堂釈迦三尊像",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "釈迦三尊像",
@@ -1465,6 +1475,7 @@
    "title": "第1回遣唐使",
    "field": "外交",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "遣唐使",
@@ -1568,7 +1579,8 @@
    "yearLabel": "645年",
    "title": "乙巳の変",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "乙巳の変",
@@ -1694,7 +1706,8 @@
    "yearLabel": "646年",
    "title": "改新の詔",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "改新の詔",
@@ -1812,7 +1825,8 @@
    "yearLabel": "647〜648年",
    "title": "渟足柵・磐舟柵と蝦夷",
    "field": "政治",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "渟足柵",
@@ -1912,7 +1926,8 @@
    "yearLabel": "663年",
    "title": "白村江の戦い",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "白村江の戦い",
@@ -2019,6 +2034,7 @@
    "title": "水城と朝鮮式山城",
    "field": "外交",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "水城",
@@ -2129,6 +2145,7 @@
    "title": "庚午年籍",
    "field": "社会",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "庚午年籍",
@@ -2235,7 +2252,8 @@
    "yearLabel": "672年",
    "title": "壬申の乱",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "壬申の乱",
@@ -2355,6 +2373,7 @@
    "title": "薬師寺の発願と国家仏教",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "薬師寺",
@@ -2460,6 +2479,7 @@
    "title": "富本銭",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "富本銭",
@@ -2565,7 +2585,8 @@
    "yearLabel": "684年",
    "title": "八色の姓",
    "field": "政治",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "八色の姓",
@@ -2664,7 +2685,8 @@
    "yearLabel": "689年",
    "title": "飛鳥浄御原令",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "飛鳥浄御原令",
@@ -2773,6 +2795,7 @@
    "title": "藤原京への遷都",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "藤原京",
@@ -2888,7 +2911,8 @@
    "yearLabel": "7世紀後半〜8世紀初め",
    "title": "白鳳文化（興福寺仏頭・高松塚古墳壁画など）",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "白鳳文化",
@@ -2993,7 +3017,8 @@
    "yearLabel": "701年",
    "title": "大宝律令",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大宝律令",
@@ -3110,6 +3135,7 @@
    "title": "和同開珎の鋳造",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "和同開珎",

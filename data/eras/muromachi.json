@@ -689,7 +689,8 @@
    "yearLabel": "1334年",
    "title": "建武の新政",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "建武の新政",
@@ -802,6 +803,7 @@
    "title": "建武式目の制定",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "建武式目",
@@ -908,7 +910,8 @@
    "yearLabel": "1336年",
    "title": "南北朝の分立",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "南北朝",
@@ -1028,7 +1031,8 @@
    "yearLabel": "1339年",
    "title": "『神皇正統記』の成立",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "神皇正統記",
@@ -1136,6 +1140,7 @@
    "title": "天龍寺船の派遣",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "天龍寺船",
@@ -1242,6 +1247,7 @@
    "title": "観応の擾乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "観応の擾乱",
@@ -1358,6 +1364,7 @@
    "title": "半済令",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "半済令",
@@ -1460,7 +1467,8 @@
    "yearLabel": "1356〜1357年ごろ",
    "title": "『菟玖波集』と連歌の流行",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "菟玖波集",
@@ -1568,6 +1576,7 @@
    "title": "前期倭寇の活動",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "倭寇",
@@ -1676,6 +1685,7 @@
    "title": "五山・十刹の制",
    "field": "宗教",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "五山・十刹の制",
@@ -1778,6 +1788,7 @@
    "title": "明徳の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "明徳の乱",
@@ -1890,6 +1901,7 @@
    "title": "南北朝の合体",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "南北朝の合体",
@@ -2006,6 +2018,7 @@
    "title": "土倉役・酒屋役の課税",
    "field": "経済",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "土倉役・酒屋役",
@@ -2104,6 +2117,7 @@
    "title": "金閣（北山殿）の造営",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "金閣",
@@ -2212,6 +2226,7 @@
    "title": "応永の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "応永の乱",
@@ -2315,6 +2330,7 @@
    "title": "観阿弥・世阿弥と能の大成",
    "field": "文化",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "能",
@@ -2427,7 +2443,8 @@
    "yearLabel": "1404年",
    "title": "日明貿易（勘合貿易）の開始",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "日明貿易",
@@ -2554,6 +2571,7 @@
    "title": "惣村の形成",
    "field": "社会",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "惣村",
@@ -2660,6 +2678,7 @@
    "title": "応永の外寇",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "応永の外寇",
@@ -2769,6 +2788,7 @@
    "title": "農業の発達（三毛作・肥料）",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "三毛作",
@@ -2884,6 +2904,7 @@
    "title": "商業と交通の発達（定期市・座・馬借）",
    "field": "経済",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "座",
@@ -2990,6 +3011,7 @@
    "title": "正長の土一揆",
    "field": "社会",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "正長の土一揆",
@@ -3094,6 +3116,7 @@
    "title": "琉球王国の成立",
    "field": "外交",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "琉球王国",
@@ -3205,6 +3228,7 @@
    "title": "永享の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "永享の乱",
@@ -3315,7 +3339,8 @@
    "yearLabel": "1439〜1440年ごろ",
    "title": "日親と法華宗の広がり",
    "field": "宗教",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日親",
@@ -3423,6 +3448,7 @@
    "title": "嘉吉の変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "嘉吉の変",
@@ -3544,7 +3570,8 @@
    "yearLabel": "1441年",
    "title": "嘉吉の徳政一揆",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "嘉吉の徳政一揆",
@@ -3650,7 +3677,8 @@
    "yearLabel": "1443年",
    "title": "嘉吉条約（癸亥約条）",
    "field": "外交",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "嘉吉条約",
@@ -3771,6 +3799,7 @@
    "title": "享徳の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "享徳の乱",
@@ -3887,6 +3916,7 @@
    "title": "コシャマインの戦い",
    "field": "社会",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "コシャマインの戦い",

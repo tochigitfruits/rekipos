@@ -377,7 +377,8 @@
    "yearLabel": "3世紀中ごろ〜後半",
    "title": "出現期の前方後円墳（箸墓古墳）",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "前方後円墳",
@@ -485,7 +486,8 @@
    "yearLabel": "古墳時代前期",
    "title": "前期古墳と三角縁神獣鏡",
    "field": "宗教",
-   "importance": 2,
+   "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "三角縁神獣鏡",
@@ -589,6 +591,7 @@
    "title": "七支刀",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "七支刀",
@@ -685,6 +688,7 @@
    "title": "好太王碑と倭の出兵",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "好太王碑",
@@ -798,6 +802,7 @@
    "title": "渡来人と技術の伝来",
    "field": "経済",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "渡来人",
@@ -910,6 +915,7 @@
    "title": "須恵器の生産",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "須恵器",
@@ -1018,7 +1024,8 @@
    "yearLabel": "421年〜478年",
    "title": "倭の五王の遣使（宋書倭国伝）",
    "field": "外交",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "倭の五王",
@@ -1123,6 +1130,7 @@
    "title": "巨大古墳の時代（大仙陵古墳・誉田御廟山古墳）",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "大仙陵古墳",
@@ -1236,6 +1244,7 @@
    "title": "漢字の使用と史部",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "漢字",
@@ -1342,6 +1351,7 @@
    "title": "豪族の居館と民衆の集落（三ツ寺I遺跡・黒井峯遺跡）",
    "field": "社会",
    "importance": 1,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "豪族の居館",
@@ -1447,6 +1457,7 @@
    "title": "稲荷山古墳出土鉄剣銘",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "稲荷山古墳出土鉄剣",
@@ -1555,6 +1566,7 @@
    "title": "江田船山古墳出土鉄刀銘",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "江田船山古墳出土鉄刀",
@@ -1666,6 +1678,7 @@
    "title": "倭王武の上表文",
    "field": "外交",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "倭王武",
@@ -1787,7 +1800,8 @@
    "yearLabel": "古墳時代中期〜後期",
    "title": "埴輪（円筒埴輪と形象埴輪）",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "埴輪",
@@ -1889,7 +1903,8 @@
    "yearLabel": "古墳時代",
    "title": "カミの祭りと呪術（禊・祓・太占・盟神探湯）",
    "field": "宗教",
-   "importance": 3,
+   "importance": 1,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "祈年の祭り",
@@ -2002,7 +2017,8 @@
    "yearLabel": "5〜6世紀",
    "title": "氏姓制度",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "氏姓制度",
@@ -2105,6 +2121,7 @@
    "title": "部民制と屯倉・田荘",
    "field": "経済",
    "importance": 3,
+   "difficulty": 5,
    "sensitive": true,
    "tags": [
     "屯倉",
@@ -2211,6 +2228,7 @@
    "title": "加耶4県の割譲（大伴金村）",
    "field": "外交",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大伴金村",
@@ -2329,6 +2347,7 @@
    "title": "五経博士の渡来",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "五経博士",
@@ -2435,6 +2454,7 @@
    "title": "磐井の乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "磐井の乱",
@@ -2547,7 +2567,8 @@
    "yearLabel": "6世紀",
    "title": "国造制と地方支配",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "国造",
@@ -2658,7 +2679,8 @@
    "yearLabel": "538年（552年説もある）",
    "title": "仏教公伝",
    "field": "宗教",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "仏教公伝",
@@ -2781,7 +2803,8 @@
    "yearLabel": "6世紀",
    "title": "後期古墳（横穴式石室と群集墳）",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "横穴式石室",
@@ -2887,7 +2910,8 @@
    "yearLabel": "5〜7世紀",
    "title": "装飾古墳",
    "field": "文化",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "装飾古墳",
@@ -2996,6 +3020,7 @@
    "title": "物部守屋の滅亡",
    "field": "政治",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "物部守屋",

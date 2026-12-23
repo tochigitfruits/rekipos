@@ -145,8 +145,35 @@ main { padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 24px); outline: no
 .post-actions { display: flex; align-items: center; gap: 18px; color: var(--faint); font-size: .8rem; margin-top: 2px; }
 .act { display: inline-flex; align-items: center; gap: 4px; padding: 4px 0; min-height: 32px; }
 .act svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.act.heart.is-on { color: var(--shu); }
-.act.heart.is-on svg { fill: var(--shu); stroke: var(--shu); }
+/* 勉強になるね（ペン）とどゆこと？（？） */
+.act.pen, .act.doyu { gap: 3px; }
+.act.pen.is-on { color: var(--shu); }
+.act.pen.is-on .pen-body { fill: rgba(181, 69, 43, .18); }
+.act.doyu.is-on { color: var(--ai, #2d4a6b); }
+.act.doyu.is-on svg { stroke-width: 2.4; }
+.ico-doyu .dot { fill: currentColor; stroke: none; }
+.ico-pen .pen-line { stroke-dasharray: 10; stroke-dashoffset: 10; opacity: 0; }
+.act.pen.is-on .pen-line { stroke-dashoffset: 0; opacity: 1; }
+.act.pen.is-drawing .pen-body { animation: pen-move .55s ease-out; transform-origin: 6px 17px; }
+.act.pen.is-drawing .pen-line { animation: pen-draw .55s ease-out; }
+@keyframes pen-move { 0% { transform: translate(-6px, -1px) rotate(-8deg); } 60% { transform: translate(3px, 0) rotate(0); } 100% { transform: none; } }
+@keyframes pen-draw { 0% { stroke-dashoffset: 10; opacity: 1; } 70% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .act.pen.is-drawing .pen-body, .act.pen.is-drawing .pen-line { animation: none; } }
+.post-actions.is-small { margin-top: 2px; gap: 18px; justify-content: flex-start; }
+.post-actions.is-small .act { min-height: 28px; font-size: .74rem; color: var(--faint); }
+.post-actions.is-small .act.is-on.pen { color: var(--shu); }
+.post-actions.is-small .act svg { width: 16px; height: 16px; }
+.act-n { font-size: .78rem; margin-left: 1px; font-variant-numeric: tabular-nums; }
+.doyu-panel { margin: 8px 0 4px; padding: 10px 12px; border-radius: 12px; background: rgba(45, 74, 107, .07); border: 1px solid rgba(45, 74, 107, .18); font-size: .88rem; line-height: 1.65; cursor: default; }
+.doyu-panel p { margin: 2px 0 6px; }
+.doyu-yowa { margin-bottom: 6px; white-space: pre-wrap; }
+.doyu-who { display: block; font-size: .74rem; font-weight: 700; color: var(--ai, #2d4a6b); margin-bottom: 2px; }
+.doyu-h { font-size: .74rem; font-weight: 700; color: var(--sub); margin-top: 4px; }
+.doyu-panel .more-btn { margin-top: 4px; }
+.note-tabs { display: flex; gap: 8px; padding: 0 16px 10px; }
+.note-tab { flex: 1; text-align: center; padding: 8px 0; border-radius: 999px; border: 1px solid var(--line); color: var(--sub); text-decoration: none; font-size: .86rem; }
+.note-tab.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.sep-btn { float: right; border: 0; background: none; color: var(--sub); font-size: .74rem; text-decoration: underline; padding: 0; }
 .act.memo { margin-left: auto; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; min-height: 26px; font-size: .74rem; color: var(--sub); }
 .status-pill { font-size: .7rem; border-radius: 4px; padding: 0 5px; border: 1px solid; }
 .status-pill.pending { color: var(--warn); border-color: var(--warn); }
@@ -230,7 +257,6 @@ main { padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 24px); outline: no
 .pin-label { font-size: .7rem; color: var(--matsu); font-weight: 700; letter-spacing: .04em; margin-bottom: 1px; }
 .more-btn { display: block; width: 100%; text-align: left; padding: 6px 16px 10px 72px; color: var(--accent); font-size: .85rem; background: var(--card); }
 .thread-view .more-btn { padding-left: 68px; }
-.heart-n { font-size: .78rem; margin-left: 2px; }
 .bot-label { font-size: .64rem; border: 1px solid var(--faint); color: var(--sub); border-radius: 3px; padding: 0 3px; line-height: 1.3; }
 .hosoku { margin: 4px 0 6px; border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--paper); }
 .hosoku-label { font-size: .7rem; color: var(--sub); font-weight: 700; margin-bottom: 2px; }

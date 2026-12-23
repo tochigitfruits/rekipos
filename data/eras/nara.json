@@ -617,7 +617,8 @@
    "yearLabel": "710年",
    "title": "平城京遷都",
    "field": "政治",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "平城京",
@@ -732,6 +733,7 @@
    "title": "蓄銭叙位令",
    "field": "経済",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "蓄銭叙位令",
@@ -847,6 +849,7 @@
    "title": "古事記の完成",
    "field": "文化",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "古事記",
@@ -963,6 +966,7 @@
    "title": "風土記の編纂命令",
    "field": "文化",
    "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "風土記",
@@ -1064,7 +1068,8 @@
    "yearLabel": "717年",
    "title": "遣唐使の派遣（吉備真備・玄昉・阿倍仲麻呂の入唐）",
    "field": "外交",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "遣唐使",
@@ -1190,6 +1195,7 @@
    "title": "養老律令の制定",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "養老律令",
@@ -1303,6 +1309,7 @@
    "title": "日本書紀の完成",
    "field": "文化",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "日本書紀",
@@ -1409,7 +1416,8 @@
    "yearLabel": "723年",
    "title": "三世一身法",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "三世一身法",
@@ -1524,7 +1532,8 @@
    "yearLabel": "727年",
    "title": "渤海使の初来航",
    "field": "外交",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "渤海",
@@ -1630,6 +1639,7 @@
    "title": "長屋王の変",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "長屋王の変",
@@ -1750,7 +1760,8 @@
    "yearLabel": "730年",
    "title": "施薬院・悲田院の設置",
    "field": "社会",
-   "importance": 2,
+   "importance": 1,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "施薬院",
@@ -1857,7 +1868,8 @@
    "yearLabel": "8世紀前半",
    "title": "貧窮問答歌と農民の負担",
    "field": "社会",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": true,
    "tags": [
     "貧窮問答歌",
@@ -1964,6 +1976,7 @@
    "title": "天然痘の流行と藤原四子の死",
    "field": "社会",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": true,
    "tags": [
     "天然痘",
@@ -2074,6 +2087,7 @@
    "title": "藤原広嗣の乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "藤原広嗣の乱",
@@ -2181,6 +2195,7 @@
    "title": "恭仁京・難波宮・紫香楽宮への遷都",
    "field": "政治",
    "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "恭仁京",
@@ -2299,6 +2314,7 @@
    "title": "国分寺建立の詔",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "国分寺建立の詔",
@@ -2406,7 +2422,8 @@
    "yearLabel": "743年",
    "title": "墾田永年私財法",
    "field": "経済",
-   "importance": 3,
+   "importance": 4,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "墾田永年私財法",
@@ -2524,6 +2541,7 @@
    "title": "大仏造立の詔",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 3,
    "sensitive": false,
    "tags": [
     "大仏造立の詔",
@@ -2640,6 +2658,7 @@
    "title": "東大寺大仏の開眼供養",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "東大寺",
@@ -2757,6 +2776,7 @@
    "title": "鑑真の来日",
    "field": "宗教",
    "importance": 3,
+   "difficulty": 1,
    "sensitive": false,
    "tags": [
     "鑑真",
@@ -2872,7 +2892,8 @@
    "yearLabel": "756年",
    "title": "正倉院への宝物献納",
    "field": "文化",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "正倉院",
@@ -2989,6 +3010,7 @@
    "title": "橘奈良麻呂の変",
    "field": "政治",
    "importance": 2,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "橘奈良麻呂の変",
@@ -3096,6 +3118,7 @@
    "title": "万葉集",
    "field": "文化",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "万葉集",
@@ -3205,6 +3228,7 @@
    "title": "恵美押勝の乱",
    "field": "政治",
    "importance": 3,
+   "difficulty": 5,
    "sensitive": false,
    "tags": [
     "恵美押勝の乱",
@@ -3311,7 +3335,8 @@
    "yearLabel": "769年",
    "title": "宇佐八幡宮神託事件",
    "field": "政治",
-   "importance": 3,
+   "importance": 2,
+   "difficulty": 4,
    "sensitive": false,
    "tags": [
     "宇佐八幡宮神託事件",
@@ -3437,6 +3462,7 @@
    "title": "伊治呰麻呂の乱",
    "field": "政治",
    "importance": 2,
+   "difficulty": 3,
    "sensitive": true,
    "tags": [
     "伊治呰麻呂の乱",
@@ -3545,6 +3571,7 @@
    "title": "長岡京遷都",
    "field": "政治",
    "importance": 3,
+   "difficulty": 2,
    "sensitive": false,
    "tags": [
     "長岡京",
