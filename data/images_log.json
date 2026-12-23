@@ -789,15 +789,706 @@
   "result": "none",
   "tried": []
  },
+ "edo2-20": {
+  "at": "2026-12-23",
+  "query": "Hokusai Thirty-six Views of Mount Fuji",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-21": {
+  "at": "2026-12-23",
+  "query": "Dejima Nagasaki Edo period painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-22": {
+  "at": "2026-12-23",
+  "query": "Edo period coastal battery cannon daiba",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-23": {
+  "at": "2026-12-23",
+  "query": "Edo period weaving loom workshop ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-24": {
+  "at": "2026-12-23",
+  "query": "Okage mairi Ise pilgrimage ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-25": {
+  "at": "2026-12-23",
+  "query": "Tenpo famine Edo period relief painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-26": {
+  "at": "2026-12-23",
+  "query": "Oshio Heihachiro rebellion 1837 Osaka",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-27": {
+  "at": "2026-12-23",
+  "query": "Uraga harbor Edo period",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-28": {
+  "at": "2026-12-23",
+  "query": "Kagoshima Sakurajima Edo period painting",
+  "result": "none",
+  "tried": []
+ },
+ "edo2-29": {
+  "at": "2026-12-23",
+  "query": "Nihonbashi Hiroshige ukiyo-e",
+  "result": "saved",
+  "title": "File:Nihonbashi Bridge Ichiryusai Hiroshige 1830s.png"
+ },
+ "edo2-30": {
+  "at": "2026-12-23",
+  "query": "First Opium War naval battle painting",
+  "result": "saved",
+  "title": "File:The Hon. E.I. Co. Iron Steam Ship Nemesis, ... with boats of Sulphur, Calliope, Larne and Starling, destroying the Chinese War Junks, in Anson's Bay, Jany 7th 1841 PAH8893.jpg"
+ },
+ "heian1-01": {
+  "at": "2026-12-23",
+  "query": "Heian-kyo model",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-03": {
+  "at": "2026-12-23",
+  "query": "Isawa castle site",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-04": {
+  "at": "2026-12-23",
+  "query": "Kentoshi ship replica",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-05": {
+  "at": "2026-12-23",
+  "query": "Enryakuji Konponchudo",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-06": {
+  "at": "2026-12-23",
+  "query": "Fushinjo Kukai",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-08": {
+  "at": "2026-12-23",
+  "query": "Kebiishi emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-09": {
+  "at": "2026-12-23",
+  "query": "Dazaifu government office ruins",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-10": {
+  "at": "2026-12-23",
+  "query": "Shugei shuchi in",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-11": {
+  "at": "2026-12-23",
+  "query": "Taizokai mandala To-ji",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-12": {
+  "at": "2026-12-23",
+  "query": "Ennin Nitto guho junrei koki",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-14": {
+  "at": "2026-12-23",
+  "query": "Shinsen-en garden Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-15": {
+  "at": "2026-12-23",
+  "query": "Ban Dainagon Ekotoba",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-17": {
+  "at": "2026-12-23",
+  "query": "Kentoshi ship model",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-18": {
+  "at": "2026-12-23",
+  "query": "Kitano Tenjin Engi emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-21": {
+  "at": "2026-12-23",
+  "query": "Kokin Wakashu manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-23": {
+  "at": "2026-12-23",
+  "query": "Tosa Nikki manuscript",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Sacred Tree (Waley 1926).pdf"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:The Open court (IA opencourt18572caru).pdf"
+   }
+  ]
+ },
+ "heian1-24": {
+  "at": "2026-12-23",
+  "query": "Taira no Masakado ukiyo-e",
+  "result": "none",
+  "tried": []
+ },
+ "heian1-25": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Sumitomo ukiyo-e",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Dai Nihon Rokujo-yo Shu no Uchi (BM 1973,0723,0.26 44).jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Bandō Hikosaburō I and Tsugawa Kamon by Torii Kiyonobu II, 1728, Honolulu Museum of Art.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Roku Son'ō Tsunemoto.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Japanese art (IA japaneseart01nati).pdf"
+   }
+  ]
+ },
+ "heian2-01": {
+  "at": "2026-12-23",
+  "query": "Dazaifu government office ruins",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-02": {
+  "at": "2026-12-23",
+  "query": "Ojoyoshu Genshin",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-03": {
+  "at": "2026-12-23",
+  "query": "Owari no kuni gunji hyakusho ra no ge",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-04": {
+  "at": "2026-12-23",
+  "query": "Makura no soshi emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-05": {
+  "at": "2026-12-23",
+  "query": "Genji monogatari emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-06": {
+  "at": "2026-12-23",
+  "query": "Mido Kanpakuki Michinaga diary",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-09": {
+  "at": "2026-12-23",
+  "query": "Zenkunen kassen emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-10": {
+  "at": "2026-12-23",
+  "query": "Byodo-in Phoenix Hall",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-12": {
+  "at": "2026-12-23",
+  "query": "Gosannen kassen emaki",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-14": {
+  "at": "2026-12-23",
+  "query": "Kasuga Gongen Genki e",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-15": {
+  "at": "2026-12-23",
+  "query": "Toji Hyakugo monjo",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-16": {
+  "at": "2026-12-23",
+  "query": "Chuson-ji Konjikido",
+  "result": "saved",
+  "title": "File:Gilt-bronze Bantou (Banner head) (Chuson-ji Konjikido).jpg"
+ },
+ "heian2-17": {
+  "at": "2026-12-23",
+  "query": "Hogen Heiji war screen",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-18": {
+  "at": "2026-12-23",
+  "query": "Heiji monogatari emaki",
+  "result": "saved",
+  "title": "File:Heiji Monogatari Emaki - Sanjo scroll complete.jpg"
+ },
+ "heian2-19": {
+  "at": "2026-12-23",
+  "query": "Heike Nokyo",
+  "result": "saved",
+  "title": "File:Heikenoukyou.jpg"
+ },
+ "heian2-20": {
+  "at": "2026-12-23",
+  "query": "Song dynasty coin Tongbao",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-21": {
+  "at": "2026-12-23",
+  "query": "Choju giga",
+  "result": "saved",
+  "title": "File:Frog in Choju-giga.jpg"
+ },
+ "heian2-22": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yorimasa",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-23": {
+  "at": "2026-12-23",
+  "query": "Todaiji Daibutsuden",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-24": {
+  "at": "2026-12-23",
+  "query": "Hojoki manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "heian2-26": {
+  "at": "2026-12-23",
+  "query": "Dan-no-ura battle screen",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-02": {
+  "at": "2026-12-23",
+  "query": "Knife-shaped stone tool Paleolithic Japan obsidian",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-03": {
+  "at": "2026-12-23",
+  "query": "Iwajuku site",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-04": {
+  "at": "2026-12-23",
+  "query": "Palaeoloxodon naumanni skeleton",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-05": {
+  "at": "2026-12-23",
+  "query": "Shiraho Saonetabaru cave",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-06": {
+  "at": "2026-12-23",
+  "query": "Microblade core Japan Paleolithic",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Journal.pone.0233370.pdf"
+   }
+  ]
+ },
+ "jomon-07": {
+  "at": "2026-12-23",
+  "query": "Odai Yamamoto site pottery",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-08": {
+  "at": "2026-12-23",
+  "query": "Jomon obsidian arrowhead",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-09": {
+  "at": "2026-12-23",
+  "query": "Shirakami-Sanchi beech forest",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-10": {
+  "at": "2026-12-23",
+  "query": "Jomon polished stone axe",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-11": {
+  "at": "2026-12-23",
+  "query": "Jomon pottery Tokyo National Museum",
+  "result": "saved",
+  "title": "File:Deep Bowl from Ushinuma, Akiruno-shi, Tokyo, Jomon period, 3000-2000 BC - Tokyo National Museum - DSC05623.JPG"
+ },
+ "jomon-12": {
+  "at": "2026-12-23",
+  "query": "Uenohara site Kagoshima",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY 2.0",
+    "title": "File:Jōmon pit house, Uenohara site, Kokubu, Kirishima - Jan 5, 2025.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:Uenohara Jomon Village a123.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:Uenohara Jomon Village a122.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:Uenohara Jomon village a121.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 4.0",
+    "title": "File:Uenohara Jomon Village a120.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Uenohara Jomon No Mori.jpg"
+   },
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Twin Jomon pottery-Uenohara.JPG"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Kirishima montage.png"
+   }
+  ]
+ },
+ "jomon-13": {
+  "at": "2026-12-23",
+  "query": "Jomon storage pit acorns Higashimyo",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-14": {
+  "at": "2026-12-23",
+  "query": "Jomon bone fishhook harpoon",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-15": {
+  "at": "2026-12-23",
+  "query": "Omori shell mound Morse",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-16": {
+  "at": "2026-12-23",
+  "query": "Mizuko shell mound",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-17": {
+  "at": "2026-12-23",
+  "query": "Sannai-Maruyama site",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-18": {
+  "at": "2026-12-23",
+  "query": "Jomon jade bead jadeite",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-19": {
+  "at": "2026-12-23",
+  "query": "Kaen-doki flame pottery Jomon",
+  "result": "saved",
+  "title": "File:火焔土器-“Flame-Rimmed” Cooking Vessel (Kaen doki) MET 2015 300 258 Burke website.jpg"
+ },
+ "jomon-20": {
+  "at": "2026-12-23",
+  "query": "Jomon dogu Venus Tanabatake",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-21": {
+  "at": "2026-12-23",
+  "query": "Jomon stone rod sekibo",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-22": {
+  "at": "2026-12-23",
+  "query": "Jomon skull tooth extraction",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-23": {
+  "at": "2026-12-23",
+  "query": "Jomon flexed burial",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "ライセンスがPD/CC0ではない: CC BY-SA 3.0",
+    "title": "File:Oguruwa shell mounds-Flexed burial.jpg"
+   },
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:考古和历史语言季刊Vol. 1.pdf"
+   }
+  ]
+ },
+ "jomon-24": {
+  "at": "2026-12-23",
+  "query": "Oyu stone circles",
+  "result": "none",
+  "tried": []
+ },
+ "jomon-25": {
+  "at": "2026-12-23",
+  "query": "Shakoki dogu Kamegaoka",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-01": {
+  "at": "2026-12-23",
+  "query": "Tsurugaoka Hachimangu Kamakura",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-02": {
+  "at": "2026-12-23",
+  "query": "Chusonji Hiraizumi",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-03": {
+  "at": "2026-12-23",
+  "query": "Kenninji Kyoto",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-04": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yoritomo statue",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-05": {
+  "at": "2026-12-23",
+  "query": "Honen Shonin Eden",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-06": {
+  "at": "2026-12-23",
+  "query": "Azuma Kagami manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-07": {
+  "at": "2026-12-23",
+  "query": "Todaiji Nandaimon Kongo Rikishi",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-08": {
+  "at": "2026-12-23",
+  "query": "Shin Kokin Wakashu manuscript",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-09": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Toba portrait Minase",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-11": {
+  "at": "2026-12-23",
+  "query": "Shinran portrait",
+  "result": "saved",
+  "title": "File:ShinranShonin.png"
+ },
+ "kamakura-13": {
+  "at": "2026-12-23",
+  "query": "Eiheiji temple",
+  "result": "saved",
+  "title": "File:Eiheiji entrance.jpg"
+ },
+ "kamakura-14": {
+  "at": "2026-12-23",
+  "query": "Goseibai Shikimoku",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-15": {
+  "at": "2026-12-23",
+  "query": "Obusuma Saburo Ekotoba",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-16": {
+  "at": "2026-12-23",
+  "query": "Heike Monogatari emaki",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-17": {
+  "at": "2026-12-23",
+  "query": "Hojo Tokiyori statue Kenchoji",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-18": {
+  "at": "2026-12-23",
+  "query": "Nichiren",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-19": {
+  "at": "2026-12-23",
+  "query": "Ippen Shonin Eden Fukuoka market",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-20": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Saga",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-21": {
+  "at": "2026-12-23",
+  "query": "Ippen Shonin Eden odori nembutsu",
+  "result": "saved",
+  "title": "File:Ippen shonin eden IV - Odori Nembutsu.jpg"
+ },
+ "kamakura-22": {
+  "at": "2026-12-23",
+  "query": "Moko Shurai Ekotoba",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-23": {
+  "at": "2026-12-23",
+  "query": "Ategawa no sho",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-24": {
+  "at": "2026-12-23",
+  "query": "Genko Borui Fukuoka",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-25": {
+  "at": "2026-12-23",
+  "query": "Moko Shurai Ekotoba Adachi Yasumori",
+  "result": "saved",
+  "title": "File:Adachi yasumori & takezaki suenaga.jpg"
+ },
+ "kamakura-26": {
+  "at": "2026-12-23",
+  "query": "Einin Tokuseirei",
+  "result": "none",
+  "tried": []
+ },
+ "kamakura-28": {
+  "at": "2026-12-23",
+  "query": "Nitta Yoshisada Inamuragasaki",
+  "result": "none",
+  "tried": []
+ },
+ "kofun-01": {
+  "at": "2026-12-23",
+  "query": "Hashihaka Kofun",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_abe_masahiro": {
   "at": "2026-12-23",
   "query": "Abe Masahiro portrait",
   "result": "saved",
   "title": "File:Abe Masahiro Portrait.png"
  },
+ "portrait-p_ashikaga_takauji": {
+  "at": "2026-12-23",
+  "query": "Ashikaga Takauji portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_chikamatsu_monzaemon": {
   "at": "2026-12-23",
   "query": "Chikamatsu Monzaemon portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_chogen": {
+  "at": "2026-12-23",
+  "query": "Chogen Todaiji statue",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_daigo_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Daigo",
   "result": "none",
   "tried": []
  },
@@ -807,11 +1498,89 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_dogen": {
+  "at": "2026-12-23",
+  "query": "Dogen portrait",
+  "result": "saved",
+  "title": "File:Soto-Zen-Master-Dogen-Zenji-Portrait.png"
+ },
+ "portrait-p_eisai": {
+  "at": "2026-12-23",
+  "query": "Eisai portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_ennin": {
+  "at": "2026-12-23",
+  "query": "Ennin Jikaku Daishi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_no_fuyutsugu": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Fuyutsugu",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_no_hidesato": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Hidesato Tawara Toda",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_no_michinaga": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Michinaga",
+  "result": "saved",
+  "title": "File:Fujiwara no Michinaga 2.jpg"
+ },
+ "portrait-p_fujiwara_no_mototsune": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Mototsune",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_no_sumitomo": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Sumitomo",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_no_tokihira": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Tokihira",
+  "result": "saved",
+  "title": "File:Fujiwara no Tokihira01.jpg"
+ },
+ "portrait-p_fujiwara_no_yoshifusa": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Yoshifusa",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_fujiwara_teika": {
+  "at": "2026-12-23",
+  "query": "Fujiwara no Teika portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_fukuzawa_yukichi": {
   "at": "2026-12-23",
   "query": "Fukuzawa Yukichi photograph",
   "result": "saved",
   "title": "File:Fukuzawa Yukichi by Kawamura Kiyoo.jpg"
+ },
+ "portrait-p_genshin": {
+  "at": "2026-12-23",
+  "query": "Genshin Eshin Sozu",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_godaigo": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Daigo portrait",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_gomizunoo_tenno": {
   "at": "2026-12-23",
@@ -819,9 +1588,21 @@
   "result": "saved",
   "title": "File:Emperor Go-Mizunoo2.jpg"
  },
+ "portrait-p_goshirakawa": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Shirakawa",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_goto_shojiro": {
   "at": "2026-12-23",
   "query": "Goto Shojiro photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_gotoba": {
+  "at": "2026-12-23",
+  "query": "Emperor Go-Toba portrait",
   "result": "none",
   "tried": []
  },
@@ -843,6 +1624,30 @@
   "result": "saved",
   "title": "File:Razan Hayashi.jpg"
  },
+ "portrait-p_heizei_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Heizei",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_hojo_tokimune": {
+  "at": "2026-12-23",
+  "query": "Hojo Tokimune portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_hojo_tokiyori": {
+  "at": "2026-12-23",
+  "query": "Hojo Tokiyori statue",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_honen": {
+  "at": "2026-12-23",
+  "query": "Honen portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_hotta_masayoshi": {
   "at": "2026-12-23",
   "query": "Hotta Masayoshi",
@@ -855,6 +1660,12 @@
   "result": "saved",
   "title": "File:Ii Naosuke Portrait by Ii Naoyasu.jpg"
  },
+ "portrait-p_ippen": {
+  "at": "2026-12-23",
+  "query": "Ippen portrait",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_iwakura_tomomi": {
   "at": "2026-12-23",
   "query": "Iwakura Tomomi photograph",
@@ -866,6 +1677,18 @@
   "query": "Empress Jito Hyakunin Isshu",
   "result": "saved",
   "title": "File:百人一首 うはかゑとき 持統天皇-Poem by Jitō Tenno (Empress Jitō), from the series One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki) MET DP141104.jpg"
+ },
+ "portrait-p_kamo_no_chomei": {
+  "at": "2026-12-23",
+  "query": "Kamo no Chomei",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_kanmu_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Kanmu portrait",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_katsu_kaishu": {
   "at": "2026-12-23",
@@ -891,6 +1714,12 @@
   "result": "saved",
   "title": "File:和宮親子内親王.jpg"
  },
+ "portrait-p_ki_no_tsurayuki": {
+  "at": "2026-12-23",
+  "query": "Ki no Tsurayuki",
+  "result": "saved",
+  "title": "File:Sanjūrokkasen-gaku - 2 - Kanō Tan’yū - Ki no Tsurayuki.jpg"
+ },
  "portrait-p_kido_takayoshi": {
   "at": "2026-12-23",
   "query": "Kido Takayoshi photograph",
@@ -908,6 +1737,12 @@
   "query": "Emperor Komei portrait",
   "result": "saved",
   "title": "File:Emperor Komei Portrait by Koyama Shotaro 1902.png"
+ },
+ "portrait-p_kukai": {
+  "at": "2026-12-23",
+  "query": "Kukai portrait Kobo Daishi",
+  "result": "none",
+  "tried": []
  },
  "portrait-p_matsudaira_katamori": {
   "at": "2026-12-23",
@@ -933,9 +1768,57 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_minamoto_no_tsunemoto": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Tsunemoto",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_minamoto_no_yorimasa": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yorimasa",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_minamoto_no_yoshiie": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yoshiie",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_minamoto_no_yoshitsune": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yoshitsune",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_minamoto_yoritomo": {
+  "at": "2026-12-23",
+  "query": "Minamoto no Yoritomo portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_miyoshi_kiyoyuki": {
+  "at": "2026-12-23",
+  "query": "Miyoshi Kiyoyuki",
+  "result": "saved",
+  "title": "File:Miyoshi Kiyoyuki.jpg"
+ },
  "portrait-p_mizuno_tadakuni": {
   "at": "2026-12-23",
   "query": "Mizuno Tadakuni portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_morse": {
+  "at": "2026-12-23",
+  "query": "Edward Sylvester Morse",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_murasaki_shikibu": {
+  "at": "2026-12-23",
+  "query": "Murasaki Shikibu Tosa Mitsuoki",
   "result": "none",
   "tried": []
  },
@@ -948,6 +1831,18 @@
  "portrait-p_nakatomi_no_kamatari": {
   "at": "2026-12-23",
   "query": "Fujiwara no Kamatari portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_nichiren": {
+  "at": "2026-12-23",
+  "query": "Nichiren portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_nitta_yoshisada": {
+  "at": "2026-12-23",
+  "query": "Nitta Yoshisada",
   "result": "none",
   "tried": []
  },
@@ -993,6 +1888,23 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_saga_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Saga",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_saicho": {
+  "at": "2026-12-23",
+  "query": "Saicho portrait Dengyo Daishi",
+  "result": "none",
+  "tried": [
+   {
+    "skip": "名前が確認語に合わない",
+    "title": "File:Portrait of Dengyō Daishi (Saichō) MET DP-21860-002.jpg"
+   }
+  ]
+ },
  "portrait-p_saigo_takamori": {
   "at": "2026-12-23",
   "query": "Saigo Takamori portrait",
@@ -1005,15 +1917,39 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_sakanoue_no_tamuramaro": {
+  "at": "2026-12-23",
+  "query": "Sakanoue no Tamuramaro",
+  "result": "saved",
+  "title": "File:Sakanoue Tamuramaro.jpg"
+ },
  "portrait-p_sanjo_sanetomi": {
   "at": "2026-12-23",
   "query": "Sanjo Sanetomi photograph",
   "result": "none",
   "tried": []
  },
+ "portrait-p_sei_shonagon": {
+  "at": "2026-12-23",
+  "query": "Sei Shonagon",
+  "result": "saved",
+  "title": "File:Sei Shonagon2.jpg"
+ },
  "portrait-p_shimazu_hisamitsu": {
   "at": "2026-12-23",
   "query": "Shimazu Hisamitsu photograph",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_shinran": {
+  "at": "2026-12-23",
+  "query": "Shinran portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_shirakawa": {
+  "at": "2026-12-23",
+  "query": "Emperor Shirakawa",
   "result": "none",
   "tried": []
  },
@@ -1023,11 +1959,41 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_sugae_masumi": {
+  "at": "2026-12-23",
+  "query": "Sugae Masumi",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_sugawara_no_michizane": {
+  "at": "2026-12-23",
+  "query": "Sugawara no Michizane",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_sugita_genpaku": {
   "at": "2026-12-23",
   "query": "Sugita Genpaku portrait",
   "result": "none",
   "tried": []
+ },
+ "portrait-p_tachibana_no_hayanari": {
+  "at": "2026-12-23",
+  "query": "Tachibana no Hayanari",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_taira_no_kiyomori": {
+  "at": "2026-12-23",
+  "query": "Taira no Kiyomori",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_taira_no_masakado": {
+  "at": "2026-12-23",
+  "query": "Taira no Masakado",
+  "result": "saved",
+  "title": "File:Taira no Masakado 01.jpg"
  },
  "portrait-p_takasugi_shinsaku": {
   "at": "2026-12-23",
@@ -1095,9 +2061,21 @@
   "result": "none",
   "tried": []
  },
+ "portrait-p_tomo_no_yoshio": {
+  "at": "2026-12-23",
+  "query": "Tomo no Yoshio Ban Dainagon",
+  "result": "none",
+  "tried": []
+ },
  "portrait-p_toyotomi_hideyori": {
   "at": "2026-12-23",
   "query": "Toyotomi Hideyori portrait",
+  "result": "none",
+  "tried": []
+ },
+ "portrait-p_uda_tenno": {
+  "at": "2026-12-23",
+  "query": "Emperor Uda",
   "result": "none",
   "tried": []
  },
